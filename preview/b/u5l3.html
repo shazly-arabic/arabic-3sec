@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المضارع المجزوم — النحو ٥ | shazly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap">
+<style>
+/* ============================================================
+   DIRECTION B — «لوحة»  /  The Panel
+   A modern course-product page: ink app bar, cream ground,
+   bento stats, accent-coded cards with aligned rows.
+   ============================================================ */
+
+:root{
+  --cream:#FAF6EE; --cream2:#F2EBDF; --card:#FFFFFF;
+  --ink:#17151B; --ink2:#2C2833; --mut:#6E6559;
+  --line:#E7DDCB; --line2:#D9CCB6;
+  --wine:#8E2350; --ember:#B4430F; --gold:#A8823F;
+  --disp:'Alexandria','IBM Plex Sans Arabic',system-ui,sans-serif;
+  --ui:'IBM Plex Sans Arabic',system-ui,-apple-system,sans-serif;
+  --book:'IBM Plex Sans Arabic',system-ui,sans-serif;
+  --w:1200px; --pad:32px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--ui);
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+::selection{background:rgba(142,35,80,.16)}
+
+/* ---------- app bar ---------- */
+.bar{position:sticky;top:0;z-index:40;background:var(--ink);color:#F6EFE2}
+.bar-in{max-width:var(--w);margin:0 auto;padding:0 var(--pad);height:60px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:9px;flex:none}
+.brand .mark{width:26px;height:26px;border-radius:8px}
+.brand b{font-family:var(--disp);font-weight:700;font-size:18px;letter-spacing:.2px;color:#fff}
+.brand b i{font-style:normal;color:#E7A2B6}
+.bar-sep{width:1px;height:18px;background:rgba(246,239,226,.22)}
+.crumbs{display:flex;align-items:center;gap:8px;font-size:12.5px;color:rgba(246,239,226,.62)}
+.crumbs a:hover{color:#fff}
+.crumbs i{font-style:normal;opacity:.5}
+.crumbs b{color:#F6EFE2;font-weight:500}
+.bar-tags{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.tag{font-size:11.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:rgba(246,239,226,.10);
+  color:#F6EFE2;border:1px solid rgba(246,239,226,.14)}
+.tag.ghost{background:transparent;color:rgba(246,239,226,.66);border-color:rgba(246,239,226,.18)}
+
+/* ---------- hero ---------- */
+.hero{max-width:var(--w);margin:0 auto;padding:52px var(--pad) 0;display:grid;
+  grid-template-columns:minmax(0,1fr) 372px;gap:44px;align-items:start}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:var(--wine);
+  background:rgba(142,35,80,.07);border:1px solid rgba(142,35,80,.14);padding:6px 12px;border-radius:999px}
+.eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--wine)}
+h1.ht{font-family:var(--disp);font-weight:800;font-size:clamp(40px,4.6vw,62px);line-height:1.14;margin:18px 0 0}
+.sub{font-family:var(--disp);font-weight:400;font-size:clamp(18px,1.7vw,23px);line-height:1.6;color:var(--wine);margin-top:12px}
+.lead{font-size:16.5px;line-height:1.95;color:var(--ink2);margin-top:22px;max-width:58ch;text-wrap:pretty}
+.hero-acts{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--ui);font-size:13.5px;font-weight:600;
+  padding:12px 20px;border-radius:10px;background:var(--ink);color:#FBF6EC;border:1px solid var(--ink);transition:.18s}
+.btn:hover{background:var(--wine);border-color:var(--wine)}
+.btn svg{width:15px;height:15px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--ink);background:transparent;color:var(--ink)}
+
+/* hero panel */
+.panel{background:var(--ink);border-radius:20px;padding:26px 24px 20px;color:#F6EFE2;
+  box-shadow:0 18px 40px -28px rgba(23,21,27,.6)}
+.panel h4{font-family:var(--ui);font-size:11.5px;font-weight:600;color:rgba(246,239,226,.6);margin-bottom:18px;
+  display:flex;align-items:center;gap:7px}
+.panel h4::before{content:'';width:5px;height:5px;border-radius:50%;background:#E7A2B6}
+.st{padding:13px 0;border-top:1px solid rgba(246,239,226,.10);display:flex;align-items:center;gap:13px}
+.st:first-of-type{border-top:0;padding-top:4px}
+.st .si{width:34px;height:34px;border-radius:10px;background:rgba(246,239,226,.08);display:grid;place-items:center;
+  color:#F6EFE2;flex:none}
+.st .si svg{width:20px;height:20px}
+.st b{font-family:var(--disp);font-size:15px;font-weight:600}
+.st span{margin-inline-start:auto;font-size:11.5px;color:rgba(246,239,226,.5)}
+.panel .pf{margin-top:8px;padding-top:14px;border-top:1px solid rgba(246,239,226,.10);
+  font-size:11.5px;color:rgba(246,239,226,.55)}
+
+/* ---------- stats ---------- */
+.stats{max-width:var(--w);margin:38px auto 0;padding:0 var(--pad);display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;position:relative;overflow:hidden}
+.tile::before{content:'';position:absolute;inset-inline-start:0;top:18px;bottom:18px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,var(--wine),var(--ember))}
+.tile b{display:block;font-family:var(--disp);font-weight:700;font-size:30px;line-height:1.2}
+.tile span{display:block;font-size:12.5px;line-height:1.75;color:var(--mut);margin-top:6px}
+
+/* ---------- lessons ---------- */
+.sec-head{max-width:var(--w);margin:64px auto 20px;padding:0 var(--pad);display:flex;align-items:baseline;gap:12px}
+.sec-head h2{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.3}
+.sec-head .count{font-size:11.5px;font-weight:600;color:var(--mut);background:var(--cream2);
+  border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.sec-head .sp{flex:1}
+.sec-head .hint{font-size:12px;color:var(--mut)}
+
+.grid{max-width:var(--w);margin:0 auto;padding:0 var(--pad);display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 0;
+  display:flex;flex-direction:column;position:relative;overflow:hidden;
+  box-shadow:0 1px 2px rgba(23,21,27,.04);transition:border-color .2s,box-shadow .2s,transform .2s}
+.card:hover{border-color:var(--line2);box-shadow:0 14px 30px -22px rgba(23,21,27,.45);transform:translateY(-2px)}
+.card::before{content:'';position:absolute;inset-inline:0;top:0;height:3px;background:var(--ac)}
+.chead{display:flex;align-items:center;gap:11px}
+.cico{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;flex:none;color:var(--ac);
+  background:var(--act)}
+.cico svg{width:23px;height:23px}
+.clabel{font-size:11.5px;font-weight:600;color:var(--mut)}
+.cgo{margin-inline-start:auto;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--mut);font-size:12px;transition:.2s}
+.card:hover .cgo{border-color:var(--ac);color:var(--ac)}
+.card h3{font-family:var(--disp);font-weight:700;font-size:19px;line-height:1.45;margin-top:14px;min-height:56px}
+.cdesc{font-size:13.5px;line-height:1.8;color:var(--mut);margin-top:2px;min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;max-height:56px;overflow:hidden}
+.chip{display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:7px;font-size:11.5px;
+  color:var(--ink2);background:var(--act);white-space:nowrap}
+.cfoot{margin-top:auto;display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);
+  padding:14px 0;margin-top:16px}
+.cfoot a{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.copen{color:var(--ac)}
+.copen svg{width:13px;height:13px}
+.cpdf{color:var(--mut);margin-inline-start:auto}
+.cpdf svg{width:14px;height:14px}
+.cpdf:hover{color:var(--ink)}
+
+/* ---------- footer ---------- */
+.foot{margin-top:72px;border-top:1px solid var(--line);padding:30px var(--pad) 46px}
+.foot-in{max-width:var(--w);margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.foot .sig{font-family:var(--disp);font-size:15px;font-weight:600}
+.foot .meta{margin-inline-start:auto;font-size:12px;color:var(--mut);display:flex;gap:10px;align-items:center}
+.foot .meta i{font-style:normal;opacity:.5}
+
+/* ============================================================
+   LESSON PAGE
+   ============================================================ */
+.les-wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad);display:grid;
+  grid-template-columns:252px minmax(0,1fr);gap:40px;align-items:start}
+.les-main{min-width:0;padding-top:34px}
+.rail{position:sticky;top:84px;padding-top:34px}
+.rail h4{font-size:11px;font-weight:600;color:var(--mut);margin-bottom:12px}
+.rail a{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:8px;font-size:12.5px;
+  color:var(--ink2);line-height:1.5;transition:.15s}
+.rail a:hover{background:var(--cream2)}
+.rail a.on{background:var(--ink);color:#FBF6EC}
+.rail a .rn{font-size:10.5px;opacity:.55;min-width:12px}
+.rail .rpdf{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;
+  gap:7px;font-size:12.5px;font-weight:600;color:var(--wine)}
+.rail .rpdf svg{width:14px;height:14px}
+
+.crumb{font-size:12px;color:var(--mut);margin-bottom:18px}
+.crumb a:hover{color:var(--wine)}
+.crumb i{font-style:normal;margin:0 6px;opacity:.5}
+
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 32px;
+  box-shadow:0 1px 2px rgba(23,21,27,.04)}
+.sheet .kick{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:var(--wine);
+  background:rgba(142,35,80,.07);padding:5px 11px;border-radius:999px}
+.sheet .kick .dot{width:5px;height:5px;border-radius:50%;background:var(--wine)}
+.sheet h1{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3.4vw,44px);line-height:1.2;margin-top:16px}
+.sheet .sub{font-size:clamp(16px,1.5vw,19px);margin-top:10px}
+.sheet .lead{font-size:15.5px;line-height:1.95;margin-top:18px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.metric{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 15px}
+.metric b{display:block;font-size:11px;font-weight:600;color:var(--wine);margin-bottom:6px}
+.metric span{display:block;font-size:12.5px;line-height:1.75;color:var(--ink2)}
+.sheet .acts{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+.sec{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;
+  scroll-margin-top:84px}
+.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sec-h .sn{width:26px;height:26px;border-radius:8px;background:rgba(142,35,80,.08);color:var(--wine);
+  font-size:12.5px;font-weight:700;display:grid;place-items:center;flex:none}
+.sec-h h2{font-family:var(--disp);font-weight:700;font-size:18px;line-height:1.45}
+.sec-h .ln{flex:1;height:1px;background:var(--line)}
+
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px}
+.tbl th{text-align:start;font-size:11px;font-weight:600;color:var(--mut);padding:8px 12px;
+  background:var(--cream);border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl th:first-child{border-start-start-radius:8px}
+.tbl th:last-child{border-start-end-radius:8px}
+.tbl td{padding:11px 12px;border-bottom:1px solid var(--line);line-height:1.8;vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:600}
+.tbl tbody tr:hover{background:#FDFBF6}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:s}
+.step{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
+.step .n{width:22px;height:22px;border-radius:50%;background:var(--wine);color:#fff;font-size:11px;font-weight:700;
+  display:grid;place-items:center;margin-bottom:9px}
+.step p{font-size:12.5px;line-height:1.8;color:var(--ink2)}
+
+/* widget */
+.wid-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.wid-top span{font-size:12.5px;color:var(--mut)}
+.wid-top b{margin-inline-start:auto;font-size:12.5px;font-weight:700;color:var(--wine);background:rgba(142,35,80,.07);
+  padding:5px 11px;border-radius:999px}
+.kws{display:flex;flex-wrap:wrap;gap:8px}
+.kw{font-family:var(--book);font-size:14.5px;line-height:1.4;background:var(--cream);border:1px solid var(--line);
+  border-radius:9px;padding:8px 12px;color:var(--ink2);cursor:pointer;transition:.16s}
+.kw:hover{border-color:var(--wine);color:var(--wine)}
+.kw.picked{background:rgba(142,35,80,.06);border-color:rgba(142,35,80,.3);color:var(--wine)}
+.kw .ktag{font-family:var(--ui);font-style:normal;font-size:10.5px;color:var(--mut);margin-inline-start:7px;
+  border:1px solid var(--line);background:#fff;padding:1px 6px;border-radius:5px}
+.kmsg{font-size:13.5px;line-height:1.85;color:var(--ink2);margin-top:14px;padding:12px 14px;border-radius:10px;
+  background:var(--cream);border:1px solid var(--line);min-height:52px}
+.kmsg b{color:var(--wine)}
+
+/* drills */
+.scorebar{display:flex;align-items:center;gap:12px;background:var(--ink);color:#F6EFE2;border-radius:12px;
+  padding:12px 16px;margin-bottom:16px}
+.scorebar span{font-size:12px;color:rgba(246,239,226,.6)}
+.scorebar b{font-family:var(--disp);font-size:17px;font-weight:700}
+.scorebar .rst{margin-inline-start:auto;font-size:12px;font-weight:600;color:#F6EFE2;background:rgba(246,239,226,.12);
+  border:0;border-radius:8px;padding:7px 12px;cursor:pointer;font-family:var(--ui)}
+.scorebar .rst:hover{background:rgba(246,239,226,.2)}
+.dnote{font-size:12.5px;line-height:1.8;color:var(--mut);margin-bottom:14px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qz{border:1px solid var(--line);border-radius:12px;padding:14px 15px;display:flex;flex-direction:column}
+.qt{font-size:13.5px;line-height:1.75;font-weight:600;display:flex;gap:9px}
+.qn{color:var(--wine);font-weight:700;flex:none;font-size:12px;padding-top:2px}
+.opts{display:grid;gap:5px;margin-top:11px}
+.opt{display:flex;align-items:center;gap:9px;background:var(--cream);border:1px solid transparent;border-radius:8px;
+  padding:7px 10px;font-family:var(--ui);font-size:12.5px;color:var(--ink2);cursor:pointer;text-align:start;
+  transition:.15s;width:100%}
+.opt:hover{border-color:var(--line2);background:#fff}
+.opt i{font-style:normal;font-size:10.5px;color:var(--mut);width:14px;flex:none;text-align:center}
+.opt.ok{background:rgba(15,107,79,.09);border-color:rgba(15,107,79,.3);color:#0B5C43;font-weight:600}
+.opt.ok i{color:#0B5C43}
+.opt.no{background:rgba(156,27,49,.07);border-color:rgba(156,27,49,.25);color:#8C1A2D;text-decoration:line-through}
+.opt.dim{opacity:.45}
+.why{display:none;margin-top:11px;padding:10px 12px;border-radius:8px;background:rgba(168,130,63,.08);
+  border:1px solid rgba(168,130,63,.22);font-size:12px;line-height:1.8;color:#5A4A2C}
+.why.show{display:block}
+.why b{font-weight:700;margin-inline-end:5px;color:#7A5E23}
+.end{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+
+/* ---------- responsive ---------- */
+@media(max-width:1080px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{grid-template-columns:1fr;gap:28px}
+  .panel{max-width:520px}
+  .les-wrap{grid-template-columns:1fr}
+  .rail{display:none}
+}
+@media(max-width:860px){
+  .stats{grid-template-columns:1fr}
+  .qgrid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  :root{--pad:18px}
+  .bar-in{height:56px;gap:12px}
+  .crumbs{display:none}
+  h1.ht{font-size:34px}
+  .hero{padding-top:30px}
+  .grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr}
+  .sheet{padding:22px 18px}
+  .sec{padding:18px 16px}
+  .steps{grid-template-columns:1fr}
+  .tbl{font-size:13px}
+  .tbl th,.tbl td{padding:9px 8px}
+  .foot .meta{margin-inline-start:0}
+}
+
+
+/* ---------- demo inside the dark panel ---------- */
+.panel .demo{margin-top:2px}
+.panel .demo-tools{display:flex;flex-wrap:wrap;gap:6px}
+.panel .dt{font-family:var(--ui);font-size:11.5px;font-weight:500;padding:6px 11px;border-radius:999px;
+  border:1px solid rgba(246,239,226,.20);background:transparent;color:rgba(246,239,226,.78);cursor:pointer;transition:.16s}
+.panel .dt:hover{border-color:rgba(246,239,226,.5);color:#fff}
+.panel .dt.on{background:#F6EFE2;border-color:#F6EFE2;color:var(--ink);font-weight:600}
+.panel .demo-sent{font-family:var(--disp);font-weight:600;font-size:25px;line-height:1.55;text-align:center;
+  margin:22px 0 4px;color:#fff}
+.panel .demo-sent .verb{color:#F0B4C6;border-bottom:2px solid rgba(240,180,198,.35);padding-bottom:1px}
+.panel .demo-cap{border-top:1px solid rgba(246,239,226,.12);margin-top:16px;padding-top:14px;
+  display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.panel .demo-cap .case{font-family:var(--ui);font-size:11px;font-weight:700;background:#F6EFE2;color:var(--ink);
+  padding:3px 10px;border-radius:6px}
+.panel .demo-cap .why{display:block;font-size:11.5px;line-height:1.75;color:rgba(246,239,226,.62)}
+@media(max-width:640px){
+  .panel{padding:18px 16px 14px}
+  .panel .demo-sent{font-size:21px}
+}
+
+</style>
+</head>
+<body class="">
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="https://shazly-arabic.github.io/arabic-3sec/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="shz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1f4f"/><stop offset=".52" stop-color="#8e2350"/><stop offset="1" stop-color="#b4430f"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#shz)"/><path d="M27 14.4c-1.6-1.5-3.8-2.3-6.1-2.3-3.1 0-5.4 1.6-5.4 3.9 0 5.4 11.9 3.1 11.9 9.2 0 3-2.8 5.1-6.6 5.1-2.9 0-5.6-1.1-7.4-3" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>shazly<i>.</i></b></a>
+  <span class="bar-sep"></span>
+  <nav class="crumbs"><a href="B-hub.html">النحو ٥</a><i>/</i><b>الدرس الثالث</b></nav>
+  <div class="bar-tags"><span class="tag">إعراب الفعل</span></div>
+</div></header>
+<div class="les-wrap">
+  <aside class="rail">
+    <h4>محتويات الدرس</h4>
+    <a href="#b1"><span class="rn">١</span>أدوات تجزم فعلًا واحدًا</a><a href="#b2"><span class="rn">٢</span>علامات الجزم</a><a href="#b3"><span class="rn">٣</span>لا الناهية ولا النافية</a><a href="#b4"><span class="rn">٤</span>إزاي تجزم المضارع صح في أربع خطوات</a><a href="#b5"><span class="rn">٥</span>أخطاء شائعة</a><a href="#b6"><span class="rn">٦</span>أمثلة مجتمعة</a><a href="#garrb"><span class="rn">٧</span>جرّب بنفسك</a><a href="#drills"><span class="rn">٨</span>التدريبات</a>
+    <a class="rpdf" href="https://shazly-arabic.github.io/arabic-3sec/pdf/u5l3.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> نسخة PDF</a>
+  </aside>
+  <main class="les-main">
+    <div class="crumb"><a href="https://shazly-arabic.github.io/arabic-3sec/">الرئيسية</a><i>/</i><a href="B-hub.html">الوحدة الخامسة — إعراب الفعل</a><i>/</i>الدرس الثالث</div>
+    <section class="sheet">
+      <span class="kick"><span class="dot"></span>النحو ٥ · إعراب الفعل — الدرس الثالث</span>
+      <h1>المضارع المجزوم</h1>
+      <p class="sub">أدوات الجزم… وعلاماته التلاتة</p>
+      <p class="lead">الجزم بيشيل الحركة من آخر المضارع. وأدواته نوعين: نوع بيجزم فعلًا واحد (لم، لمّا، لام الأمر، لا الناهية)، ونوع بيجزم فعلين (أدوات الشرط). والعلامة السكون، أو حذف حرف العلة، أو حذف النون.</p>
+      <div class="metrics"><div class="metric"><b>في الدرس</b><span>أدوات الجزم · علامات الجزم · الفرق بين لا الناهية ولا النافية</span></div><div class="metric"><b>المفتاح</b><span>«لم» تجزم وتنفي الماضي · «لن» تنصب وتنفي المستقبل</span></div><div class="metric"><b>في الامتحان</b><span>«لم يرمِ» حذف حرف العلة · «لم يذهبوا» حذف النون · «لا تهملْ» ناهية جازمة</span></div></div>
+      <div class="acts">
+        <a class="btn" href="https://shazly-arabic.github.io/arabic-3sec/pdf/u5l3.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> حمّل الدرس PDF</a>
+        <a class="btn ghost" href="B-hub.html">كل دروس الوحدة</a>
+      </div>
+    </section>
+  <section class="sec" id="b1">
+    <div class="sec-h"><span class="sn">١</span><h2>أدوات تجزم فعلًا واحدًا</h2><span class="ln"></span></div>
+    <table class="tbl"><thead><tr><th>الأداة</th><th>معناها</th><th>مثال</th></tr></thead><tbody><tr><td>لم</td><td>نفي الماضي بالمضارع</td><td>لم يحضرْ</td></tr><tr><td>لمّا</td><td>نفي الماضي المتصل بالحال</td><td>لمّا يصلْ بعد</td></tr><tr><td>لام الأمر</td><td>الطلب</td><td>لِيجتهدْ كلُّ طالبٍ</td></tr><tr><td>لا الناهية</td><td>النهي</td><td>لا تهملْ واجبك</td></tr></tbody></table>
+  </section>
+  <section class="sec" id="b2">
+    <div class="sec-h"><span class="sn">٢</span><h2>علامات الجزم</h2><span class="ln"></span></div>
+    <table class="tbl"><thead><tr><th>العلامة</th><th>متى</th><th>مثال</th></tr></thead><tbody><tr><td>السكون</td><td>آخره صحيح</td><td>لم يذهبْ · لم يكتبْ</td></tr><tr><td>حذف حرف العلة</td><td>معتل الآخر</td><td>لم يرمِ · لم يدعُ · لم يسعَ</td></tr><tr><td>حذف النون</td><td>الأفعال الخمسة</td><td>لم يذهبوا · لم تكتبي · لم يكتبا</td></tr></tbody></table>
+  </section>
+  <section class="sec" id="b3">
+    <div class="sec-h"><span class="sn">٣</span><h2>لا الناهية ولا النافية — أشهر خلط</h2><span class="ln"></span></div>
+    <table class="tbl"><thead><tr><th>الأداة</th><th>عملها</th><th>مثال</th></tr></thead><tbody><tr><td>لا الناهية</td><td>تجزم فعلًا واحدًا، والمعنى نهي</td><td>لا تهملْ واجبك</td></tr><tr><td>لا النافية</td><td>لا تعمل شيئًا، والمعنى خبر</td><td>لا تهملُ واجبك — بضم الآخر</td></tr><tr><td>لم</td><td>تجزم وتنفي الماضي</td><td>لم يحضرْ</td></tr><tr><td>لن</td><td>تنصب وتنفي المستقبل</td><td>لن يحضرَ</td></tr></tbody></table>
+  </section>
+  <section class="sec" id="b4">
+    <div class="sec-h"><span class="sn">٤</span><h2>إزاي تجزم المضارع صح في أربع خطوات</h2><span class="ln"></span></div>
+    <div class="steps"><div class="step"><div class="n">١</div><p>شوف الأداة: من أدوات الجزم (لم، لمّا، لام الأمر، لا الناهية) ولا أداة شرط؟</p></div><div class="step"><div class="n">٢</div><p>لو «لا»: المعنى نهي ← ناهية جازمة، المعنى خبر ← نافية والفعل مرفوع.</p></div><div class="step"><div class="n">٣</div><p>شوف آخر الفعل: صحيح ← السكون، معتل ← حذف حرف العلة، من الأفعال الخمسة ← حذف النون.</p></div><div class="step"><div class="n">٤</div><p>اتأكد إن الأداة بتجزم فعل واحد: أدوات الشرط بس هي اللي بتجزم فعلين.</p></div></div>
+  </section>
+  <section class="sec" id="b5">
+    <div class="sec-h"><span class="sn">٥</span><h2>أخطاء شائعة</h2><span class="ln"></span></div>
+    <table class="tbl"><thead><tr><th>الخطأ</th><th>الصواب</th></tr></thead><tbody><tr><td>«لا تهملُ» بالضم على إنها نافية</td><td>لو المعنى نهي، فهي ناهية والفعل مجزوم: «لا تهملْ»</td></tr><tr><td>«لم يرميْ» بالسكون</td><td>معتل، فيُجزم بحذف حرف العلة: «لم يرمِ»</td></tr><tr><td>«لن يحضرْ» مجزوم</td><td>«لن» تنصب: «لن يحضرَ»</td></tr><tr><td>«لم يذهبون»</td><td>من الأفعال الخمسة فيُجزم بحذف النون: «لم يذهبوا»</td></tr></tbody></table>
+  </section>
+  <section class="sec" id="b6">
+    <div class="sec-h"><span class="sn">٦</span><h2>أمثلة مجتمعة — اضبط علامة الجزم</h2><span class="ln"></span></div>
+    <table class="tbl"><thead><tr><th>المثال</th><th>الفعل</th><th>العلامة</th></tr></thead><tbody><tr><td>لم يحضرْ محمد</td><td>يحضرْ</td><td>السكون</td></tr><tr><td>لم يرمِ الحجر</td><td>يرمِ</td><td>حذف حرف العلة</td></tr><tr><td>لم يدعُ أحدًا</td><td>يدعُ</td><td>حذف حرف العلة</td></tr><tr><td>لم يذهبوا مبكرًا</td><td>يذهبوا</td><td>حذف النون</td></tr><tr><td>لا تهملْ واجبك</td><td>تهملْ</td><td>السكون (لا الناهية)</td></tr><tr><td>لِيقرأْ كلُّ طالبٍ</td><td>يقرأْ</td><td>السكون (لام الأمر)</td></tr></tbody></table>
+  </section>
+  <section class="sec" id="garrb">
+    <div class="sec-h"><span class="sn">٧</span><h2>جرّب بنفسك</h2><span class="ln"></span></div>
+    <div class="wid-top"><span>دوس على أي تركيب، وشوف الأداة وعلامة الجزم</span><b data-kw="0">٠ من ١٠</b></div>
+    <div class="kws"><button class="kw" type="button" data-lab="مجزوم بالسكون" data-why="«لم» أداة جزم، والفعل صحيح الآخر فعلامة جزمه السكون.">لم يحضرْ الطالب</button><button class="kw" type="button" data-lab="مجزوم بحذف حرف العلة" data-why="معتل الآخر بالياء، فعلامة جزمه حذف حرف العلة.">لم يرمِ الكرة</button><button class="kw" type="button" data-lab="مجزوم بحذف حرف العلة" data-why="معتل بالواو، فيُجزم بحذف حرف العلة.">لم يدعُ غيرَ الله</button><button class="kw" type="button" data-lab="مجزوم بحذف حرف العلة" data-why="معتل بالألف، فيُجزم بحذف حرف العلة.">لم يسعَ في الشر</button><button class="kw" type="button" data-lab="مجزوم بحذف النون" data-why="من الأفعال الخمسة، فعلامة جزمه حذف النون.">لم يذهبوا</button><button class="kw" type="button" data-lab="لا الناهية تجزم" data-why="المعنى نهي، فـ«لا» ناهية جازمة والفعل مجزوم بالسكون.">لا تهملْ واجبك</button><button class="kw" type="button" data-lab="لا النافية — مرفوع" data-why="المعنى خبر، فـ«لا» نافية والفعل مرفوع بالضمة.">لا تهملُ واجبك</button><button class="kw" type="button" data-lab="لام الأمر تجزم" data-why="لام الأمر للطلب، وتجزم المضارع بالسكون.">لِيجتهدْ كلُّ طالبٍ</button><button class="kw" type="button" data-lab="مجزوم بـ«لمّا»" data-why="«لمّا» تجزم وتنفي الماضي المتصل بالحال.">لمّا يصلْ بعد</button><button class="kw" type="button" data-lab="منصوب بـ«لن»" data-why="«لن» أداة نصب تنفي المستقبل، فالفعل منصوب.">لن يحضرَ</button></div>
+    <p class="kmsg">لسه محكمتش على حاجة. ابدأ بأي تركيب.</p>
+  </section>
+  <section class="sec" id="drills">
+    <div class="sec-h"><span class="sn">٨</span><h2>تدريبات الدرس</h2><span class="ln"></span></div>
+    <div class="scorebar"><b data-sc>٠ من ٢٤</b><span>— كل سؤال وسببه تحته</span>
+      <button class="rst" type="button" data-reset>إعادة</button></div>
+    <p class="dnote">كل سؤال على جزم المضارع. دوس على الإجابة، وهتلاقي سببها تحتها. الأسئلة من إعداد المعلم، وكل إجابة متحقَّق منها على القاعدة.</p>
+    <div class="qgrid">
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١</span><span>«لم يحضرْ الطالب» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>السكون</button><button class="opt" type="button"><i>٢</i>حذف النون</button><button class="opt" type="button"><i>٣</i>حذف حرف العلة</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>فعل صحيح الآخر، فيُجزم بالسكون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">٢</span><span>«لم يرمِ الكرة» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>فعل معتل الآخر بالياء، فيُجزم بحذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="3">
+  <div class="qt"><span class="qn">٣</span><span>«لا تهملْ واجبك» — نوع «لا»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>نافية</button><button class="opt" type="button"><i>٢</i>نافية للجنس</button><button class="opt" type="button"><i>٣</i>زائدة</button><button class="opt" type="button"><i>٤</i>ناهية جازمة</button></div>
+  <div class="why"><b>السبب</b>الفعل مجزوم بالسكون، والمعنى نهي، فـ«لا» ناهية جازمة.</div>
+</div>
+<div class="qz" data-a="2">
+  <div class="qt"><span class="qn">٤</span><span>«لا تهملُ واجبك» — إعراب «تهمل»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>منصوب</button><button class="opt" type="button"><i>٢</i>مبني</button><button class="opt" type="button"><i>٣</i>مضارع مرفوع، و«لا» نافية</button><button class="opt" type="button"><i>٤</i>مجزوم بلا الناهية</button></div>
+  <div class="why"><b>السبب</b>المعنى خبر لا نهي، فـ«لا» نافية لا تعمل، والفعل مرفوع بالضمة.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">٥</span><span>«لِيجتهدْ كلُّ طالبٍ» — أداة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>لا الناهية</button><button class="opt" type="button"><i>٢</i>لام الأمر</button><button class="opt" type="button"><i>٣</i>لام التعليل</button><button class="opt" type="button"><i>٤</i>لام الجحود</button></div>
+  <div class="why"><b>السبب</b>اللام هنا للأمر والطلب، وتجزم المضارع بالسكون.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">٦</span><span>«لمّا يصلْ بعد» — إعراب «يصل»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>مبني</button><button class="opt" type="button"><i>٢</i>مضارع مجزوم بـ«لمّا»</button><button class="opt" type="button"><i>٣</i>منصوب</button><button class="opt" type="button"><i>٤</i>مرفوع</button></div>
+  <div class="why"><b>السبب</b>«لمّا» حرف جزم ونفي للماضي المتصل بالحال، فالفعل مجزوم بالسكون.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">٧</span><span>«لم يدعُ غيرَ الله» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>الفتحة</button><button class="opt" type="button"><i>٢</i>حذف حرف العلة</button><button class="opt" type="button"><i>٣</i>السكون</button><button class="opt" type="button"><i>٤</i>حذف النون</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالواو، فعلامة جزمه حذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">٨</span><span>«لم يسعَ في الشر» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>الفتحة</button><button class="opt" type="button"><i>٢</i>حذف حرف العلة (الألف)</button><button class="opt" type="button"><i>٣</i>السكون</button><button class="opt" type="button"><i>٤</i>حذف النون</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالألف، فيُجزم بحذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="2">
+  <div class="qt"><span class="qn">٩</span><span>«لم يذهبوا إلى المدرسة» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة</button><button class="opt" type="button"><i>٢</i>الفتحة</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>السكون</button></div>
+  <div class="why"><b>السبب</b>من الأفعال الخمسة، فعلامة جزمه حذف النون.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">١٠</span><span>«لن يحضرَ» — إعراب «يحضر»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>مبني</button><button class="opt" type="button"><i>٢</i>مضارع منصوب بـ«لن»</button><button class="opt" type="button"><i>٣</i>مجزوم</button><button class="opt" type="button"><i>٤</i>مرفوع</button></div>
+  <div class="why"><b>السبب</b>«لن» حرف نفي ونصب واستقبال، فالفعل منصوب بالفتحة.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">١١</span><span>«لم يكتبْ الدرس» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>الفتحة</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>حذف حرف العلة</button></div>
+  <div class="why"><b>السبب</b>فعل صحيح الآخر مجزوم بالسكون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٢</span><span>«لا تكذبْ على أحد» — نوع «لا»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>ناهية جازمة</button><button class="opt" type="button"><i>٢</i>نافية</button><button class="opt" type="button"><i>٣</i>نافية للجنس</button><button class="opt" type="button"><i>٤</i>عاطفة</button></div>
+  <div class="why"><b>السبب</b>المعنى نهي، فـ«لا» ناهية تجزم الفعل بالسكون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٣</span><span>«لِيكتبْ كلُّ طالبٍ واجبه» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>السكون</button><button class="opt" type="button"><i>٢</i>حذف النون</button><button class="opt" type="button"><i>٣</i>حذف حرف العلة</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>لام الأمر تجزم، والفعل صحيح الآخر فعلامة جزمه السكون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٤</span><span>«لم تكتبي الدرس» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف النون</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف حرف العلة</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>من الأفعال الخمسة (اتصل بياء المخاطبة)، فعلامة جزمه حذف النون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٥</span><span>«لم يكتبا الواجب» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف النون</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف حرف العلة</button><button class="opt" type="button"><i>٤</i>الألف</button></div>
+  <div class="why"><b>السبب</b>من الأفعال الخمسة (اتصل بألف الاثنين)، فعلامة جزمه حذف النون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٦</span><span>«لمّا ينتهِ العمل» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالياء، فيُجزم بحذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">١٧</span><span>«لم يقضِ القاضي بالحق» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالياء، فعلامة جزمه حذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">١٨</span><span>«لا تهملي واجبك» — إعراب «تهملي»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>مبني</button><button class="opt" type="button"><i>٢</i>مجزوم بلا الناهية وحذف النون</button><button class="opt" type="button"><i>٣</i>مرفوع بثبوت النون</button><button class="opt" type="button"><i>٤</i>منصوب</button></div>
+  <div class="why"><b>السبب</b>«لا» ناهية، والفعل من الأفعال الخمسة فعلامة جزمه حذف النون.</div>
+</div>
+<div class="qz" data-a="2">
+  <div class="qt"><span class="qn">١٩</span><span>«لم نهملْ واجبنا» — إعراب «نهمل»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>منصوب</button><button class="opt" type="button"><i>٢</i>مبني</button><button class="opt" type="button"><i>٣</i>مضارع مجزوم بالسكون</button><button class="opt" type="button"><i>٤</i>مرفوع</button></div>
+  <div class="why"><b>السبب</b>«لم» أداة جزم، والفعل صحيح الآخر مجزوم بالسكون.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">٢٠</span><span>«لم يرضَ بالظلم» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة (الألف)</button><button class="opt" type="button"><i>٢</i>السكون</button><button class="opt" type="button"><i>٣</i>حذف النون</button><button class="opt" type="button"><i>٤</i>الفتحة</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالألف، فيُجزم بحذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="1">
+  <div class="qt"><span class="qn">٢١</span><span>«لا تذهبْ إلى هناك» — إعراب «تذهب»</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>مبني</button><button class="opt" type="button"><i>٢</i>مجزوم بلا الناهية بالسكون</button><button class="opt" type="button"><i>٣</i>مرفوع بالضمة</button><button class="opt" type="button"><i>٤</i>منصوب بالفتحة</button></div>
+  <div class="why"><b>السبب</b>«لا» ناهية جازمة، فالفعل مجزوم بالسكون.</div>
+</div>
+<div class="qz" data-a="3">
+  <div class="qt"><span class="qn">٢٢</span><span>«لم يشدُ الطائر» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>السكون</button><button class="opt" type="button"><i>٢</i>حذف النون</button><button class="opt" type="button"><i>٣</i>الفتحة</button><button class="opt" type="button"><i>٤</i>حذف حرف العلة</button></div>
+  <div class="why"><b>السبب</b>معتل الآخر بالواو، فيُجزم بحذف حرف العلة.</div>
+</div>
+<div class="qz" data-a="0">
+  <div class="qt"><span class="qn">٢٣</span><span>«لِتصبرْ على البلاء» — أداة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>لام الأمر</button><button class="opt" type="button"><i>٢</i>لام التعليل</button><button class="opt" type="button"><i>٣</i>لا الناهية</button><button class="opt" type="button"><i>٤</i>لم</button></div>
+  <div class="why"><b>السبب</b>اللام للأمر والطلب، وهي تجزم المضارع بالسكون.</div>
+</div>
+<div class="qz" data-a="2">
+  <div class="qt"><span class="qn">٢٤</span><span>«لم تسمعْ النصيحة» — علامة الجزم</span></div>
+  <div class="opts"><button class="opt" type="button"><i>١</i>حذف حرف العلة</button><button class="opt" type="button"><i>٢</i>الفتحة</button><button class="opt" type="button"><i>٣</i>السكون</button><button class="opt" type="button"><i>٤</i>حذف النون</button></div>
+  <div class="why"><b>السبب</b>فعل صحيح الآخر، فعلامة جزمه السكون.</div>
+</div>
+    </div>
+    <div class="end"><a class="btn" href="B-hub.html">رجوع للوحدة</a></div>
+  </section>
+  </main>
+</div>
+<footer class="foot"><div class="foot-in">
+  <span class="sig">إعداد: مستر محمد الشاذلي</span>
+  <span class="meta"><span>shazly.</span><i>·</i><span>النحو ٥ — إعراب الفعل</span><i>·</i><span>الدرس الثالث</span></span>
+</div></footer>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.rail a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function on(){
+    var y=window.scrollY+140, best=0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) best=i; });
+    links.forEach(function(a,i){ a.classList.toggle('on', i===best); });
+  }
+  window.addEventListener('scroll',on,{passive:true}); on();
+})();
+</script>
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]});}
+  var qs=[].slice.call(document.querySelectorAll('.qz'));
+  var sc=document.querySelector('[data-sc]');
+  function upd(){
+    var done=0, ok=0;
+    qs.forEach(function(q){ if(q.dataset.ans){done++; if(q.dataset.ok) ok++;} });
+    if(sc) sc.textContent=ar(ok)+' من '+ar(qs.length);
+    var d=document.querySelector('[data-done]'); if(d) d.textContent=ar(done);
+  }
+  qs.forEach(function(q){
+    var a=+q.getAttribute('data-a'), opts=[].slice.call(q.querySelectorAll('.opt'));
+    opts.forEach(function(o,i){ o.addEventListener('click',function(){
+      if(q.dataset.ans) return;
+      q.dataset.ans='1'; if(i===a) q.dataset.ok='1';
+      opts.forEach(function(x,j){ x.classList.add(j===a?'ok':(j===i?'no':'dim')); });
+      var w=q.querySelector('.why'); if(w) w.classList.add('show');
+      upd();
+    });});
+  });
+  upd();
+  var rb=document.querySelector('[data-reset]');
+  if(rb) rb.addEventListener('click',function(){
+    qs.forEach(function(q){ delete q.dataset.ans; delete q.dataset.ok;
+      [].slice.call(q.querySelectorAll('.opt')).forEach(function(o){o.classList.remove('ok','no','dim');});
+      var w=q.querySelector('.why'); if(w) w.classList.remove('show'); });
+    upd();
+  });
+
+  var DEMO=[['','يكتبُ','مرفوع','المضارع أصله مرفوع، وعلامة رفعه الضمة الظاهرة.'],
+            ['لن ','يكتبَ','منصوب','«لن» حرف نصب، وعلامة نصبه الفتحة الظاهرة.'],
+            ['لم ','يكتبْ','مجزوم','«لم» حرف جزم، وعلامة جزمه السكون.'],
+            ['لا ','يكتبْ','مجزوم','«لا» ناهية جازمة، وعلامة جزمه السكون.'],
+            ['لِ','يكتبْ','مجزوم','لام الأمر تجزم، وعلامة جزمه السكون.']];
+  var dt=[].slice.call(document.querySelectorAll('.dt'));
+  dt.forEach(function(b){
+    b.addEventListener('click',function(){
+      var i=+b.getAttribute('data-i'), st=DEMO[i], box=b.closest('.demo');
+      if(!box) return;
+      dt.forEach(function(x){ if(x.closest('.demo')===box) x.classList.remove('on'); });
+      b.classList.add('on');
+      box.querySelector('.pre').textContent=st[0];
+      box.querySelector('.verb').textContent=st[1];
+      box.querySelector('.case').textContent=st[2];
+      box.querySelector('.why').textContent=st[3];
+    });
+  });
+  var kws=[].slice.call(document.querySelectorAll('.kw'));
+  kws.forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.classList.contains('picked')) return;
+      var lab=b.getAttribute('data-lab')||'', txt=b.textContent;
+      b.classList.add('picked');
+      if(lab){var t=document.createElement('i'); t.className='ktag'; t.textContent=lab; b.appendChild(t);}
+      var m=document.querySelector('.kmsg');
+      if(m) m.innerHTML='<b>'+txt+'</b> — '+(b.getAttribute('data-why')||'');
+      var k=document.querySelector('[data-kw]');
+      if(k){ k.dataset.n=(+k.dataset.n||0)+1; k.textContent=ar(+k.dataset.n)+' من '+ar(kws.length); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

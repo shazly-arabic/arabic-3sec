@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الوحدة ٦ — الأدوات | shazly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/prep.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body id="top">
+
+<header class="appbar">
+  <div class="appbar-inner">
+    <a class="brandmark" href="index.html" aria-label="shazly">
+      <span class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="shz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1f4f"/><stop offset=".52" stop-color="#8e2350"/><stop offset="1" stop-color="#b4430f"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#shz)"/><path d="M27 14.4c-1.6-1.5-3.8-2.3-6.1-2.3-3.1 0-5.4 1.6-5.4 3.9 0 5.4 11.9 3.1 11.9 9.2 0 3-2.8 5.1-6.6 5.1-2.9 0-5.6-1.1-7.4-3" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="wordmark">shazly<span class="dot">.</span></span>
+    </a>
+    <div class="appbar-meta"><span class="pillx">النحو</span><span class="pillx ghost">الوحدة ٦</span></div>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي">☾</button>
+  </div>
+</header>
+
+<main class="wrapx">
+  <div class="lhead">
+    <div class="crumb"><a href="index.html">الرئيسية</a> / النحو / الوحدة السادسة</div>
+    <h1>الأدوات</h1>
+    <div class="meta"><span class="chipx">صندوق الأدوات</span><span class="chipx">٦ أقسام</span><span class="chipx">٤٨ تدريبًا</span><span class="chipx">بالعامية المصرية</span></div>
+  </div>
+
+  <div class="tocrow">
+    <a href="#box">الصندوق</a><a href="#s1">الاستفهام</a><a href="#s2">النفي</a><a href="#s3">ما ولا وكم</a><a href="#s4">الشرط</a><a href="#s5">التوكيد</a><a href="#s6">الجر</a><a href="#drills">التدريبات</a>
+  </div>
+
+  <div class="lesson">
+
+    <section class="card2">
+      <h2>قبل ما نبدأ — الأداة الواحدة ليها شغلانات</h2>
+      <p>المشكلة في الوحدة دي مش إنك تحفظ الأدوات، المشكلة إن <b>الأداة الواحدة بتعمل كذا شغل</b>. «ما» ممكن تكون استفهامية أو نافية أو موصولة أو مصدرية أو كافّة. و«إنْ» ممكن تكون شرطية أو نافية أو مخففة من الثقيلة. عشان كده السؤال دايمًا بيقول: «حدّد معنى الأداة في السياق».</p>
+      <div class="say">القاعدة اللي ماشية على الوحدة كلها: <b>السياق هو اللي يحدد شغل الأداة</b> — جرّب تحط مكانها كلمة تانية، لو المعنى مشي يبقى ده شغلها.</div>
+    </section>
+
+    <section class="card2" id="box">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V5h8v3M9 14h6"/></svg></span>
+        <h2>صندوق الأدوات — دوس على أداة وشوف كل شغلاناتها</h2>
+      </div>
+      <p class="subt">كل أداة هنا ليها أكتر من معنى. دوس عليها، وشوف كل معنى بمثاله، وإزاي تفرّق بينهم في الامتحان.</p>
+
+      <div class="toolbox" id="toolbox">
+        <div class="tb-grid">
+          <button type="button" data-a="ما" class="on">ما</button>
+          <button type="button" data-a="لا">لا</button>
+          <button type="button" data-a="إنْ">إنْ</button>
+          <button type="button" data-a="كم">كم</button>
+          <button type="button" data-a="قد">قد</button>
+          <button type="button" data-a="من">من</button>
+          <button type="button" data-a="اللام">اللام</button>
+          <button type="button" data-a="الباء">الباء</button>
+        </div>
+        <div class="tb-out" id="tbOut"></div>
+      </div>
+    </section>
+
+    <section class="card2" id="s1">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+        <h2>١ — أدوات الاستفهام</h2>
+      </div>
+<div class="viz" data-v="split" data-a="استفهام تصديقي" data-b="استفهام تصوّري" data-i="الأداة::الهمزة وهل|الإجابة::نعم أو لا|مثال::هل ذاكرتَ؟||الأدوات::من، ما، متى، أين، كيف، كم|الإجابة::تعيين واحد|مثال::أين الكتابُ؟"></div>
+      <p class="subt">الاستفهام نوعين: <b>تصديقي</b> (الإجابة بنعم أو لا) بـ«هل» والهمزة، و<b>تصوّري</b> (الإجابة بتعيين واحد) بباقي الأدوات.</p>
+
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">الهمزة</span><span class="wz-m">تصديقية، وبتدخل على الجملة الاسمية والفعلية، وليها معانٍ بلاغية (إنكار، تقرير، تعجب…)</span><span class="wz-e">«أأنت فاعلٌ هذا؟»</span></div>
+        <div class="wz-r"><span class="wz-w">هل</span><span class="wz-m">تصديقية، ومختصة بالجملة الموجبة (مش بتدخل على المنفي إلا نادرًا)</span><span class="wz-e">«هل ذاكرتَ؟»</span></div>
+        <div class="wz-r"><span class="wz-w">مَن</span><span class="wz-m">للعاقل</span><span class="wz-e">«مَن جاء؟»</span></div>
+        <div class="wz-r"><span class="wz-w">ما / ماذا</span><span class="wz-m">لغير العاقل</span><span class="wz-e">«ما هذا؟»</span></div>
+        <div class="wz-r"><span class="wz-w">متى / أيّان</span><span class="wz-m">للزمان («أيّان» للمستقبل غالبًا)</span><span class="wz-e">«متى تسافر؟» · «أيّان يومُ الدين؟»</span></div>
+        <div class="wz-r"><span class="wz-w">أين / أنّى</span><span class="wz-m">للمكان</span><span class="wz-e">«أين الكتابُ؟»</span></div>
+        <div class="wz-r"><span class="wz-w">كيف</span><span class="wz-m">للحال</span><span class="wz-e">«كيف حالُك؟»</span></div>
+        <div class="wz-r"><span class="wz-w">كم</span><span class="wz-m">للعَدد: استفهامية (تمييزها منصوب) وخبرية (تمييزها مجرور)</span><span class="wz-e">«كم كتابًا قرأتَ؟» · «كم كتابٍ قرأتُ»</span></div>
+        <div class="wz-r"><span class="wz-w">أيّ</span><span class="wz-m">بحسب ما تضاف إليه</span><span class="wz-e">«أيّ الطلابِ نجح؟»</span></div>
+      </div>
+
+      <div class="say">تركاية: أدوات الاستفهام كلها <b>مبنية</b> إلا «أيّ» فمعربة (بحسب موقعها)، والهمزة و«هل» مبتعملوش عمل إعرابي، لكن «مَن» و«ما» ممكن يكونوا مبتدأين أو مفعولين حسب موقعهم.</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="1"><div class="qt">١) «أين الكتابُ؟» — نوع الاستفهام:</div>
+        <div class="opts"><button class="opt">تصديقي</button><button class="opt">تصوّري عن المكان</button><button class="opt">استفهام إنكاري</button><button class="opt">استفهام تعجبي</button></div>
+        <div class="why">«أين» بتسأل عن تعيين مكان، فالإجابة مش «نعم» أو «لا» — ده استفهام تصوّري.</div></div>
+      <div class="qz" data-a="3"><div class="qt">٢) «هل ذاكرتَ الدرس؟» — نوع «هل»:</div>
+        <div class="opts"><button class="opt">حرف نفي</button><button class="opt">اسم استفهام</button><button class="opt">حرف شرط</button><button class="opt">حرف استفهام تصديقي لا محل له من الإعراب</button></div>
+        <div class="why">«هل» حرف استفهام للتصديق، مبني لا محل له من الإعراب.</div></div>
+      <div class="qz" data-a="0"><div class="qt">٣) «كم كتابًا قرأتَ؟» — «كم»:</div>
+        <div class="opts"><button class="opt">استفهامية تمييزها منصوب</button><button class="opt">خبرية تمييزها مجرور</button><button class="opt">كناية عن عدد</button><button class="opt">حرف جر</button></div>
+        <div class="why">علامة الاستفهام + تمييز منصوب «كتابًا» = «كم» استفهامية.</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — الاستفهام" data-i="التصديقي::الهمزة وهل|التصوّري::باقي الأدوات|المعربة::«أيّ» فقط|مَن وما::بحسب الموقع|المعنى البلاغي::إنكار وتقرير وتعجب"></div></section>
+
+    <section class="card2" id="s2">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M7 12h10"/></svg></span>
+        <h2>٢ — أدوات النفي</h2>
+      </div>
+<div class="viz" data-v="radial" data-t="أدوات النفي" data-i="لم::ماضٍ + جزم|لن::مستقبل + نصب|ما::ماضٍ بلا عمل|لا::حال أو نهي أو نفي جنس|ليس::عمل كان|إنْ::نافية بمعنى ما"></div>
+      <p class="subt">كل أداة نفي ليها زمن وليها حكم إعرابي. الفرق بين «لم» و«لن» و«ما» هو أشهر سؤال في الباب.</p>
+
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">لم</span><span class="wz-m">نفي الماضي، وتجزم المضارع</span><span class="wz-e">«لم يحضرْ»</span></div>
+        <div class="wz-r"><span class="wz-w">لمّا</span><span class="wz-m">نفي الماضي المتصل بالحال، وتجزم</span><span class="wz-e">«لمّا يصلْ بعد»</span></div>
+        <div class="wz-r"><span class="wz-w">لن</span><span class="wz-m">نفي المستقبل، وتنصب المضارع</span><span class="wz-e">«لن يحضرَ»</span></div>
+        <div class="wz-r"><span class="wz-w">ما</span><span class="wz-m">نفي الماضي غالبًا (وممكن الحال)، ومبتعملش عمل</span><span class="wz-e">«ما حضرَ» · «ما يحضرُ»</span></div>
+        <div class="wz-r"><span class="wz-w">لا</span><span class="wz-m">نفي الحال، أو الناهية الجازمة، أو النافية للجنس</span><span class="wz-e">«لا يحضرُ» · «لا تحضرْ» · «لا طالبَ مهملٌ»</span></div>
+        <div class="wz-r"><span class="wz-w">ليس</span><span class="wz-m">نفي الحال، وتعمل عمل كان</span><span class="wz-e">«ليس الغنى عن كثرة المال»</span></div>
+        <div class="wz-r"><span class="wz-w">إنْ</span><span class="wz-m">نافية بمعنى «ما»، ومبتعملش عمل</span><span class="wz-e">«إنْ أنت إلا نذيرٌ»</span></div>
+        <div class="wz-r"><span class="wz-w">لاتَ</span><span class="wz-m">نافية للجنس غالبًا، وتعمل عمل إنّ</span><span class="wz-e">« ولاتَ حينَ مناصٍ»</span></div>
+      </div>
+
+      <div class="say">تركاية: «لم» تجزم، و«لن» تنصب، و«ما» مبتعملش. لو السؤال بيسأل عن <b>حكم الفعل</b> فده الفيصل، ولو بيسأل عن <b>الزمن</b> فـ«لم/ما» للماضي و«لن» للمستقبل.</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="2"><div class="qt">٤) الفرق بين «لم يحضرْ» و«لن يحضرَ»:</div>
+        <div class="opts"><button class="opt">الاتنين مجزومين</button><button class="opt">الاتنين منصوبين</button><button class="opt">الأول مجزوم ونفي ماضٍ، والثاني منصوب ونفي مستقبل</button><button class="opt">مفيش فرق في الحكم</button></div>
+        <div class="why">«لم» جازمة للماضي، و«لن» ناصبة للمستقبل.</div></div>
+      <div class="qz" data-a="1"><div class="qt">٥) «إنْ أنت إلا نذيرٌ» — «إنْ»:</div>
+        <div class="opts"><button class="opt">شرطية جازمة</button><button class="opt">نافية بمعنى «ما»</button><button class="opt">مخففة من الثقيلة عاملة</button><button class="opt">زائدة</button></div>
+        <div class="why">«إنْ» هنا نافية، والدليل اقتران الخبر بـ«إلا» (ما أنت إلا نذير).</div></div>
+      <div class="qz" data-a="3"><div class="qt">٦) «لا تحضرْ متأخرًا» — «لا»:</div>
+        <div class="opts"><button class="opt">نافية</button><button class="opt">نافية للجنس</button><button class="opt">زائدة</button><button class="opt">ناهية جازمة</button></div>
+        <div class="why">المعنى نهي، والفعل مجزوم بالسكون، فـ«لا» ناهية.</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — النفي" data-i="لم::جزم ونفي ماضٍ|لن::نصب ونفي مستقبل|ما::بلا عمل|لا::ثلاث وظائف|ليس::عمل كان|الفيصل::الحكم الإعرابي"></div></section>
+
+    <section class="card2" id="s3">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/><circle cx="8" cy="12" r="1.6"/><circle cx="16" cy="12" r="1.6"/></svg></span>
+        <h2>٣ — «ما» و«لا» و«كم»: الأدوات متعددة الشغل</h2>
+      </div>
+<div class="viz" data-v="radial" data-t="معاني ما" data-i="استفهامية::ما هذا؟|نافية::ما حضر أحدٌ|موصولة::ما عندي خيرٌ|مصدرية::أعجبني ما تفعل|كافّة::إنّما"></div>
+      <p class="subt">دول أكتر تلات أدوات بتتسأل، لأن كل واحدة ليها أربع أو خمس معانٍ. وإجابة السؤال بتتحدد بالسياق.</p>
+
+      <h3 class="h3x">أ) «ما»</h3>
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">استفهامية</span><span class="wz-m">بعدها جملة بتسأل</span><span class="wz-e">«ما هذا؟» · «ما فعلتَ؟»</span></div>
+        <div class="wz-r"><span class="wz-w">نافية</span><span class="wz-m">بتنفي الجملة</span><span class="wz-e">«ما حضرَ أحدٌ»</span></div>
+        <div class="wz-r"><span class="wz-w">موصولة</span><span class="wz-m">بمعنى «الذي»</span><span class="wz-e">«ما عندي خيرٌ لك»</span></div>
+        <div class="wz-r"><span class="wz-w">مصدرية</span><span class="wz-m">بمعنى «أنْ» أو «أنّ»</span><span class="wz-e">«أعجبني ما تفعلُ» (فعلك)</span></div>
+        <div class="wz-r"><span class="wz-w">كافّة</span><span class="wz-m">بتكفّ النواسخ عن العمل</span><span class="wz-e">«إنّما الحياةُ كفاحٌ» · «ربّما»</span></div>
+        <div class="wz-r"><span class="wz-w">زائدة</span><span class="wz-m">للتوكيد، وبتمنع الجر بـ«ربّ»</span><span class="wz-e">«ربّما رجلٍ كريمٍ»</span></div>
+      </div>
+
+      <h3 class="h3x">ب) «لا»</h3>
+      <p><b>نافية:</b> «لا يحضرُ» · <b>ناهية جازمة:</b> «لا تحضرْ» · <b>نافية للجنس:</b> «لا طالبَ مهملٌ» · <b>زائدة:</b> للتوكيد في بعض الأساليب: «لا سيما» · <b>عاطفة:</b> «جاء محمدٌ لا عليٌّ».</p>
+
+      <h3 class="h3x">ج) «كم»</h3>
+      <p><b>استفهامية:</b> «كم كتابًا قرأتَ؟» (تمييز منصوب) · <b>خبرية:</b> «كم كتابٍ قرأتُ» (تمييز مجرور، والمعنى كثرة). والتمييز ممكن يكون جارًّا ومجرورًا: «كم من رجلٍ».</p>
+
+      <div class="say">تركاية: في «ربّما» الـ«ما» كافّة كفّت «ربّ» عن الجر فبقى الاسم بعدها مرفوعًا مبتدأً: «ربّما رجلٌ كريمٌ لقيتُ».</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="0"><div class="qt">٧) «أعجبني ما تفعلُ» — «ما»:</div>
+        <div class="opts"><button class="opt">مصدرية</button><button class="opt">استفهامية</button><button class="opt">نافية</button><button class="opt">كافّة</button></div>
+        <div class="why">«ما» والفعل بعدها في تأويل مصدر فاعل لـ«أعجبني» (فعلك)، فهي مصدرية.</div></div>
+      <div class="qz" data-a="2"><div class="qt">٨) «ربّما رجلٌ كريمٌ لقيتُ» — «ما»:</div>
+        <div class="opts"><button class="opt">نافية</button><button class="opt">استفهامية</button><button class="opt">كافّة كفّت «ربّ» عن الجر</button><button class="opt">موصولة</button></div>
+        <div class="why">«ما» الكافّة تكفّ «ربّ» عن العمل، فيبقى الاسم بعدها مبتدأً مرفوعًا.</div></div>
+      <div class="qz" data-a="1"><div class="qt">٩) «كم كتابٍ قرأتُ» — «كم»:</div>
+        <div class="opts"><button class="opt">استفهامية</button><button class="opt">خبرية تمييزها مجرور</button><button class="opt">حرف جر</button><button class="opt">موصولة</button></div>
+        <div class="why">تمييزها مجرور ومعناها الإخبار بكثرة القراءة، فهي خبرية.</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — ما ولا وكم" data-i="ما::خمس وظائف|لا::نافية وناهية ونافية للجنس وعاطفة|كم::استفهامية وخبرية|التمييز::يكشف نوع كم|ما الكافة::تبطل عمل الناسخ"></div></section>
+
+    <section class="card2" id="s4">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><path d="M6 20h12"/></svg></span>
+        <h2>٤ — أدوات الشرط ومعانيها</h2>
+      </div>
+<div class="viz" data-v="split" data-a="جازمة" data-b="غير جازمة" data-i="إنْ، مَن، ما، مهما::تجزم فعلين|متى، أيان، أين::للزمان والمكان|كيفما، حيثما::للحال والمكان|أيّ::بحسب ما تضاف إليه||إذا::للاستقبال|لو::امتناع لامتناع|لولا::امتناع لوجود|كلما::تكرار"></div>
+      <p class="subt">عشر أدوات جازمة، وست أدوات غير جازمة. وكل أداة ليها معنى بيفرق في سؤال «ما معنى الأداة؟».</p>
+
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">إنْ</span><span class="wz-m">أداة الشرط الأصلية</span><span class="wz-e">«إن تذاكرْ تنجحْ»</span></div>
+        <div class="wz-r"><span class="wz-w">إذا</span><span class="wz-m">شرطية غير جازمة، للاستقبال</span><span class="wz-e">«إذا جاء الشتاءُ يكثرُ المطرُ»</span></div>
+        <div class="wz-r"><span class="wz-w">لو</span><span class="wz-m">شرطية غير جازمة، تفيد الامتناع لامتناع</span><span class="wz-e">«لو ذاكرتَ لنجحتَ»</span></div>
+        <div class="wz-r"><span class="wz-w">لولا</span><span class="wz-m">امتناع لوجود</span><span class="wz-e">«لولا اللهُ لهلكتُ»</span></div>
+        <div class="wz-r"><span class="wz-w">كلما</span><span class="wz-m">التكرار</span><span class="wz-e">«كلّما قرأتُ استفدتُ»</span></div>
+        <div class="wz-r"><span class="wz-w">مَن / ما / مهما</span><span class="wz-m">بحسب العاقل وغير العاقل</span><span class="wz-e">«مَن يجتهدْ ينجحْ» · «ما تفعلْ تجدْ»</span></div>
+        <div class="wz-r"><span class="wz-w">متى / أيّان / أين / أنّى / حيثما / كيفما</span><span class="wz-m">للزمان والمكان والحال، جازمة</span><span class="wz-e">«أينَ تذهبْ أذهبْ»</span></div>
+      </div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="3"><div class="qt">١٠) «لو ذاكرتَ لنجحتَ» — «لو»:</div>
+        <div class="opts"><button class="opt">جازمة تجزم فعلين</button><button class="opt">ناصبة</button><button class="opt">حرف جر</button><button class="opt">شرطية غير جازمة تفيد الامتناع لامتناع</button></div>
+        <div class="why">«لو» غير جازمة، والفعلان بعدها ماضيان لم يُجزما لفظًا.</div></div>
+      <div class="qz" data-a="1"><div class="qt">١١) «لولا اللهُ لهلكتُ» — معنى «لولا»:</div>
+        <div class="opts"><button class="opt">التكرار</button><button class="opt">امتناع لوجود</button><button class="opt">الاستفهام</button><button class="opt">النفي</button></div>
+        <div class="why">«لولا» تفيد امتناع الجواب لوجود الشرط: لولا وجود الله لهلكت.</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — الشرط" data-i="الجازمة::عشر أدوات|غير الجازمة::إذا ولو ولولا وكلما|لو::امتناع لامتناع|لولا::امتناع لوجود|كلما::تكرار"></div></section>
+
+    <section class="card2" id="s5">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l2.5 6H21l-5 4 2 7-6-4-6 4 2-7-5-4h6.5z"/></svg></span>
+        <h2>٥ — أدوات التوكيد والقسم</h2>
+      </div>
+<div class="viz" data-v="radial" data-t="أدوات التوكيد" data-i="إنّ وأنّ::توكيد الخبر|لام الابتداء::توكيد المبتدأ|نونا التوكيد::ثقيلة وخفيفة|قد::تحقيق وتقليل|القسم::واو وباء وتاء|أحرف التنبيه::ألا وأما وها"></div>
+      <p class="subt">دي اللي بتقوّي الكلام. وكل واحدة ليها شكلها في الجملة، وده اللي بيتسأل عليه.</p>
+
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">إنّ / أنّ</span><span class="wz-m">توكيد الخبر (وناسخة)</span><span class="wz-e">«إنّ اللهَ غفورٌ»</span></div>
+        <div class="wz-r"><span class="wz-w">لام الابتداء</span><span class="wz-m">توكيد المبتدأ، ومكسورة دايمًا</span><span class="wz-e">«لَأنت أشجعُ من الأسد»</span></div>
+        <div class="wz-r"><span class="wz-w">نونا التوكيد</span><span class="wz-m">الثقيلة (نّ) والخفيفة (نْ)، وتلحق بالفعل</span><span class="wz-e">«لَيفعلَنَّ» · «لَيفعلَنْ»</span></div>
+        <div class="wz-r"><span class="wz-w">قد</span><span class="wz-m">للتحقيق مع الماضي، وللتقليل مع المضارع</span><span class="wz-e">«قد حضرَ» · «قد يصدُقُ الكذوبُ»</span></div>
+        <div class="wz-r"><span class="wz-w">القسم</span><span class="wz-m">واو، باء، تاء + لام القسم في الجواب</span><span class="wz-e">«واللهِ لأجتهدنَّ» · «باللهِ» · «تاللهِ»</span></div>
+        <div class="wz-r"><span class="wz-w">أحرف التنبيه</span><span class="wz-m">ألا، أما، ها</span><span class="wz-e">«ألا إنّ أولياءَ الله»</span></div>
+      </div>
+
+      <div class="say">تركاية: «قد» مع الماضي للتحقيق (تأكيد حصوله)، ومع المضارع للتقليل. واللام المكسورة في أول الجملة لام ابتداء، وفي وسطها لام قسم أو تعليل — والسياق بيحدد.</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="2"><div class="qt">١٢) «قد يصدقُ الكذوبُ» — «قد»:</div>
+        <div class="opts"><button class="opt">للتحقيق</button><button class="opt">حرف نفي</button><button class="opt">للتقليل مع المضارع</button><button class="opt">اسم فعل</button></div>
+        <div class="why">«قد» مع المضارع تفيد التقليل: قد يحدث منه الصدق أحيانًا.</div></div>
+      <div class="qz" data-a="0"><div class="qt">١٣) «واللهِ لأجتهدنَّ» — «لأجتهدن»:</div>
+        <div class="opts"><button class="opt">فعل مضارع مبني على الفتح لاتصاله بنون التوكيد</button><button class="opt">منصوب بلام التعليل</button><button class="opt">مجزوم بلام الأمر</button><button class="opt">مرفوع</button></div>
+        <div class="why">اتصلت به نون التوكيد الثقيلة، فبُني على الفتح في محل رفع (أو نصب/جزم حسب ما قبله).</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — التوكيد" data-i="إنّ وأنّ::ناسخة|لام الابتداء::مكسورة في أول الجملة|قد::مع الماضي تحقيق ومع المضارع تقليل|القسم::ثلاثة أحرف|التنبيه::لا عمل إعرابي"></div></section>
+
+    <section class="card2" id="s6">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12h16"/><path d="M14 8l4 4-4 4"/></svg></span>
+        <h2>٦ — أدوات الجر ومعانيها</h2>
+      </div>
+<div class="viz" data-v="split" data-a="من معانيها" data-b="من معانيها" data-i="من::ابتداء الغاية|من::التبعيض|من::بيان الجنس|الباء::الاستعانة|الباء::السببية||الباء::القسم|الباء::الظرفية|اللام::الملك|اللام::التعليل|حتى::الغاية"></div>
+      <p class="subt">حروف الجر مش كلها بمعنى واحد. «من» ليها تلات معانٍ، و«الباء» ليها خمسة. والسؤال بيطلب المعنى في السياق.</p>
+
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">من</span><span class="wz-m">ابتداء الغاية · التبعيض · بيان الجنس</span><span class="wz-e">«من المسجدِ» · «من المالِ» · «من ثيابٍ»</span></div>
+        <div class="wz-r"><span class="wz-w">إلى</span><span class="wz-m">انتهاء الغاية</span><span class="wz-e">«إلى المدرسةِ»</span></div>
+        <div class="wz-r"><span class="wz-w">عن</span><span class="wz-m">المجاوزة والابتعاد</span><span class="wz-e">«أعرضَ عن الحديثِ»</span></div>
+        <div class="wz-r"><span class="wz-w">على</span><span class="wz-m">الاستعلاء</span><span class="wz-e">«على المنبرِ»</span></div>
+        <div class="wz-r"><span class="wz-w">في</span><span class="wz-m">الظرفية (زمان ومكان)</span><span class="wz-e">«في البيتِ» · «في الصباحِ»</span></div>
+        <div class="wz-r"><span class="wz-w">الباء</span><span class="wz-m">الإلصاق · السببية · الاستعانة · الظرفية · المصاحبة</span><span class="wz-e">«كتبتُ بالقلمِ» · «بظلمِهم» · «باللهِ»</span></div>
+        <div class="wz-r"><span class="wz-w">الكاف</span><span class="wz-m">التشبيه</span><span class="wz-e">«كالقمرِ»</span></div>
+        <div class="wz-r"><span class="wz-w">اللام</span><span class="wz-m">الملك · الاختصاص · التعليل</span><span class="wz-e">«المالُ لزيدٍ» · «جئتُ للتعلمِ»</span></div>
+        <div class="wz-r"><span class="wz-w">ربّ / حتى / واو القسم</span><span class="wz-m">التقليل · الغاية · القسم</span><span class="wz-e">«ربّ رجلٍ» · «حتى المدينةِ» · «واللهِ»</span></div>
+      </div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="3"><div class="qt">١٤) «كتبتُ بالقلمِ» — معنى الباء:</div>
+        <div class="opts"><button class="opt">السببية</button><button class="opt">التشبيه</button><button class="opt">المصاحبة</button><button class="opt">الاستعانة (الآلة)</button></div>
+        <div class="why">القلم آلة الكتابة، فالباء للاستعانة.</div></div>
+      <div class="qz" data-a="1"><div class="qt">١٥) «خذ من مالكِ» — معنى «من»:</div>
+        <div class="opts"><button class="opt">ابتداء الغاية</button><button class="opt">التبعيض</button><button class="opt">بيان الجنس</button><button class="opt">التعليل</button></div>
+        <div class="why">المعنى: خذ بعض مالك، فـ«من» للتبعيض.</div></div>
+    <div class="viz" data-v="chips" data-t="خلاصة بصرية — الجر" data-i="من::ثلاثة معانٍ|الباء::خمسة معانٍ|اللام::ملك وتعليل واختصاص|الكاف::تشبيه|ربّ::تقليل|حتى::غاية"></div></section>
+
+    <h2 id="drills" style="font-family:var(--font-display);font-size:24px;margin:30px 0 6px">تدريبات الوحدة — ٤٨ سؤالًا</h2>
+    <p style="font-size:14px;color:var(--muted);margin:0 0 14px">تلات مجموعات: قاعدة بقاعدة، تجميعي، وتركايز. كل سؤال بيتصحح أول ما تدوس، وبيظهرلك سبب الإجابة.</p>
+    <div class="qnote">الأسئلة دي من <b>إعداد المعلم</b> على نمط أسئلة النماذج الاسترشادية والامتحانات السابقة — مش منقولة من ورقة رسمية.</div>
+
+    <div class="qgroup" id="gA">المجموعة أ — قاعدة بقاعدة</div>
+
+    <div class="qz" data-a="0"><div class="qt">١٦) «هل حضرتَ؟» — إعراب «هل»:</div>
+      <div class="opts"><button class="opt">حرف استفهام مبني لا محل له من الإعراب</button><button class="opt">اسم استفهام في محل رفع مبتدأ</button><button class="opt">حرف نفي</button><button class="opt">حرف شرط جازم</button></div>
+      <div class="why">«هل» حرف استفهام للتصديق، والحروف المبنية لا محل لها من الإعراب.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">١٧) «مَن جاء؟» — إعراب «مَن»:</div>
+      <div class="opts"><button class="opt">حرف لا محل له</button><button class="opt">اسم استفهام مبني في محل رفع مبتدأ</button><button class="opt">مفعول به</button><button class="opt">حرف جر</button></div>
+      <div class="why">«مَن» اسم استفهام للعاقل، وقع مبتدأً، فهو مبني في محل رفع.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">١٨) «أين تسكن؟» — إعراب «أين»:</div>
+      <div class="opts"><button class="opt">حرف جر</button><button class="opt">مبتدأ مرفوع</button><button class="opt">اسم استفهام مبني في محل نصب ظرف مكان</button><button class="opt">خبر مرفوع</button></div>
+      <div class="why">«أين» ظرف مكان مبني، وموقعها نصب على الظرفية.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">١٩) «لم يفهمْ» — إعراب «يفهم»:</div>
+      <div class="opts"><button class="opt">مرفوع</button><button class="opt">منصوب</button><button class="opt">مبني</button><button class="opt">مجزوم بـ«لم» بالسكون</button></div>
+      <div class="why">«لم» حرف جزم ونفي للماضي، والفعل صحيح الآخر فعلامته السكون.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٠) «لن يفهمَ» — إعراب «يفهم»:</div>
+      <div class="opts"><button class="opt">منصوب بـ«لن» بالفتحة</button><button class="opt">مجزوم</button><button class="opt">مرفوع</button><button class="opt">مبني على الفتح</button></div>
+      <div class="why">«لن» حرف نفي ونصب واستقبال، فتنصب المضارع.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢١) «ما فهمَ الدرسَ» — «ما»:</div>
+      <div class="opts"><button class="opt">نافية لا عمل لها</button><button class="opt">استفهامية</button><button class="opt">مصدرية</button><button class="opt">كافّة</button></div>
+      <div class="why">«ما» نفت الجملة الفعلية الماضية، وملها عمل إعرابي.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢٢) «إنّما الحياةُ كفاحٌ» — «ما»:</div>
+      <div class="opts"><button class="opt">نافية</button><button class="opt">مصدرية</button><button class="opt">كافّة كفّت «إنّ» عن العمل</button><button class="opt">موصولة</button></div>
+      <div class="why">«ما» الكافّة أبطلت عمل «إنّ»، فبقي «الحياةُ» مبتدأً مرفوعًا.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٢٣) «كم من رجلٍ لقيتُ» — إعراب «رجل»:</div>
+      <div class="opts"><button class="opt">تمييز منصوب</button><button class="opt">مفعول به</button><button class="opt">مبتدأ</button><button class="opt">اسم مجرور بـ«من» الزائدة، وهو تمييز «كم» الخبرية</button></div>
+      <div class="why">«من» زائدة في تمييز «كم» الخبرية، والاسم مجرور لفظًا.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٤) «إذا جاء الشتاء يكثر المطر» — «إذا»:</div>
+      <div class="opts"><button class="opt">شرطية غير جازمة</button><button class="opt">جازمة تجزم فعلين</button><button class="opt">حرف نفي</button><button class="opt">أداة نصب</button></div>
+      <div class="why">«إذا» ظرف شرط غير جازم، فالفعل بعدها مرفوع.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٢٥) «أينَ تذهبْ أذهبْ» — «أين»:</div>
+      <div class="opts"><button class="opt">اسم استفهام</button><button class="opt">أداة شرط جازمة</button><button class="opt">حرف جر</button><button class="opt">ظرف غير جازم</button></div>
+      <div class="why">سبقت فعلين مجزومين، فهي أداة شرط جازمة بمعنى المكان.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢٦) «قد حضرَ الطالبُ» — «قد»:</div>
+      <div class="opts"><button class="opt">للتقليل</button><button class="opt">اسم فعل</button><button class="opt">للتحقيق مع الماضي</button><button class="opt">حرف نفي</button></div>
+      <div class="why">«قد» مع الماضي تفيد التحقيق وتأكيد حصول الفعل.</div></div>
+
+    <div class="qgroup" id="gB">المجموعة ب — تجميعي</div>
+
+    <div class="qz" data-a="3"><div class="qt">٢٧) «لَأنت أشجعُ من الأسد» — اللام:</div>
+      <div class="opts"><button class="opt">لام التعليل</button><button class="opt">لام القسم</button><button class="opt">لام الجحود</button><button class="opt">لام الابتداء المكسورة للتوكيد</button></div>
+      <div class="why">دخلت على مبتدأ للتوكيد، فهي لام الابتداء.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٨) «باللهِ لأفعلنَّ الخير» — الباء:</div>
+      <div class="opts"><button class="opt">باء القسم</button><button class="opt">باء الاستعانة</button><button class="opt">باء السببية</button><button class="opt">باء الظرفية</button></div>
+      <div class="why">دخلت على لفظ الجلالة مع لام القسم في الجواب، فهي باء القسم.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٢٩) «ما عندي خيرٌ لك» — «ما»:</div>
+      <div class="opts"><button class="opt">نافية</button><button class="opt">موصولة بمعنى «الذي»</button><button class="opt">استفهامية</button><button class="opt">كافّة</button></div>
+      <div class="why">«ما» هنا بمعنى «الذي»: الذي عندي خير لك.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٣٠) «جاء محمدٌ لا عليٌّ» — «لا»:</div>
+      <div class="opts"><button class="opt">ناهية</button><button class="opt">نافية للجنس</button><button class="opt">عاطفة</button><button class="opt">زائدة</button></div>
+      <div class="why">«لا» عاطفة بمعنى «بل»، فما بعدها معطوف على ما قبلها.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣١) «أعرضَ عن الحديث» — معنى «عن»:</div>
+      <div class="opts"><button class="opt">الاستعلاء</button><button class="opt">الظرفية</button><button class="opt">التشبيه</button><button class="opt">المجاوزة والابتعاد</button></div>
+      <div class="why">«عن» تفيد المجاوزة: تجاوز الحديث وأعرض عنه.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٣٢) «بظلمِهم كفروا» — الباء:</div>
+      <div class="opts"><button class="opt">السببية</button><button class="opt">الاستعانة</button><button class="opt">القسم</button><button class="opt">المصاحبة</button></div>
+      <div class="why">الظلم سبب الكفر، فالباء للسببية.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٣٣) «كلّما قرأتُ استفدتُ» — «كلّما»:</div>
+      <div class="opts"><button class="opt">للتمنّي</button><button class="opt">للشرط والتكرار</button><button class="opt">للنفي</button><button class="opt">للاستفهام</button></div>
+      <div class="why">«كلّما» أداة شرط غير جازمة تفيد التكرار كلما تحقق الشرط تحقق الجواب.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٣٤) «أيّانَ يومُ الدين» — «أيّان»:</div>
+      <div class="opts"><button class="opt">استفهام عن المكان</button><button class="opt">استفهام عن الحال</button><button class="opt">استفهام عن الزمان المستقبل</button><button class="opt">حرف شرط</button></div>
+      <div class="why">«أيّان» للاستفهام عن الزمان، وغالبًا عن المستقبل.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣٥) «لا تكسلْ عن العمل» — «لا»:</div>
+      <div class="opts"><button class="opt">نافية</button><button class="opt">نافية للجنس</button><button class="opt">عاطفة</button><button class="opt">ناهية جازمة</button></div>
+      <div class="why">المعنى نهي، والفعل مجزوم بالسكون، فـ«لا» ناهية.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٣٦) «إن تذاكرْ تنجحْ» — «إن»:</div>
+      <div class="opts"><button class="opt">شرطية جازمة تجزم فعلين</button><button class="opt">نافية</button><button class="opt">مخففة من الثقيلة</button><button class="opt">زائدة</button></div>
+      <div class="why">«إن» الشرطية تجزم فعل الشرط وجوابه.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٣٧) «كيف حالُك؟» — «كيف»:</div>
+      <div class="opts"><button class="opt">استفهام عن الزمان</button><button class="opt">استفهام عن الحال</button><button class="opt">استفهام عن المكان</button><button class="opt">حرف جر</button></div>
+      <div class="why">«كيف» اسم استفهام يُسأل به عن الحال.</div></div>
+
+    <div class="qgroup" id="gC">المجموعة ج — تركايز وبنود دقيقة</div>
+
+    <div class="qz" data-a="2"><div class="qt">٣٨) «ما تفعلْ تجدْ» — «ما»:</div>
+      <div class="opts"><button class="opt">نافية</button><button class="opt">موصولة</button><button class="opt">شرطية جازمة</button><button class="opt">استفهامية</button></div>
+      <div class="why">«ما» جزمت فعلين، فهي أداة شرط جازمة لغير العاقل.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣٩) «ولاتَ حينَ مناصٍ» — «لات»:</div>
+      <div class="opts"><button class="opt">ناهية</button><button class="opt">حرف جر</button><button class="opt">زائدة</button><button class="opt">نافية للجنس تعمل عمل «إنّ»</button></div>
+      <div class="why">«لات» من النواسخ النافية للجنس، تنصب الاسم وترفع الخبر.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٤٠) «ألا إنّ أولياءَ الله» — «ألا»:</div>
+      <div class="opts"><button class="opt">حرف تنبيه واستفتاح</button><button class="opt">حرف نفي</button><button class="opt">حرف شرط</button><button class="opt">حرف جر</button></div>
+      <div class="why">«ألا» الاستفتاحية للتنبيه، لا عمل إعرابي لها.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٤١) «قد سافرَ أخي» — «قد»:</div>
+      <div class="opts"><button class="opt">للتحقيق مع الماضي</button><button class="opt">للتقليل</button><button class="opt">للنفي</button><button class="opt">للاستفهام</button></div>
+      <div class="why">«قد» مع الفعل الماضي تفيد التحقيق وتأكيد حصوله.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٤٢) «ربّ رجلٍ كريمٍ لقيتُ» — معنى «ربّ»:</div>
+      <div class="opts"><button class="opt">التكثير</button><button class="opt">الاستفهام</button><button class="opt">التقليل</button><button class="opt">النفي</button></div>
+      <div class="why">«ربّ» تفيد التقليل غالبًا، وقد تفيد التكثير بحسب السياق.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٣) «من ثيابٍ» — معنى «من»:</div>
+      <div class="opts"><button class="opt">التبعيض</button><button class="opt">ابتداء الغاية</button><button class="opt">التعليل</button><button class="opt">بيان الجنس</button></div>
+      <div class="why">«من» هنا لبيان الجنس: الثياب جنس لما قبلها.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٤) «إنْ تهملْ تندمْ» — إعراب «تهمل»:</div>
+      <div class="opts"><button class="opt">مرفوع</button><button class="opt">منصوب</button><button class="opt">مبني</button><button class="opt">مجزوم لأنه فعل الشرط</button></div>
+      <div class="why">«إنْ» الشرطية تجزم فعلين، و«تهمل» فعل الشرط مجزوم بالسكون.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٤٥) «لا سيّما الطالبِ المجتهدِ» — «لا»:</div>
+      <div class="opts"><button class="opt">ناهية</button><button class="opt">زائدة للتوكيد</button><button class="opt">نافية للجنس عاملة</button><button class="opt">عاطفة</button></div>
+      <div class="why">في «لا سيّما» تُعدّ «لا» زائدة للتوكيد عند الأكثر، وفيها خلاف: بعضهم يجعلها نافية عاملة. و«سيّ» اسم منصوب أو مجرور بحسب الاستعمال.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٤٦) «ألم نشرحْ لك صدرك» — الهمزة:</div>
+      <div class="opts"><button class="opt">همزة قطع في فعل</button><button class="opt">همزة وصل</button><button class="opt">همزة استفهام للتقرير</button><button class="opt">همزة نداء</button></div>
+      <div class="why">الهمزة للاستفهام، ومع «لم» تفيد التقرير: ألم نشرح لك صدرك؟</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٧) «سرتُ حتى المدينةِ» — «حتى»:</div>
+      <div class="opts"><button class="opt">ناصبة للمضارع</button><button class="opt">حرف عطف</button><button class="opt">أداة شرط</button><button class="opt">حرف جر للغاية</button></div>
+      <div class="why">دخلت على اسم مجرور، فهي حرف جر بمعنى «إلى».</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٤٨) «كم عامًا صبرتَ؟» — إعراب «عامًا»:</div>
+      <div class="opts"><button class="opt">مفعول به</button><button class="opt">تمييز منصوب، لأن «كم» استفهامية</button><button class="opt">تمييز مجرور</button><button class="opt">حال</button></div>
+      <div class="why">«كم» الاستفهامية تمييزها منصوب، و«عامًا» بيان للعدد المبهم.</div></div>
+
+    <div class="scorebar"><div class="in">
+      <span id="score">0 / 48</span>
+      <button class="btn2 ghost" id="resetQ" type="button" style="margin-inline-start:auto">إعادة</button>
+      <a class="btn2" href="index.html">رجوع للوحدات</a>
+    </div></div>
+
+  </div>
+</main>
+
+<footer class="footx">
+  <div class="wrapx">
+    <span>shazly<span class="dot">.</span> — عربي · تالتة ثانوي</span>
+    <span>الوحدة السادسة: الأدوات</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/viz.js"></script>
+<script>
+(function(){
+  var A = {
+    'ما':[{m:'استفهامية',e:'ما هذا؟ · ما فعلتَ؟',h:'بتسأل، والجملة بعدها بتستنّى إجابة.'},
+           {m:'نافية',e:'ما حضرَ أحدٌ',h:'بتنفي الجملة، ومبتعملش عمل إعرابي.'},
+           {m:'موصولة',e:'ما عندي خيرٌ لك',h:'بمعنى «الذي»، والجملة بعدها صلة لا محل لها.'},
+           {m:'مصدرية',e:'أعجبني ما تفعلُ',h:'بتؤول مع الفعل بمصدر (فعلك).'},
+           {m:'كافّة',e:'إنّما الحياةُ كفاحٌ · ربّما',h:'بتكفّ الناسخ أو الحرف عن العمل، فبتبطل الحركة اللي كان بيعملها.'}],
+    'لا':[{m:'نافية',e:'لا يحضرُ',h:'نفي للحال، والفعل مرفوع.'},
+           {m:'ناهية جازمة',e:'لا تحضرْ متأخرًا',h:'نهي، والفعل مجزوم.'},
+           {m:'نافية للجنس',e:'لا طالبَ مهملٌ',h:'تعمل عمل إنّ: تنصب الاسم وترفع الخبر.'},
+           {m:'عاطفة',e:'جاء محمدٌ لا عليٌّ',h:'بمعنى «بل»، وما بعدها معطوف.'},
+           {m:'زائدة',e:'لا سيّما الطالبِ',h:'للتوكيد، ومبتغيّرش الحكم.'}],
+    'إنْ':[{m:'شرطية جازمة',e:'إن تذاكرْ تنجحْ',h:'تجزم فعلين: الشرط والجواب.'},
+            {m:'نافية',e:'إنْ أنت إلا نذيرٌ',h:'بمعنى «ما»، والدليل اقتران الخبر بـ«إلا».'},
+            {m:'مخففة من الثقيلة',e:'وإنْ كلٌّ لَمّا جميعٌ',h:'الأصل فيها الإهمال، فما بعدها مبتدأ.'}],
+    'كم':[{m:'استفهامية',e:'كم كتابًا قرأتَ؟',h:'تمييزها منصوب، والسؤال عن عدد.'},
+           {m:'خبرية',e:'كم كتابٍ قرأتُ',h:'تمييزها مجرور، والمعنى الإخبار بالكثرة.'}],
+    'قد':[{m:'للتحقيق مع الماضي',e:'قد حضرَ الطالبُ',h:'تأكيد حصول الفعل في الماضي.'},
+           {m:'للتقليل مع المضارع',e:'قد يصدقُ الكذوبُ',h:'بيقلّل من احتمال الحدوث.'}],
+    'من':[{m:'ابتداء الغاية',e:'سافرتُ من القاهرةِ',h:'بداية المسافة أو الزمن.'},
+           {m:'التبعيض',e:'خذ من مالكِ',h:'بعض المال لا كله.'},
+           {m:'بيان الجنس',e:'من ثيابٍ حريرًا',h:'توضّح جنس ما قبلها.'},
+           {m:'استفهامية',e:'مَن جاء؟',h:'للعاقل، وبتسأل.'}],
+    'اللام':[{m:'الملك',e:'المالُ لزيدٍ',h:'تمليك حقيقي.'},
+              {m:'التعليل',e:'جئتُ للتعلمِ',h:'سبب الحدث.'},
+              {m:'لام الابتداء',e:'لَأنت أشجعُ',h:'توكيد المبتدأ، ومكسورة.'},
+              {m:'لام القسم',e:'واللهِ لأفعلنَّ',h:'توكيد الجواب بالقسم.'},
+              {m:'لام الجحود',e:'ما كان ليفشلَ',h:'بعد «ما كان» وتنصب المضارع.'},
+              {m:'لام الأمر',e:'لِيجتهدْ كلُّ طالبٍ',h:'طلب، وتجزم المضارع.'}],
+    'الباء':[{m:'الاستعانة',e:'كتبتُ بالقلمِ',h:'الآلة اللي اتعمل بيها الفعل.'},
+              {m:'السببية',e:'بظلمِهم كفروا',h:'سبب حدوث الفعل.'},
+              {m:'القسم',e:'باللهِ لأجتهدنَّ',h:'قسم، ومعاه لام القسم في الجواب.'},
+              {m:'الظرفية',e:'بالمدينةِ ناسٌ',h:'بمعنى «في».'},
+              {m:'الإلصاق',e:'مررتُ بالدارِ',h:'أصل معنى الباء الإلصاق.'}]
+  };
+  var out=document.getElementById('tbOut');
+  function paint(a){
+    var arr=A[a]||[];
+    out.innerHTML='<div class="tb-head">أداة: <b>'+a+'</b> — '+arr.length+' شغل</div>'+
+      arr.map(function(x){return '<div class="tb-row"><span class="tb-m">'+x.m+'</span><div><div class="tb-e">'+x.e+'</div><div class="tb-h">'+x.h+'</div></div></div>';}).join('');
+  }
+  document.querySelectorAll('#toolbox .tb-grid button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('#toolbox .tb-grid button').forEach(function(x){x.classList.toggle('on',x===b);});
+      paint(b.dataset.a);
+    });
+  });
+  paint('ما');
+})();
+</script>
+</body>
+</html>

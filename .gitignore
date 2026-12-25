@@ -1,0 +1,11 @@
+*.py
+deploy.json
+_u1_old.html
+_u2_old.html
+_u3_old.html
+_pdf_*.html
+_print_*.html
+_drills.html
+lessons/
+*.png
+__pycache__/

@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البلاغة ٢ — الصورة والرمز والأسلوب | shazly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/prep.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body id="top">
+
+<header class="appbar">
+  <div class="appbar-inner">
+    <a class="brandmark" href="index.html" aria-label="shazly">
+      <span class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="shz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1f4f"/><stop offset=".52" stop-color="#8e2350"/><stop offset="1" stop-color="#b4430f"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#shz)"/><path d="M27 14.4c-1.6-1.5-3.8-2.3-6.1-2.3-3.1 0-5.4 1.6-5.4 3.9 0 5.4 11.9 3.1 11.9 9.2 0 3-2.8 5.1-6.6 5.1-2.9 0-5.6-1.1-7.4-3" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="wordmark">shazly<span class="dot">.</span></span>
+    </a>
+    <div class="appbar-meta"><span class="pillx">البلاغة</span><span class="pillx ghost">الفرع ٢</span></div>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي">☾</button>
+  </div>
+</header>
+
+<main class="wrapx">
+  <div class="lhead">
+    <div class="crumb"><a href="index.html">الرئيسية</a> / البلاغة / الفرع الثاني</div>
+    <h1>الصورة والرمز والأسلوب</h1>
+    <div class="meta"><span class="chipx">مطبخ الصورة</span><span class="chipx">٦ أقسام</span><span class="chipx">٤٨ تدريبًا</span><span class="chipx">بالعامية المصرية</span></div>
+  </div>
+
+  <div class="tocrow">
+    <a href="#kitchen">المطبخ</a><a href="#s1">التشبيه</a><a href="#s2">الاستعارة</a><a href="#s3">الكناية والمجاز</a><a href="#s4">الصورة والرمز</a><a href="#s5">الأسلوب</a><a href="#s6">أخطاء ومقارنات</a><a href="#drills">التدريبات</a>
+  </div>
+
+  <div class="lesson">
+
+    <section class="card2">
+      <h2>قبل ما نبدأ — إزاي نعرف نوع الصورة؟</h2>
+      <p>سؤال البلاغة في الامتحان دايمًا بيدور على حاجتين: <b>نوع الصورة</b> و<b>سرّ جمالها</b>. والنوع بيتحدد من شكل التعبير: فيه أداة تشبيه؟ فيه حذف؟ فيه إشارة لصفة ملازمة؟ وكل نوع ليه طريق مختلف في التحليل.</p>
+      <div class="say">القاعدة اللي ماشية على الفرع ده: <b>حدّد النوع أولًا، وبعدها فسّر الأثر</b>. التحليل من غير تحديد النوع بيبقى كلامًا عامًّا، والتحديد من غير أثر بيبقى ناقصًا.</div>
+    </section>
+
+    <section class="card2" id="kitchen">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 10h16M6 10V6h12v4M7 10v10M17 10v10M9 15h6"/></svg></span>
+        <h2>مطبخ الصورة — دوس على النوع وشوف التحليل</h2>
+      </div>
+      <p class="subt">كل نوع صورة بمثاله وتحليله وسرّ جماله. اختار النوع من تحت.</p>
+      <div class="kitchen" id="kitBox">
+        <div class="kit-btns">
+          <button type="button" data-k="تشبيه" class="on">تشبيه</button>
+          <button type="button" data-k="استعارة">استعارة</button>
+          <button type="button" data-k="كناية">كناية</button>
+          <button type="button" data-k="مجاز">مجاز مرسل</button>
+          <button type="button" data-k="رمز">رمز</button>
+        </div>
+        <div class="kit-out" id="kitOut"></div>
+      </div>
+    </section>
+
+    <section class="card2" id="s1">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="12" r="3"/><circle cx="17" cy="12" r="3"/><path d="M10 12h4"/></svg></span>
+        <h2>١ — التشبيه</h2>
+      </div>
+      <p class="subt">التشبيه عقد مقارنة بين طرفين يشتركان في صفة، والأداة أو وجه الشبه قد تُذكر وقد تُحذف — وعلى الحذف بتتحدد الأنواع.</p>
+
+      <div class="viz" data-v="split" data-a="أركان التشبيه" data-b="أنواعه" data-i="المشبّه::الطرف الأول|المشبّه به::الطرف الثاني|الأداة::الكاف، كأنّ، مثل|وجه الشبه::الصفة المشتركة||مرسل::الأداة مذكورة|مؤكد::الأداة محذوفة|بليغ::الأداة ووجه الشبه محذوفان|تمثيلي::وجه الشبه صورة مركبة|ضمني::هيئة منتزعة من متعدد"></div>
+
+      <p><b>أركانه أربعة:</b> المشبّه، والمشبّه به، وأداة التشبيه، ووجه الشبه.</p>
+      <p><b>أنواعه:</b> <b>مرسل</b> (الأداة مذكورة: «العلمُ كالنورِ»)، <b>مؤكد</b> (الأداة محذوفة: «العلمُ نورٌ»)، <b>بليغ</b> (حُذفت الأداة ووجه الشبه معًا: «أنت شمسٌ»)، <b>تمثيلي</b> (وجه الشبه صورة مركبة: «كأنّهم حُمُرٌ مستنفرة»)، <b>ضمني</b> (هيئة منتزعة من أمور متعددة).</p>
+
+      <div class="exs">
+        <div class="ex"><span class="ex-tag">تشبيه بليغ</span>«أنت شمسٌ» — حُذفت الأداة ووجه الشبه، وهو أقوى أنواع التشبيه لأن الصلة بقت مباشرة.</div>
+        <div class="ex"><span class="ex-tag">تشبيه تمثيلي</span>«العلمُ في الصدرِ كالمصباحِ في البيتِ» — وجه الشبه هيئة مركبة من أكثر من عنصر.</div>
+      </div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="2"><div class="qt">١) «العلمُ نورٌ» — نوع التشبيه:</div>
+        <div class="opts"><button class="opt">مرسل</button><button class="opt">تمثيلي</button><button class="opt">بليغ (حُذفت الأداة ووجه الشبه)</button><button class="opt">ضمني</button></div>
+        <div class="why">أصبح الطرف الثاني خبرًا عن الأول، فحُذفت الأداة ووجه الشبه، فهو تشبيه بليغ.</div></div>
+      <div class="qz" data-a="0"><div class="qt">٢) أركان التشبيه:</div>
+        <div class="opts"><button class="opt">المشبّه والمشبّه به والأداة ووجه الشبه</button><button class="opt">المبتدأ والخبر</button><button class="opt">الفاعل والمفعول</button><button class="opt">الحال والتمييز</button></div>
+        <div class="why">أربعة أركان، وقد تُحذف الأداة ووجه الشبه.</div></div>
+    </section>
+
+    <section class="card2" id="s2">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 16c3-8 8-12 16-12-1 8-5 13-13 13z"/><path d="M4 20l6-6"/></svg></span>
+        <h2>٢ — الاستعارة</h2>
+      </div>
+      <p class="subt">الاستعارة تشبيه حُذف أحد طرفيه. ولو حُذف المشبّه به بقت <b>تصريحية</b>، ولو حُذف المشبّه بقت <b>مكنية</b>.</p>
+
+      <div class="viz" data-v="split" data-a="تصريحية" data-b="مكنية" data-i="المحذوف::المشبّه به|الباقي::المشبّه (لفظ المستعار منه)|مثال::رأيتُ أسدًا يخطب|الدلالة::التشبيه صريح||المحذوف::المشبّه|الباقي::المشبّه به أو إحدى صفاته|مثال::قالتِ الريحُ|الدلالة::قرينة تدل على المحذوف"></div>
+
+      <p><b>الاستعارة التصريحية:</b> يُحذف المشبّه به ويُذكر المشبّه بلفظ المشبّه به: «رأيتُ <b>أسدًا</b> يخطب» — الأسد استعارة عن الرجل الشجاع.</p>
+      <p><b>الاستعارة المكنية:</b> يُحذف المشبّه وتُذكر صفة من صفات المشبّه به: «<b>قالتِ الريحُ</b>» — شبّه الريح بإنسان ينطق، ثم حذف الإنسان وأبقى الكلام دليلًا عليه.</p>
+      <p>ومن تقسيماتها: <b>أصلية</b> (في المفرد) و<b>تبعية</b> (في الفعل أو المشتق)، و<b>مرشحة</b> (جاء ما يلائم المستعار منه) و<b>مجردة</b> (جاء ما يلائم المستعار له) و<b>مطلقة</b> (خالية من الملائمين).</p>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="3"><div class="qt">٣) «رأيتُ أسدًا يخطب» — نوع الاستعارة:</div>
+        <div class="opts"><button class="opt">مكنية</button><button class="opt">تمثيلية</button><button class="opt">كناية</button><button class="opt">تصريحية (حُذف المشبّه به)</button></div>
+        <div class="why">ذُكر المشبّه بلفظ المشبّه به (أسد) وحُذف المشبّه به الحقيقي، فهي تصريحية.</div></div>
+      <div class="qz" data-a="1"><div class="qt">٤) «قالتِ الريحُ» — القرينة الدالة على الاستعارة:</div>
+        <div class="opts"><button class="opt">ذكر الريح</button><button class="opt">إسناد القول إلى الريح</button><button class="opt">حذف الأداة</button><button class="opt">وجود الكاف</button></div>
+        <div class="why">إسناد القول (صفة إنسانية) إلى الريح هو القرينة على الاستعارة المكنية.</div></div>
+    </section>
+
+    <section class="card2" id="s3">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 18c4 0 6-3 6-9"/><circle cx="17" cy="7" r="2.4"/></svg></span>
+        <h2>٣ — الكناية والمجاز المرسل</h2>
+      </div>
+      <p class="subt">الكناية: تعبير يُفهم منه معنى ملازم للمعنى الحقيقي. والمجاز المرسل: استعمال اللفظ في غير معناه لعلاقة غير التشبيه.</p>
+
+      <div class="viz" data-v="split" data-a="كناية" data-b="مجاز مرسل" data-i="العلاقة::اللزوم (ملازمة بين المعنيين)|مثال::فلانٌ طويلُ اليد|المعنى::القوة أو السرقة بحسب السياق|الأنواع::عن صفة أو موصوف أو نسبة||العلاقة::غير التشبيه واللزوم|أشهر العلاقات::الكلية والجزئية|مثال::شربتُ ماءَ النيل|المعنى::بعض الماء لا كله"></div>
+
+      <p><b>الكناية:</b> «فلانٌ <b>طويلُ اليد</b>» كناية عن القوة أو السرقة (بحسب السياق)، و«فلانٌ <b>كثيرُ الرماد</b>» كناية عن الكرم. وأنواعها: كناية عن صفة، أو عن موصوف، أو عن نسبة.</p>
+      <p><b>المجاز المرسل:</b> علاقاته كثيرة: <b>الكلية</b> («شربتُ ماءَ النيل»)، <b>الجزئية</b> («فتحتُ البابَ» بمعنى البيت)، <b>السببية</b> («له يدٌ عندي»)، <b>المسببية</b>، <b>المحلية</b>، <b>الحالية</b>، <b>الآلية</b>، <b>اعتبار ما كان</b> («آتوا البيتَ» بمعنى أهل البيت).</p>
+
+      <div class="say">الفرق العملي: الكناية بيُفهم معناها من <b>لزوم</b> المعنى الحقيقي (طويل اليد ← القوة)، والمجاز المرسل بيُفهم من <b>علاقة</b> أخرى (الكل/الجزء/السبب).</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="0"><div class="qt">٥) «فلانٌ كثيرُ الرماد» — نوع الصورة:</div>
+        <div class="opts"><button class="opt">كناية عن الكرم</button><button class="opt">تشبيه بليغ</button><button class="opt">استعارة تصريحية</button><button class="opt">مجاز مرسل</button></div>
+        <div class="why">الكثرة في الرماد دليل على كثرة الطبخ للضيوف، فهي كناية عن الكرم باللزوم.</div></div>
+      <div class="qz" data-a="2"><div class="qt">٦) «شربتُ ماءَ النيل» — العلاقة:</div>
+        <div class="opts"><button class="opt">الكناية عن الصفة</button><button class="opt">استعارة مكنية</button><button class="opt">الكلية (ذكر الكل وأُريد الجزء)</button><button class="opt">الجزئية</button></div>
+        <div class="why">ذُكر الكل (ماء النيل) وأُريد الجزء، فهي علاقة كلية في المجاز المرسل.</div></div>
+    </section>
+
+    <section class="card2" id="s4">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 15l3-4 2 2 3-4"/></svg></span>
+        <h2>٤ — الصورة والرمز والإيحاء</h2>
+      </div>
+      <p class="subt">الصورة هي التعبير عن المعنى بطريقة حسية. والرمز علامة تدل على معنى أبعد من ظاهرها. والإيحاء هو الطاقة الدلالية التي تشيع في النص.</p>
+
+      <div class="viz" data-v="radial" data-t="مستويات الدلالة" data-i="الصورة::تعبير حسي عن المعنى|الرمز::علامة على معنى أبعد|الإيحاء::طاقة دلالية تشيع|الجزئية::صورة واحدة|الكلية::صور مترابطة تبني معنى واحدًا"></div>
+
+      <p><b>الصورة الجزئية:</b> صورة واحدة في بيت أو عبارة. <b>والصورة الكلية:</b> مجموعة صور مترابطة تبني معنى واحدًا في العمل كله.</p>
+      <p><b>الرمز:</b> لفظ يدل على معنى قريب ويُوحي بمعنى آخر بعيد، مثل «الليل» رمزًا للقهر، و«الفجر» رمزًا للحرية. والرمز أوسع من الصورة لأنه يحمل دلالة فكرية وجدانية معًا.</p>
+      <p><b>الإيحاء:</b> ما يشيعه اللفظ من ظلال دلالية في النفس، ويعتمد على السياق والثقافة المشتركة.</p>
+
+      <div class="say">الفرق بين الرمز والإشارة: الإشارة علاقة مباشرة (الدخان يشير إلى النار)، والرمز علاقة غير مباشرة تحتاج تأويلًا.</div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="1"><div class="qt">٧) «الفجر» في قصيدة وطنية — أقرب وصف له:</div>
+        <div class="opts"><button class="opt">تشبيه بليغ</button><button class="opt">رمز للحرية والانعتاق</button><button class="opt">كناية عن الصباح</button><button class="opt">مجاز مرسل</button></div>
+        <div class="why">الفجر يدل على الصباح ويُوحي بمعنى أبعد (الحرية)، فهو رمز.</div></div>
+      <div class="qz" data-a="3"><div class="qt">٨) الصورة الكلية في القصيدة:</div>
+        <div class="opts"><button class="opt">صورة واحدة في بيت واحد</button><button class="opt">عدد الصور الجزئية</button><button class="opt">تشبيه في مطلع القصيدة</button><button class="opt">مجموعة صور مترابطة تبني معنى واحدًا</button></div>
+        <div class="why">الصورة الكلية ناتجة عن ترابط الصور الجزئية في بناء دلالي واحد.</div></div>
+    </section>
+
+    <section class="card2" id="s5">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h13"/></svg></span>
+        <h2>٥ — الأسلوب: خبري وإنشائي</h2>
+      </div>
+      <p class="subt">الكلام نوعان: <b>خبري</b> يحتمل الصدق والكذب، و<b>إنشائي</b> لا يحتملهما. وكل واحد ليه أغراض بلاغية بتتسأل عليها.</p>
+
+      <div class="viz" data-v="split" data-a="خبري" data-b="إنشائي" data-i="التعريف::يحتمل الصدق والكذب|الغرض الأصلي::إخبار المخاطب|أغراض أخرى::التحسر، الفخر، إظهار الضعف، الاسترحام|مثال::«ما كان أغنى عنك»||التعريف::لا يحتمل صدقًا ولا كذبًا|الأنواع::أمر، نهي، استفهام، تمنٍّ، نداء|أغراض::التمني، التحضيض، التوبيخ، التعجب|مثال::«هلّا اجتهدتَ»"></div>
+
+      <p><b>الأساليب الإنشائية:</b> الأمر («اجتهدْ»)، والنهي («لا تكسلْ»)، والاستفهام («هل ذاكرتَ؟»)، والتمني («ليت الشبابَ يعودُ»)، والنداء («يا طالبُ»). وكل واحد بيخرج عن معناه الأصلي لمعنى بلاغي بحسب السياق: الأمر للتمني أو التهديد أو التعجب، والاستفهام للإنكار أو التقرير.</p>
+
+      <h3 class="h3x">ألوان بلاغية بتتسأل عليها</h3>
+      <div class="wz">
+        <div class="wz-r"><span class="wz-w">الالتفات</span><span class="wz-m">الانتقال من ضمير لضمير أو من خطاب لغيب</span><span class="wz-e">«وَلَا تَكُونُوا كَالَّذِينَ نَسُوا اللَّهَ» ← «فَأَنسَاهُمْ أَنفُسَهُمْ»</span></div>
+        <div class="wz-r"><span class="wz-w">التقديم والتأخير</span><span class="wz-m">تقديم ما حقه التأخير للعناية</span><span class="wz-e">«إِيَّاكَ نَعْبُدُ» — تقديم المعبود للاهتمام</span></div>
+        <div class="wz-r"><span class="wz-w">الإيجاز</span><span class="wz-m">حذف أو اختصار مع بقاء المعنى</span><span class="wz-e">«وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ»</span></div>
+        <div class="wz-r"><span class="wz-w">الإطناب</span><span class="wz-m">زيادة لفظ يفيد معنى جديدًا</span><span class="wz-e">«وَمَا أَدْرَاكَ مَا يَوْمُ الدِّينِ»</span></div>
+        <div class="wz-r"><span class="wz-w">المساواة</span><span class="wz-m">تساوي اللفظ والمعنى</span><span class="wz-e">«الدرسُ مفيدٌ»</span></div>
+      </div>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="2"><div class="qt">٩) «إيّاكَ نعبد» — موضع البلاغة:</div>
+        <div class="opts"><button class="opt">إيجاز</button><button class="opt">إطناب</button><button class="opt">تقديم وتأخير للعناية والاهتمام</button><button class="opt">التفات</button></div>
+        <div class="why">قُدّم المفعول (إياك) على الفعل لإفادة الحصر والاهتمام.</div></div>
+      <div class="qz" data-a="0"><div class="qt">١٠) الكلام الخبري:</div>
+        <div class="opts"><button class="opt">يحتمل الصدق والكذب</button><button class="opt">لا يحتملهما</button><button class="opt">لا معنى له</button><button class="opt">دايمًا إنشائي</button></div>
+        <div class="why">الخبري يحتمل الصدق والكذب بخلاف الإنشائي.</div></div>
+      <div class="qz" data-a="1"><div class="qt">١١) «هلّا اجتهدتَ» — الغرض البلاغي:</div>
+        <div class="opts"><button class="opt">الاستفهام الحقيقي</button><button class="opt">التحضيض والحث</button><button class="opt">النفي</button><button class="opt">التمني</button></div>
+        <div class="why">«هلّا» تفيد التحضيض أي الحث على الفعل.</div></div>
+    </section>
+
+    <section class="card2" id="s6">
+      <div class="sec-head">
+        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+        <h2>٦ — أخطاء ومقارنات</h2>
+      </div>
+
+      <div class="viz" data-v="chips" data-t="خلاصة بصرية — الفرع الثاني" data-i="التشبيه::أربعة أركان، والحذف يحدد النوع|الاستعارة::حذف أحد الطرفين|الكناية::لزوم المعنى|المجاز::علاقة غير التشبيه|الرمز::دلالة أبعد|الأسلوب::خبري وإنشائي"></div>
+
+      <ul class="mist">
+        <li><b>يخلط بين التشبيه البليغ والاستعارة:</b> البليغ فيه الطرفان مذكوران، والاستعارة حُذف أحد طرفيها.</li>
+        <li><b>يظن كل «كأنّ» تشبيهًا:</b> «كأنّ» تفيد التشبيه غالبًا، لكن السياق قد يجعلها للتحقيق.</li>
+        <li><b>يخلط بين الكناية والمجاز المرسل:</b> الكناية باللزوم، والمجاز بعلاقة أخرى (كلية، سببية…).</li>
+        <li><b>يحلل الصورة من غير تحديد نوعها:</b> لازم النوع أولًا ثم الأثر.</li>
+        <li><b>يعدّ الاستفهام الإنشائي استفهامًا حقيقيًّا:</b> الغرض البلاغي هو المطلوب في السؤال.</li>
+      </ul>
+
+      <h3 class="h3x">اختبار سريع</h3>
+      <div class="qz" data-a="3"><div class="qt">١٢) الفرق بين التشبيه البليغ والاستعارة:</div>
+        <div class="opts"><button class="opt">مفيش فرق</button><button class="opt">البليغ يحذف الأداة فقط</button><button class="opt">الاستعارة تذكر الطرفين</button><button class="opt">البليغ يذكر الطرفين، والاستعارة تحذف أحدهما</button></div>
+        <div class="why">في البليغ ذُكر الطرفان وحُذفت الأداة ووجه الشبه؛ وفي الاستعارة حُذف أحد الطرفين.</div></div>
+      <div class="qz" data-a="1"><div class="qt">١٣) «وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ» — أسلوب:</div>
+        <div class="opts"><button class="opt">إطناب</button><button class="opt">إيجاز بالحذف مع وفاء المعنى</button><button class="opt">مساواة</button><button class="opt">التفات</button></div>
+        <div class="why">تعبير موجز يحمل معنى كبيرًا، فهو من الإيجاز البليغ.</div></div>
+    </section>
+
+    <h2 id="drills" style="font-family:var(--font-display);font-size:24px;margin:30px 0 6px">تدريبات الفرع — ٤٨ سؤالًا</h2>
+    <p style="font-size:14px;color:var(--muted);margin:0 0 14px">تلات مجموعات: قاعدة بقاعدة، تجميعي، وتركايز. كل سؤال بيتصحح أول ما تدوس، وبيظهرلك سبب الإجابة.</p>
+    <div class="qnote">الأسئلة دي من <b>إعداد المعلم</b> على نمط أسئلة النماذج الاسترشادية والامتحانات السابقة — مش منقولة من ورقة رسمية.</div>
+
+    <div class="qgroup" id="gA">المجموعة أ — قاعدة بقاعدة</div>
+
+    <div class="qz" data-a="0"><div class="qt">١٤) «العلمُ كالنورِ في الهداية» — نوع التشبيه:</div>
+      <div class="opts"><button class="opt">مرسل (الأداة مذكورة)</button><button class="opt">مؤكد</button><button class="opt">بليغ</button><button class="opt">ضمني</button></div>
+      <div class="why">ذُكرت الأداة «الكاف»، فهو تشبيه مرسل.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">١٥) «العلمُ نورٌ» — المحذوف من أركان التشبيه:</div>
+      <div class="opts"><button class="opt">الأداة ووجه الشبه</button><button class="opt">المشبّه فقط</button><button class="opt">المشبّه به فقط</button><button class="opt">لا شيء</button></div>
+      <div class="why">حُذفت الأداة ووجه الشبه، فالتشبيه بليغ.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">١٦) «كأنّهم حُمُرٌ مستنفرة» — نوع التشبيه:</div>
+      <div class="opts"><button class="opt">تمثيلي، لأن وجه الشبه صورة مركبة</button><button class="opt">بليغ</button><button class="opt">ضمني</button><button class="opt">مرسل مفصل</button></div>
+      <div class="why">وجه الشبه هيئة مركبة من نفور وسرعة، فهو تشبيه تمثيلي.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">١٧) الاستعارة المكنية:</div>
+      <div class="opts"><button class="opt">يُحذف المشبّه به</button><button class="opt">يُحذف المشبّه وتُذكر صفة من صفات المشبّه به</button><button class="opt">تُحذف الأداة</button><button class="opt">تُحذف القرينة</button></div>
+      <div class="why">في المكنية يُحذف المشبّه وتبقى صفة أو قرينة تدل عليه.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">١٨) «ابتسمَ الصباحُ» — نوع الصورة:</div>
+      <div class="opts"><button class="opt">تشبيه بليغ</button><button class="opt">استعارة مكنية</button><button class="opt">كناية</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">شُبّه الصباح بإنسان يبتسم، وحُذف المشبّه به وأُبقيت صفته.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">١٩) «أسدٌ» في «رأيتُ أسدًا يخطب» — استعارة:</div>
+      <div class="opts"><button class="opt">مكنية</button><button class="opt">تصريحية</button><button class="opt">تبعية</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">ذُكر المشبّه بلفظ المشبّه به، فهي تصريحية.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢٠) «فلانٌ طويلُ اليد» — كناية عن:</div>
+      <div class="opts"><button class="opt">طول الجسم</button><button class="opt">الكرم دايمًا</button><button class="opt">القوة أو السرقة بحسب السياق</button><button class="opt">العلم</button></div>
+      <div class="why">الكناية تُفهم من لزوم المعنى، والسياق هو الذي يحدد المراد.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢١) «آتوا البيتَ» بمعنى أهل البيت — العلاقة:</div>
+      <div class="opts"><button class="opt">الكلية</button><button class="opt">الجزئية</button><button class="opt">المحلية</button><button class="opt">السببية</button></div>
+      <div class="why">ذُكر المحل وأُريد الحال فيه، فهي علاقة محلية.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢٢) «الليل» رمزًا للقهر — لأن الرمز:</div>
+      <div class="opts"><button class="opt">تشبيه صريح</button><button class="opt">كناية عن صفة</button><button class="opt">يدل على معنى قريب ويُوحي بمعنى أبعد</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">الرمز يحمل دلالتين: قريبة ظاهرة وبعيدة موحية.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٢٣) «إِيَّاكَ نَعْبُدُ» — موضع البلاغة:</div>
+      <div class="opts"><button class="opt">إطناب</button><button class="opt">التفات</button><button class="opt">تقديم وتأخير يفيد الحصر</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">تقديم المفعول على فعله يفيد الحصر والاهتمام.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٢٤) الكلام الإنشائي:</div>
+      <div class="opts"><button class="opt">يحتمل الصدق والكذب</button><button class="opt">خبر محض</button><button class="opt">لا معنى له</button><button class="opt">لا يحتمل صدقًا ولا كذبًا</button></div>
+      <div class="why">الإنشائي (أمر، نهي، استفهام، تمنٍّ، نداء) لا يحتمل الصدق والكذب.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٢٥) «لا تكسلْ» — أسلوب:</div>
+      <div class="opts"><button class="opt">خبري</button><button class="opt">استفهام</button><button class="opt">تمنٍّ</button><button class="opt">إنشائي نهي</button></div>
+      <div class="why">النهي من الأساليب الإنشائية الطلبية.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٢٦) «ليت الشبابَ يعودُ» — أسلوب:</div>
+      <div class="opts"><button class="opt">أمر</button><button class="opt">نهي</button><button class="opt">استفهام</button><button class="opt">تمنٍّ</button></div>
+      <div class="why">«ليت» للتمني، وهو أسلوب إنشائي غير طلبي.</div></div>
+
+    <div class="qgroup" id="gB">المجموعة ب — تجميعي</div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٧) «العلمُ في الصدرِ كالمصباحِ في البيتِ» — نوع التشبيه:</div>
+      <div class="opts"><button class="opt">تمثيلي</button><button class="opt">بليغ</button><button class="opt">ضمني</button><button class="opt">مؤكد</button></div>
+      <div class="why">وجه الشبه هيئة مركبة (الإضاءة والهداية)، فهو تمثيلي.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٨) «له يدٌ عندي» بمعنى النعمة — العلاقة:</div>
+      <div class="opts"><button class="opt">السببية أو الآلية</button><button class="opt">الكلية</button><button class="opt">الكناية عن الصفة</button><button class="opt">استعارة مكنية</button></div>
+      <div class="why">اليد آلة الإعطاء، فذُكرت الآلة وأُريد أثرها، وهي من علاقات المجاز المرسل.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٢٩) «ما كان أغنى عنك» — الأسلوب والغرض:</div>
+      <div class="opts"><button class="opt">خبري خرج إلى التحسر</button><button class="opt">إنشائي أمر</button><button class="opt">استفهام حقيقي</button><button class="opt">تمنٍّ</button></div>
+      <div class="why">الجملة خبرية في صورتها، خرجت إلى التحسر والتوجع.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٣٠) الصورة الجزئية:</div>
+      <div class="opts"><button class="opt">مجموعة صور في القصيدة</button><button class="opt">صورة واحدة في عبارة أو بيت</button><button class="opt">عنوان القصيدة</button><button class="opt">الوزن</button></div>
+      <div class="why">الجزئية صورة مفردة، والكلية ترابط صور لبناء معنى واحد.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٣١) «فَأَنسَاهُمْ أَنفُسَهُمْ» بعد «نَسُوا اللَّهَ» — لون بلاغي:</div>
+      <div class="opts"><button class="opt">إطناب</button><button class="opt">التفات ومقابلة في المعنى</button><button class="opt">كناية</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">انتقال في الأسلوب مع مقابلة بين نسيانهم الله ونسيانهم أنفسهم.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٣٢) «هل ذاكرتَ؟» — الغرض الأصلي:</div>
+      <div class="opts"><button class="opt">الإنكار</button><button class="opt">الاستفهام الحقيقي</button><button class="opt">التمني</button><button class="opt">النهي</button></div>
+      <div class="why">الغرض الأصلي هو الاستفهام، وقد يخرج لغرض بلاغي بحسب السياق.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٣৩) الاستعارة التبعية تكون في:</div>
+      <div class="opts"><button class="opt">الأسماء الجامدة</button><button class="opt">الحروف</button><button class="opt">الفعل أو المشتق</button><button class="opt">الضمائر</button></div>
+      <div class="why">التبعية في الفعل أو المشتق، والأصلية في الأسماء.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٣٤) الكناية عن نسبة:</div>
+      <div class="opts"><button class="opt">«فلانٌ طويلُ اليد»</button><button class="opt">«شربتُ ماءَ النيل»</button><button class="opt">«في البيتِ كرمٌ»</button><button class="opt">«العلمُ نورٌ»</button></div>
+      <div class="why">الكناية عن نسبة تُنسب الصفة إلى مكان أو شخص لتلازمهما، كالكرم للبيت.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣٥) الإطناب:</div>
+      <div class="opts"><button class="opt">حذف كلمة</button><button class="opt">اختصار المعنى</button><button class="opt">تساوي اللفظ والمعنى</button><button class="opt">زيادة لفظ يفيد معنى جديدًا</button></div>
+      <div class="why">الإطناب زيادة تفيد معنى، لا حشوًا.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣٦) «وَمَا أَدْرَاكَ مَا يَوْمُ الدِّينِ» — الأسلوب:</div>
+      <div class="opts"><button class="opt">إيجاز</button><button class="opt">مساواة</button><button class="opt">خبري محض</button><button class="opt">إطناب يفيد التهويل</button></div>
+      <div class="why">تكرار الاستفهام يفيد التهويل والتشويق، وهو من الإطناب.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٣٧) «الدرسُ مفيدٌ» — الأسلوب من حيث الإيجاز والإطناب:</div>
+      <div class="opts"><button class="opt">إيجاز</button><button class="opt">إطناب</button><button class="opt">حشو</button><button class="opt">مساواة</button></div>
+      <div class="why">الألفاظ مساوية للمعنى، فلا إيجاز ولا إطناب.</div></div>
+
+    <div class="qgroup" id="gC">المجموعة ج — تركايز وبنود دقيقة</div>
+
+    <div class="qz" data-a="0"><div class="qt">٣٨) «أنت شمسٌ» — نوع التشبيه وسبب قوّته:</div>
+      <div class="opts"><button class="opt">بليغ، لأنه أقوى أنواع التشبيه لحذف الأداة ووجه الشبه</button><button class="opt">مرسل لأنه واضح</button><button class="opt">ضمني</button><button class="opt">تمثيلي</button></div>
+      <div class="why">البليغ يحذف الأداة ووجه الشبه فتكون الصلة مباشرة، وهو أقواها.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٣٩) «الريحُ تُصفّقُ» — نوع الصورة:</div>
+      <div class="opts"><button class="opt">استعارة مكنية</button><button class="opt">تصريحية</button><button class="opt">كناية عن نسبة</button><button class="opt">تشبيه بليغ</button></div>
+      <div class="why">أُسند التصفيق (صفة إنسانية) إلى الريح، فحُذف المشبّه به وأُبقيت صفته.</div></div>
+
+    <div class="qz" data-a="0"><div class="qt">٤٠) «فتحتُ البابَ» بمعنى فتحتُ البيتَ — العلاقة:</div>
+      <div class="opts"><button class="opt">الجزئية (ذكر الجزء وأُريد الكل)</button><button class="opt">الكلية</button><button class="opt">السببية</button><button class="opt">الكناية</button></div>
+      <div class="why">ذُكر الجزء (الباب) وأُريد الكل (البيت)، فهي علاقة جزئية.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٤١) الرمز أوسع من الصورة لأنه:</div>
+      <div class="opts"><button class="opt">أطول لفظًا</button><button class="opt">يحمل دلالة فكرية ووجدانية معًا</button><button class="opt">يعتمد على التشبيه</button><button class="opt">يُفهم مباشرة</button></div>
+      <div class="why">الرمز يجمع بين الدلالة الحسية والإيحاء الفكري والوجداني.</div></div>
+
+    <div class="qz" data-a="1"><div class="qt">٤٢) «هلّا سعيتَ إلى الخير» — الغرض:</div>
+      <div class="opts"><button class="opt">الاستفهام الحقيقي</button><button class="opt">التحضيض والحث</button><button class="opt">الإنكار</button><button class="opt">التمني</button></div>
+      <div class="why">«هلّا» للتحضيض، أي الحث على الفعل.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٤٣) «أينَ المفرُّ» في سياق الهزيمة — الغرض:</div>
+      <div class="opts"><button class="opt">الاستفهام عن المكان</button><button class="opt">التمني</button><button class="opt">النفي والاستنكار (لا مفر)</button><button class="opt">الأمر</button></div>
+      <div class="why">الاستفهام خرج عن معناه إلى النفي والاستنكار.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٤٤) الفرق بين الإيجاز والحذف:</div>
+      <div class="opts"><button class="opt">لا فرق</button><button class="opt">الحذف أطول</button><button class="opt">الإيجاز يُحذف به ما يستغنى عنه مع وفاء المعنى</button><button class="opt">الإيجاز زيادة لفظ</button></div>
+      <div class="why">الإيجاز حذف ما يمكن الاستغناء عنه مع بقاء المعنى كاملًا.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٥) الالتفات في «نَسُوا اللَّهَ فَأَنسَاهُمْ أَنفُسَهُمْ»:</div>
+      <div class="opts"><button class="opt">إطناب</button><button class="opt">كناية</button><button class="opt">مجاز مرسل</button><button class="opt">مقابلة بين النسيانين مع تغيير في الأسلوب</button></div>
+      <div class="why">جاءت الجملة الثانية مقابلة للأولى في المعنى مع تحول في الأسلوب.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٦) «ابتسمَ الصباحُ» — القرينة على الاستعارة:</div>
+      <div class="opts"><button class="opt">كلمة الصباح</button><button class="opt">وجود الكاف</button><button class="opt">حذف الأداة</button><button class="opt">إسناد الابتسام إلى الصباح</button></div>
+      <div class="why">الإسناد إلى غير العاقل هو القرينة الدالة على الاستعارة المكنية.</div></div>
+
+    <div class="qz" data-a="2"><div class="qt">٤٧) «في البيتِ كرمٌ» — نوع الكناية:</div>
+      <div class="opts"><button class="opt">كناية عن صفة</button><button class="opt">كناية عن موصوف</button><button class="opt">كناية عن نسبة</button><button class="opt">مجاز مرسل</button></div>
+      <div class="why">نُسب الكرم إلى البيت لملازمته أهله، فهي كناية عن نسبة.</div></div>
+
+    <div class="qz" data-a="3"><div class="qt">٤٨) «يا طالبُ، اجتهدْ» — نوع الأسلوب:</div>
+      <div class="opts"><button class="opt">خبري</button><button class="opt">استفهام</button><button class="opt">تمنٍّ</button><button class="opt">إنشائي: نداء وأمر</button></div>
+      <div class="why">النداء والأمر من الأساليب الإنشائية الطلبية.</div></div>
+
+    <div class="scorebar"><div class="in">
+      <span id="score">0 / 48</span>
+      <button class="btn2 ghost" id="resetQ" type="button" style="margin-inline-start:auto">إعادة</button>
+      <a class="btn2" href="index.html">رجوع للوحدات</a>
+    </div></div>
+
+  </div>
+</main>
+
+<footer class="footx">
+  <div class="wrapx">
+    <span>shazly<span class="dot">.</span> — عربي · تالتة ثانوي</span>
+    <span>البلاغة — الفرع الثاني: الصورة والرمز والأسلوب</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/viz.js"></script>
+<script>
+(function(){
+  var K = {
+    'تشبيه':{d:'عقد مقارنة بين طرفين يشتركان في صفة.',e:'العلمُ كالنورِ في الهداية',a:'تشبيه مرسل: الأداة «الكاف» مذكورة. سرّ جماله: تقريب المعنى المجرد (العلم) بحسّ ملموس (النور).',t:'4 أركان: مشبّه + مشبّه به + أداة + وجه شبه'},
+    'استعارة':{d:'تشبيه حُذف أحد طرفيه.',e:'رأيتُ أسدًا يخطب · ابتسمَ الصباحُ',a:'الأولى تصريحية (حُذف المشبّه به)، والثانية مكنية (حُذف المشبّه وأُبقيت صفته).',t:'تصريحية / مكنية'},
+    'كناية':{d:'تعبير يُفهم منه معنى ملازم للمعنى الحقيقي.',e:'فلانٌ كثيرُ الرماد',a:'كناية عن الكرم: كثرة الرماد تلزم عنها كثرة الطبخ للضيوف. سرّ جمالها: إيصال المعنى بالدليل لا بالتصريح.',t:'عن صفة / موصوف / نسبة'},
+    'مجاز':{d:'استعمال اللفظ في غير معناه لعلاقة غير التشبيه.',e:'شربتُ ماءَ النيل',a:'مجاز مرسل بعلاقة كلية: ذُكر الكل وأُريد الجزء.',t:'كلية / جزئية / سببية / محلية'},
+    'رمز':{d:'علامة تدل على معنى قريب وتُوحي بمعنى أبعد.',e:'الليلُ رمزًا للقهر · الفجرُ رمزًا للحرية',a:'الرمز يحمل دلالة فكرية ووجدانية معًا، ويحتاج تأويلًا لا مجرد ملاحظة.',t:'أوسع من الصورة'}
+  };
+  var out=document.getElementById('kitOut');
+  function paint(k){
+    var d=K[k]; if(!d) return;
+    out.innerHTML='<div class="kt">'+k+'</div><p><b>التعريف:</b> '+d.d+'</p><div class="ke">'+d.e+'</div><p><b>التحليل:</b> '+d.a+'</p><div class="kw">'+d.t+'</div>';
+  }
+  document.querySelectorAll('#kitBox .kit-btns button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('#kitBox .kit-btns button').forEach(function(x){x.classList.toggle('on',x===b);});
+      paint(b.dataset.k);
+    });
+  });
+  paint('تشبيه');
+})();
+</script>
+</body>
+</html>

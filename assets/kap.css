@@ -12,9 +12,9 @@
 .kap *{box-sizing:border-box}
 .kap .kcover{position:relative;padding:0 0 26px;border-bottom:1px solid var(--k-line);
   background-image:radial-gradient(rgba(200,16,46,.05) 1px, transparent 1px);background-size:16px 16px}
-.kap .kban{height:120px;background:linear-gradient(90deg,var(--k-crim2),#d81e3f 46%,#e8506a);
+.kap .kban{position:relative;z-index:1;height:120px;background:linear-gradient(90deg,var(--k-crim2),#d81e3f 46%,#e8506a);
   clip-path:polygon(0 0,100% 0,100% 100%,0 58%)}
-.kap .kemb{position:absolute;top:18px;inset-inline-start:26px;width:86px;height:86px;border-radius:50%;
+.kap .kemb{position:absolute;z-index:5;top:18px;inset-inline-start:26px;width:86px;height:86px;border-radius:50%;
   background:radial-gradient(circle at 32% 28%,#2aa487,var(--k-green));border:3px solid rgba(255,255,255,.92);
   display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .kap .kemb span{color:#fff;font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:44px;line-height:1;margin-top:-8px}

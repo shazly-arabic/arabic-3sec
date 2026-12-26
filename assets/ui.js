@@ -66,7 +66,10 @@
     var io = new IntersectionObserver(function (rows) {
       rows.forEach(function (r) { if (r.isIntersecting) { r.target.classList.add('rv-in'); io.unobserve(r.target); } });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-    document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+    document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('rv-anim'); io.observe(el); });
+    setTimeout(function () {
+      document.querySelectorAll('.rv-anim:not(.rv-in)').forEach(function (el) { el.classList.add('rv-in'); });
+    }, 4000);
   } else {
     document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('rv-in'); });
   }

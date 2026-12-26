@@ -1211,8 +1211,9 @@ p, li, .lesson-lead, .subject-lead { text-wrap: pretty; }
 }
 
 /* ---------- ظهور تدريجي مع السكرول (بيتظبط من JS، ولو JS وقع المحتوى بيبان عادي) ---------- */
-.rv { opacity: 0; transform: translateY(20px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
-.rv.rv-in { opacity: 1; transform: none; }
+.rv { opacity: 1; transform: none; }
+.rv.rv-anim { opacity: 0; transform: translateY(20px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+.rv.rv-anim.rv-in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } }
 
 /* ---------- الموبايل: مساحة الأمان تحت، وتخفيف المؤثرات ---------- */

@@ -1,0 +1,22 @@
+/* shazly — ستايلات امتحانات الشوامل (حاوية المحرك + المؤقّت + تباين الهيد) */
+
+/* ===== حاوية الامتحان التفاعلي (شوامل) ===== */
+.quiz-shell { max-width: 840px; margin: 26px auto 10px; padding: 0 4px; }
+.quiz-app { min-height: 340px; }
+.quiz-timer { display: inline-flex; align-items: center; gap: 7px; font-size: .78rem; font-weight: 600; color: var(--plum); background: rgba(75, 31, 79, .06); border: 1px solid rgba(75, 31, 79, .14); border-radius: 999px; padding: 5px 12px; }
+.quiz-timer b { font-variant-numeric: tabular-nums; letter-spacing: .03em; }
+.quiz-timer.is-out { color: var(--ember); border-color: rgba(180, 67, 15, .3); background: rgba(180, 67, 15, .07); }
+@media (max-width: 640px) { .quiz-shell { margin-top: 18px; } }
+.quiz-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+@media (max-width: 560px) { .quiz-meta { align-items: flex-start; } }
+
+.quiz-app .screen { animation: none; opacity: 1; }
+/* هيد الامتحان التفاعلي: تباين أوضح */
+.quiz-app .quiz-head { align-items: center; margin-bottom: 14px; }
+.quiz-app .quiz-kicker { color: var(--ember, #b4430f); font-size: .8rem; }
+.quiz-app .quiz-head h2 { color: var(--ink, #1d1620); text-decoration: none; }
+.quiz-app .question-count { color: var(--plum, #4b1f4f); font-size: .9rem; }
+.quiz-app .quiz-timer { color: #3b1a3e; background: rgba(75, 31, 79, .10); border-color: rgba(75, 31, 79, .28); font-size: .82rem; }
+.quiz-app .qbar { margin-top: 2px; margin-bottom: 20px; }
+
+.quiz-app .quiz-head, .quiz-app .passage-card, .quiz-app .question-card { animation: none !important; opacity: 1 !important; }

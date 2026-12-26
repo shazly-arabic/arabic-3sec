@@ -93,3 +93,10 @@
 .strip-title { font-family: var(--font-display); font-size: clamp(19px, 2.4vw, 26px); line-height: 1.5;
   color: var(--ink); margin: 6px 0 8px; }
 .strip-lead { font-size: 14px; line-height: 1.9; color: var(--muted); margin: 0 0 16px; max-width: 76ch; }
+
+/* ===== أيقونة قسم امتحانات الشوامل ===== */
+.subject-card .sec-ico { display: inline-flex; width: 40px; height: 40px; border-radius: 13px; align-items: center;
+  justify-content: center; margin: 0 0 10px; color: #fff;
+  background: linear-gradient(135deg, #1d4f7a, #0b2b45); box-shadow: 0 6px 16px rgba(11, 43, 69, .22); }
+.subject-card .sec-ico svg { width: 22px; height: 22px; }
+.subject-card--sh { border-color: #cfe4f3; box-shadow: 0 10px 26px rgba(29, 79, 122, .10); }

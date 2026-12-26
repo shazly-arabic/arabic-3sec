@@ -1,0 +1,17 @@
+/* إضافات صغيرة فوق prep.css — نفس العائلة، مفيش تغيير في الهوية */
+a.subject-card, a.sharh-cta, a.taq-cta { text-decoration: none; color: inherit; }
+a.subject-card { display: flex; }
+.hero-list a { color: var(--ink-2); text-decoration: none; flex: 1; }
+.hero-list a:hover { color: var(--plum); }
+.sheet-n { font-size: .74rem; color: var(--muted); }
+.card-actions { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.card-actions .subject-cta { margin-top: 0; }
+.card-pdf { font-size: .74rem; font-weight: 600; letter-spacing: .02em; color: #6b5a54;
+  border: 1px solid rgba(125, 18, 48, .22); border-radius: 999px; padding: 4px 11px; text-decoration: none;
+  transition: background .2s ease, color .2s ease; }
+.card-pdf:hover { background: rgba(125, 18, 48, .08); color: #7d1230; }
+.icon-btn svg { width: 17px; height: 17px; }
+.appbar-tools { gap: 6px; }
+@media print {
+  .appbar, .sheet, .sheet-backdrop, .tc-actions { display: none !important; }
+}

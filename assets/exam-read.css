@@ -1,0 +1,243 @@
+/* ============================================================
+   exam-read.css — طبقة قراءة مريحة لصفحات الامتحانات (شوامل + النماذج)
+   بتتحمّل بعد كل الستايلات، فبتغلّب عليها.
+   الهدف: عمود قراءة هادي، من غير صناديق غامقة ولا إطارات لامعة ولا ظلال تقيلة.
+   ============================================================ */
+
+:root {
+  --rd-bg: #faf6ee;
+  --rd-surface: #fffdf8;
+  --rd-ink: #241d18;
+  --rd-ink-2: #3d332b;
+  --rd-muted: #7b6c5c;
+  --rd-line: #e5dac8;
+  --rd-line-soft: #efe6d7;
+  --rd-accent: #8e2350;
+  --rd-accent-soft: rgba(142, 35, 80, .07);
+  --rd-green: #1c6b52;
+  --rd-green-soft: rgba(28, 107, 82, .07);
+  --rd-ember: #a8431a;
+  --rd-ember-soft: rgba(168, 67, 26, .07);
+  --rd-font-read: "Amiri", "IBM Plex Sans Arabic", Georgia, serif;
+  --rd-font-ui: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --rd-font-head: "Alexandria", "IBM Plex Sans Arabic", sans-serif;
+}
+
+html[data-theme="dark"] {
+  --rd-bg: #14110f;
+  --rd-surface: #1a1613;
+  --rd-ink: #e8e2d8;
+  --rd-ink-2: #d8d1c6;
+  --rd-muted: #a2968a;
+  --rd-line: #2b2521;
+  --rd-line-soft: #221d19;
+  --rd-accent: #d98aa8;
+  --rd-accent-soft: rgba(217, 138, 168, .10);
+  --rd-green: #7fc3a8;
+  --rd-green-soft: rgba(127, 195, 168, .10);
+  --rd-ember: #e0a184;
+  --rd-ember-soft: rgba(224, 161, 132, .10);
+}
+
+/* ---------- خلفية الصفحة كريمي زي الدروس ---------- */
+html, body { background: var(--rd-bg) !important; color: var(--rd-ink-2); }
+.appbar { background: color-mix(in srgb, var(--rd-bg) 88%, transparent) !important; border-bottom: 1px solid var(--rd-line-soft) !important; backdrop-filter: blur(10px); }
+.scroll-progress { background: var(--rd-accent) !important; }
+
+/* ---------- الغلاف: أهدى، من غير ظلال ولا إطارات لامعة ---------- */
+.kap .kcover, .kcover { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+.kban, .kban-in, .kcover .kban * { background-image: none !important; background-color: transparent !important; box-shadow: none !important; border: 0 !important; }
+.kban { padding: 0 0 8px !important; }
+.kban::before, .kban::after, .kcover::before, .kcover::after { display: none !important; content: none !important; }
+.kban-in { padding: 0 !important; }
+.kkick { color: var(--rd-muted) !important; font: 600 .78rem/1.8 var(--rd-font-ui) !important; letter-spacing: .06em; }
+.kt { font-family: var(--rd-font-head) !important; color: var(--rd-ink) !important; font-size: clamp(1.7rem, 3.4vw, 2.3rem) !important; line-height: 1.35 !important; }
+.kemb { display: none !important; }
+.kcover-in { padding: 0 !important; }
+.kcover .klead, .klead { font-family: var(--rd-font-read) !important; font-size: 1.12rem !important; line-height: 2 !important; color: var(--rd-ink-2) !important; opacity: 1 !important; max-width: 64ch; text-align: right !important; }
+.krow { display: flex !important; flex-wrap: wrap !important; gap: 10px 28px !important; border-top: 1px solid var(--rd-line) !important; border-bottom: 1px solid var(--rd-line) !important; padding: 12px 0 !important; margin: 18px 0 !important; background: transparent !important; box-shadow: none !important; border-radius: 0 !important; }
+.kcell { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+.kcell b { display: block; font: 600 .76rem/1.7 var(--rd-font-ui) !important; color: var(--rd-muted) !important; }
+.kcell span { font: 500 .96rem/1.7 var(--rd-font-ui) !important; color: var(--rd-ink) !important; }
+.kacts { display: flex !important; flex-wrap: wrap !important; gap: 10px !important; }
+.kbtn { border-radius: 999px !important; box-shadow: none !important; font: 600 .95rem/1 var(--rd-font-ui) !important; padding: 12px 22px !important; border: 1px solid transparent !important; }
+.kbtn:not(.ghost) { background: var(--rd-accent) !important; color: #fff !important; }
+.kbtn.ghost { background: transparent !important; color: var(--rd-ink) !important; border-color: var(--rd-line) !important; }
+
+/* ---------- عمود القراءة ---------- */
+.quiz-shell, .quiz-app { background: transparent !important; box-shadow: none !important; border: 0 !important; max-width: 100% !important; }
+.quiz-app > section { background: transparent !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; }
+
+.quiz-head { display: flex !important; flex-wrap: wrap !important; align-items: baseline !important; gap: 10px 18px !important; justify-content: space-between !important; margin: 6px 0 14px !important; padding: 0 !important; border: 0 !important; background: transparent !important; }
+.quiz-kicker { font: 600 .78rem/1.8 var(--rd-font-ui) !important; color: var(--rd-muted) !important; letter-spacing: .05em !important; }
+.quiz-head h2 { font-family: var(--rd-font-head) !important; font-size: clamp(1.15rem, 2.2vw, 1.45rem) !important; color: var(--rd-ink) !important; margin: 4px 0 0 !important; }
+.quiz-meta { display: flex !important; align-items: center !important; gap: 10px !important; flex-wrap: wrap !important; }
+.question-count {
+  font: 700 .92rem/1.6 var(--rd-font-ui) !important; color: var(--rd-ink) !important;
+  background: var(--rd-surface) !important; border: 1px solid var(--rd-line) !important;
+  border-radius: 999px !important; padding: 7px 14px !important; white-space: nowrap !important;
+}
+.quiz-timer { display: inline-flex !important; align-items: center !important; gap: 6px !important; font: 600 .84rem/1.6 var(--rd-font-ui) !important; color: var(--rd-muted) !important; padding: 7px 12px !important; border-radius: 999px !important; border: 1px solid var(--rd-line-soft) !important; white-space: nowrap !important; }
+.quiz-timer b { color: var(--rd-ink) !important; font-weight: 700 !important; }
+.qbar { height: 3px !important; background: var(--rd-line-soft) !important; border-radius: 3px !important; margin: 0 0 22px !important; }
+.qbar span { background: var(--rd-accent) !important; }
+
+/* النص قبل أسئلته: من غير صندوق غامق — خط فاصل وخلفية كريمي هادية بس */
+.passage-card {
+  background: var(--rd-surface) !important;
+  border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 4px 0 18px !important; margin: 0 0 22px !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+}
+.passage-card .eyebrow { font: 600 .74rem/1.8 var(--rd-font-ui) !important; color: var(--rd-muted) !important; letter-spacing: .05em !important; }
+.passage-card h3 { font-family: var(--rd-font-head) !important; font-size: .95rem !important; font-weight: 600 !important; color: var(--rd-ink) !important; margin: 6px 0 12px !important; padding: 0 !important; border: 0 !important; }
+.passage-text {
+  font-family: var(--rd-font-read) !important;
+  font-size: 1.13rem !important; line-height: 2.05 !important;
+  color: var(--rd-ink) !important;
+  max-width: 68ch !important;
+  text-align: right !important; text-align-last: right !important;
+  overflow-wrap: break-word !important;
+}
+.passage-text p { margin: 0 0 1.1em !important; }
+.passage-text .kquote { background: transparent !important; border: 0 !important; border-inline-start: 2px solid var(--rd-line) !important; border-radius: 0 !important; padding: 4px 14px 4px 0 !important; box-shadow: none !important; font-family: var(--rd-font-read) !important; }
+.passage-text .kline { display: flex !important; flex-wrap: wrap !important; gap: 6px 12px !important; justify-content: flex-start !important; font-family: var(--rd-font-read) !important; font-size: 1.16rem !important; line-height: 2 !important; }
+.passage-text .ks, .passage-text .ka, .passage-text .kline span { color: inherit !important; opacity: 1 !important; -webkit-text-fill-color: currentColor !important; }
+.passage-text .ksep { color: var(--rd-muted) !important; }
+.passage-text .kpby, .passage-text .kptitle { font: 600 .84rem/1.8 var(--rd-font-ui) !important; color: var(--rd-muted) !important; }
+
+/* ---------- السؤال ---------- */
+.question-card {
+  background: transparent !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; padding: 0 !important;
+}
+.question-text-wrap { gap: 12px !important; }
+.question-text {
+  font-family: var(--rd-font-read) !important;
+  font-size: 1.16rem !important; font-weight: 700 !important; line-height: 1.95 !important;
+  color: var(--rd-ink) !important; max-width: 68ch !important; text-align: right !important;
+}
+.hint-btn {
+  font: 600 .84rem/1 var(--rd-font-ui) !important; color: var(--rd-accent) !important;
+  background: transparent !important; border: 1px solid var(--rd-line) !important;
+  border-radius: 999px !important; padding: 9px 16px !important; box-shadow: none !important;
+}
+
+/* ---------- الاختيارات: صفوف هادية بعرض كامل ---------- */
+.answers { display: grid !important; gap: 8px !important; margin-top: 16px !important; max-width: 72ch !important; }
+.answer {
+  display: flex !important; align-items: center !important; gap: 12px !important;
+  width: 100% !important; text-align: right !important;
+  padding: 13px 16px !important;
+  background: var(--rd-surface) !important;
+  border: 1px solid var(--rd-line) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font: 500 1rem/1.75 var(--rd-font-ui) !important;
+  color: var(--rd-ink-2) !important;
+  transition: border-color .18s ease, background .18s ease !important;
+}
+.answer:hover { border-color: var(--rd-accent) !important; background: var(--rd-accent-soft) !important; transform: none !important; }
+.answer-index {
+  flex: 0 0 auto !important; width: 28px !important; height: 28px !important;
+  display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  border-radius: 50% !important; background: transparent !important; border: 1px solid var(--rd-line) !important;
+  font: 700 .84rem/1 var(--rd-font-ui) !important; color: var(--rd-muted) !important;
+}
+.answer.selected { border-color: var(--rd-accent) !important; background: var(--rd-accent-soft) !important; color: var(--rd-ink) !important; box-shadow: none !important; }
+.answer.selected .answer-index { background: var(--rd-accent) !important; border-color: var(--rd-accent) !important; color: #fff !important; }
+.answer.is-correct { border-color: var(--rd-green) !important; background: var(--rd-green-soft) !important; color: var(--rd-ink) !important; box-shadow: none !important; }
+.answer.is-correct .answer-index { background: var(--rd-green) !important; border-color: var(--rd-green) !important; color: #fff !important; }
+.answer.is-wrong { border-color: var(--rd-ember) !important; background: var(--rd-ember-soft) !important; color: var(--rd-ink) !important; box-shadow: none !important; }
+.answer.is-wrong .answer-index { background: var(--rd-ember) !important; border-color: var(--rd-ember) !important; color: #fff !important; }
+.answer.is-correct::after, .answer.is-wrong::after { font-weight: 700 !important; }
+
+/* ---------- نموذج الإجابة والشرح ---------- */
+.answer-reveal, .explanation-box, .strict-warning, .self-check {
+  background: transparent !important; box-shadow: none !important;
+  border: 0 !important; border-inline-start: 2px solid var(--rd-line) !important;
+  border-radius: 0 !important; padding: 4px 14px 4px 0 !important; margin-top: 18px !important;
+}
+.answer-reveal h4, .explanation-box strong, .strict-warning h4 {
+  font: 700 .8rem/1.8 var(--rd-font-ui) !important; color: var(--rd-muted) !important;
+  letter-spacing: .04em !important; margin: 0 0 6px !important;
+}
+.answer-reveal p, .explanation-box p, .strict-warning p, .self-check p {
+  font-family: var(--rd-font-read) !important; font-size: 1.08rem !important; line-height: 1.95 !important;
+  color: var(--rd-ink-2) !important; max-width: 68ch !important; text-align: right !important; margin: 0 0 8px !important;
+}
+
+/* ---------- أزرار التنقل ---------- */
+.quiz-actions { display: flex !important; flex-wrap: wrap !important; gap: 10px !important; justify-content: space-between !important; align-items: center !important; margin-top: 24px !important; padding-top: 18px !important; border-top: 1px solid var(--rd-line-soft) !important; background: transparent !important; box-shadow: none !important; }
+.question-nav { display: flex !important; gap: 10px !important; flex-wrap: wrap !important; }
+.primary-btn, .secondary-btn {
+  border-radius: 999px !important; box-shadow: none !important;
+  font: 600 .95rem/1 var(--rd-font-ui) !important; padding: 12px 22px !important;
+  border: 1px solid var(--rd-line) !important; background: var(--rd-surface) !important; color: var(--rd-ink) !important;
+}
+.primary-btn { background: var(--rd-accent) !important; border-color: var(--rd-accent) !important; color: #fff !important; }
+.secondary-btn:disabled { opacity: .45 !important; }
+
+/* ---------- خانة الاسم ---------- */
+.name-card, .result-hero, .result-actions, .quiz-app .card {
+  background: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; padding: 0 !important;
+}
+.name-card label { font: 600 .88rem/1.8 var(--rd-font-ui) !important; color: var(--rd-ink) !important; }
+.name-hint { font: 400 .84rem/1.9 var(--rd-font-ui) !important; color: var(--rd-muted) !important; }
+.input-field, textarea.input-field {
+  background: var(--rd-surface) !important; border: 1px solid var(--rd-line) !important;
+  border-radius: 10px !important; color: var(--rd-ink) !important;
+  font-family: var(--rd-font-read) !important; font-size: 1.06rem !important; line-height: 1.9 !important;
+  padding: 12px 14px !important; box-shadow: none !important;
+}
+.input-field:focus { border-color: var(--rd-accent) !important; outline: none !important; box-shadow: none !important; }
+
+/* ---------- صفحة القسم (shawamel.html) ---------- */
+.sec-strip, .hero-card, .subject-card, .welcome-note, .feature-row, .feature, .stat, .teacher {
+  box-shadow: none !important;
+}
+.hero-card, .subject-card, .welcome-note {
+  background: var(--rd-surface) !important; border: 1px solid var(--rd-line-soft) !important; border-radius: 14px !important;
+}
+.subject-card { padding: 18px 20px !important; }
+.subject-card h3 { font-family: var(--rd-font-head) !important; font-size: 1.05rem !important; color: var(--rd-ink) !important; }
+.subject-lead, .subject-card p { font: 400 .9rem/1.85 var(--rd-font-ui) !important; color: var(--rd-muted) !important; }
+.subject-badge { background: var(--rd-accent-soft) !important; color: var(--rd-accent) !important; border: 0 !important; border-radius: 999px !important; font: 700 .74rem/1 var(--rd-font-ui) !important; padding: 6px 12px !important; }
+.subject-cta { color: var(--rd-accent) !important; font-weight: 600 !important; }
+.hero-title, .strip-title { font-family: var(--rd-font-head) !important; color: var(--rd-ink) !important; }
+.hero-lead, .strip-lead, .welcome-note p, .feature span, .aside-steps span { font-family: var(--rd-font-ui) !important; color: var(--rd-ink-2) !important; line-height: 1.9 !important; }
+.hero-list a { color: var(--rd-ink) !important; }
+.stat b { color: var(--rd-ink) !important; }
+
+/* ---------- الوضع الغامق: من غير أي glow أو إطار لامع ---------- */
+html[data-theme="dark"] body { background: #14110f !important; color: #e8e2d8 !important; }
+html[data-theme="dark"] .appbar { background: rgba(20, 17, 15, .92) !important; border-bottom-color: #221d19 !important; }
+html[data-theme="dark"] .passage-card,
+html[data-theme="dark"] .answer,
+html[data-theme="dark"] .input-field,
+html[data-theme="dark"] .question-count,
+html[data-theme="dark"] .quiz-timer,
+html[data-theme="dark"] .hero-card,
+html[data-theme="dark"] .subject-card,
+html[data-theme="dark"] .welcome-note { background: #1a1613 !important; border-color: #2b2521 !important; box-shadow: none !important; }
+html[data-theme="dark"] .answer:hover { background: #201a17 !important; }
+html[data-theme="dark"] .kban, html[data-theme="dark"] .kap { background: transparent !important; }
+
+/* ---------- الموبايل ---------- */
+@media (max-width: 640px) {
+  .passage-text, .question-text, .answer-reveal p, .explanation-box p { font-size: 1.06rem !important; line-height: 1.95 !important; }
+  .quiz-head { gap: 8px !important; }
+  .quiz-head h2 { font-size: 1.1rem !important; }
+  .question-count { font-size: .86rem !important; padding: 6px 12px !important; }
+  .answer { padding: 12px 14px !important; font-size: .98rem !important; }
+  .quiz-actions { position: static !important; }
+}
+
+/* ---------- تشديد التباين في الوضع الغامق ---------- */
+.passage-text .kline, .passage-text .kline * { color: var(--rd-ink) !important; -webkit-text-fill-color: currentColor !important; }
+html[data-theme="dark"] .passage-text, html[data-theme="dark"] .passage-text p,
+html[data-theme="dark"] .passage-text .kline, html[data-theme="dark"] .passage-text .kline * { color: #e8e2d8 !important; }
+html[data-theme="dark"] .question-text { color: #f0eae0 !important; }
+.kap { border: 0 !important; box-shadow: none !important; background: transparent !important; }
+.kcover { border-radius: 0 !important; }

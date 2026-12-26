@@ -378,6 +378,19 @@
   </div>
 </main>
 
+<style>
+.kqcard{display:grid;grid-template-columns:auto 1fr;grid-template-areas:'icon tx' 'btn btn';gap:12px 14px;align-items:center;background:linear-gradient(135deg,#4b1f4f 0%,#8e2350 54%,#b4430f 100%);color:#fff;border-radius:18px;padding:16px 18px;margin:26px 0 18px;box-shadow:0 18px 40px -26px rgba(75,31,79,.75)}
+@media (min-width:760px){.kqcard{grid-template-columns:auto 1fr auto;grid-template-areas:'icon tx btn';padding:18px 22px}}
+.kqcard-i{grid-area:icon;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;border:1px solid rgba(255,255,255,.28)}
+.kqcard-i svg{width:25px;height:25px}
+.kqcard-tx{grid-area:tx;display:flex;flex-direction:column;gap:3px;min-width:0}
+.kqcard-k{font-size:11.5px;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.18);border-radius:999px;padding:2px 10px;align-self:flex-start}
+.kqcard-tx b{font-family:var(--font-display,'Alexandria',sans-serif);font-size:16.5px;line-height:1.6}
+.kqcard-m{font-size:12.5px;opacity:.86;line-height:1.7}
+.kqcard-btn{grid-area:btn;background:#fff;color:#8e2350;text-decoration:none;font-weight:700;font-size:13.5px;border-radius:999px;padding:9px 18px;white-space:nowrap;text-align:center}
+.kqcard-btn:hover{background:#fff6ef}
+@media (max-width:560px){.kqcard{padding:14px}}
+</style>
 <div class="kqcard">
 <div class="kqcard-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6a1 1 0 0 1 1 1v1H8V4a1 1 0 0 1 1-1z"/><path d="M8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16"/><path d="M8.5 10.5h7M8.5 14h5"/><path d="M15.5 17.5l1.4 1.4 2.4-2.6"/></svg></div>
 <div class="kqcard-tx"><span class="kqcard-k">امتحان الحصة</span><b>خلصت الشرح والتدريبات؟ اختبر نفسك — ١٠ أسئلة بنمط امتحان آخر السنة</b><span class="kqcard-m">١٠ دقائق · ٢٠ درجة · إجابة وسبب لكل سؤال</span></div>

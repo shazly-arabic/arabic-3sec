@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>امتحان حصة — القدس مدينة عربية إسلامية | shazly</title>
-<meta name="description" content="١٠ أسئلة اختيار من متعدد على درس «القدس مدينة عربية إسلامية»، بنمط أسئلة القراءة المتحررة في امتحان آخر السنة: فهم، واستنتاج، ودلالة المفردة، وعلاقة ا">
+<meta name="description" content="٢٠ سؤالًا اختيار من متعدد على درس «القدس مدينة عربية إسلامية»، بنمط أسئلة القراءة المتحررة في امتحان آخر السنة: فهم، واستنتاج، ودلالة المفردة، وعلاقة ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Sora:wght@500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@
 <div class="kban"><div class="kban-in"><div class="kkick">امتحان حصة · القراءة العربية · القدس مدينة عربية إسلامية</div><h1 class="kt">امتحان حصة — القدس مدينة عربية إسلامية</h1></div></div>
 <div class="kemb" style="background:radial-gradient(circle at 32% 28%,#8e4a9c,#4b1f4f)"><span>قر</span></div>
 <div class="kcover-in">
-<p class="klead">١٠ أسئلة اختيار من متعدد على درس «القدس مدينة عربية إسلامية»، بنمط أسئلة القراءة المتحررة في امتحان آخر السنة: فهم، واستنتاج، ودلالة المفردة، وعلاقة العبارة بما قبلها.</p>
+<p class="klead">٢٠ سؤالًا اختيار من متعدد على درس «القدس مدينة عربية إسلامية»، بنمط أسئلة القراءة المتحررة في امتحان آخر السنة: فهم، واستنتاج، ودلالة المفردة، وعلاقة العبارة بما قبلها.</p>
 <div class="krow"><div class="kcell"><b>الأسئلة</b><span>٢٠ سؤالًا اختيار من متعدد</span></div><div class="kcell"><b>الزمن</b><span>٢٠ دقيقة</span></div><div class="kcell"><b>الدرجة</b><span>٤٠ درجة — درجتان للسؤال</span></div></div>
 <div class="kacts"><a class="kbtn" href="#q">ابدأ الامتحان</a><a class="kbtn ghost" href="reading-quds.html">ارجع للدرس</a><button class="kbtn ghost" type="button" onclick="window.print()">طباعة / PDF</button></div>
 </div></section>
@@ -109,6 +109,146 @@
 <p>امتحان قصير على الدرس بنمط امتحان آخر السنة، بإجاباتها وأسبابها. درجتك بتظهر لوحدها بعد آخر سؤال.</p></footer>
 <script src="assets/app.js"></script>
 <script src="assets/sections.js"></script>
-<script src="assets/quiz.js"></script>
+<script>
+/* shazly — امتحان حصة: الدرجة والتقدير + إرسال النتيجة على واتساب المستر */
+(function () {
+  'use strict';
+  var out = document.getElementById('kresult');
+  if (!out) return;
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var NAME_KEY = 'shz3sec2:name';
+  var TEACHER_WHATSAPP = '201118930186';
+  function ar(n) {
+    return String(n).split('').map(function (c) { return AR[+c] !== undefined ? AR[+c] : c; }).join('');
+  }
+  var qzs = [].slice.call(document.querySelectorAll('.kbody .qz'));
+  var total = qzs.length;
+  var per = total ? 40 / total : 0;
+
+  var nameInput = document.getElementById('studentName');
+  function readName() {
+    var v = '';
+    try { v = localStorage.getItem(NAME_KEY) || ''; } catch (e) { v = ''; }
+    return v;
+  }
+  function saveName(v) {
+    v = String(v == null ? '' : v).trim().slice(0, 40);
+    try { if (v) localStorage.setItem(NAME_KEY, v); else localStorage.removeItem(NAME_KEY); } catch (e) {}
+    return v;
+  }
+  if (nameInput) {
+    nameInput.value = readName();
+    nameInput.addEventListener('input', function () { saveName(nameInput.value); });
+  }
+
+  function grade(pct) {
+    if (pct >= 90) return 'ممتاز';
+    if (pct >= 80) return 'جيد جدًا';
+    if (pct >= 70) return 'جيد';
+    if (pct >= 50) return 'مقبول';
+    return 'محتاج ترجع للدرس تاني';
+  }
+  function head(sel, cut) {
+    var el = document.querySelector(sel);
+    if (!el) return '';
+    var t = (el.textContent || '').trim();
+    return cut && t.length > cut ? t.slice(0, cut) + '…' : t;
+  }
+  function state() {
+    var answered = 0, right = 0, missed = [];
+    qzs.forEach(function (q, i) {
+      if (!q.classList.contains('done')) return;
+      answered++;
+      if (q.querySelector('.opt.wrong')) {
+        var t = q.querySelector('.qt span:last-child');
+        missed.push({ n: i + 1, text: t ? (t.textContent || '').trim() : '' });
+      } else right++;
+    });
+    return { answered: answered, right: right, missed: missed };
+  }
+  function message(name) {
+    var title = head('.kban .kt') || document.title;
+    var cr = document.querySelectorAll('.crumb a');
+    var section = cr.length > 1 ? (cr[1].textContent || '').trim() : '';
+    var s = state();
+    var marks = Math.round(s.right * per), max = Math.round(total * per);
+    var lines = [];
+    lines.push('نتيجة امتحان حصة — ' + title.replace(/^امتحان حصة — /, ''));
+    lines.push('الصف الثالث الثانوي' + (section ? ' — ' + section : ''));
+    lines.push('الاسم: ' + (String(name || '').trim() || 'بدون اسم'));
+    lines.push('الدرجة: ' + ar(marks) + ' من ' + ar(max) + ' (' + ar(s.right) + ' صح من ' + ar(total) + ')');
+    if (s.missed.length) {
+      lines.push('');
+      lines.push('محتاج مراجعة (' + ar(s.missed.length) + '):');
+      var shown = 0;
+      for (var i = 0; i < s.missed.length; i++) {
+        var body = s.missed[i].text;
+        var short = body.length > 70 ? body.slice(0, 70).trim() + '…' : body;
+        var line = '• س' + ar(s.missed[i].n) + ': ' + short;
+        if (shown >= 10 || lines.join('\n').length + line.length > 1100) break;
+        lines.push(line);
+        shown++;
+      }
+      if (s.missed.length - shown > 0) lines.push('و' + ar(s.missed.length - shown) + ' أسئلة تانية.');
+    } else {
+      lines.push('');
+      lines.push('كل الأسئلة صح ✓');
+    }
+    return lines.join('\n');
+  }
+  function waUrl(name) {
+    return 'https://wa.me/' + TEACHER_WHATSAPP + '?text=' + encodeURIComponent(message(name));
+  }
+
+  function paint() {
+    var s = state();
+    if (!s.answered || s.answered < total) { out.classList.remove('on'); return; }
+    var marks = Math.round(s.right * per), max = Math.round(total * per);
+    var pct = Math.round((s.right / total) * 100);
+    out.innerHTML =
+      '<div class="kr-top"><b>' + ar(marks) + ' / ' + ar(max) + '</b>' +
+      '<span>الدرجة — ' + ar(s.right) + ' صح من ' + ar(total) + ' · ' + ar(pct) + '٪</span></div>' +
+      '<div class="kr-bar"><i style="width:' + pct + '%"></i></div>' +
+      '<p><b>' + grade(pct) + '.</b> كل سؤال تحت إجابته سببها — اقرأ سبب السؤال اللي غلطت فيه قبل ما تعيد.</p>' +
+      '<div class="kr-name"><label for="resultName">اسمك (عشان النتيجة تتبعت للمستر باسمك)</label>' +
+      '<input class="kname-in" id="resultName" type="text" maxlength="40" placeholder="اكتب اسمك هنا" value="' +
+      (readName().replace(/"/g, '&quot;')) + '" autocomplete="name"></div>' +
+      '<div class="kr-acts"><a class="kbtn" id="sendResult" href="' + waUrl(readName()) + '" target="_blank" rel="noopener">ابعت نتيجتك للمستر على واتساب</a>' +
+      '<button class="kbtn ghost" id="copyResult" type="button">انسخ النتيجة</button></div>' +
+      '<p class="kr-note">الدرجة بتتحسب على الجهاز، والإرسال بيفتح واتساب على رقم مستر محمد الشاذلي وانت اللي بتضغط إرسال.</p>';
+    out.classList.add('on');
+    var ri = document.getElementById('resultName');
+    var send = document.getElementById('sendResult');
+    if (ri && send) {
+      ri.addEventListener('input', function () { send.href = waUrl(ri.value); });
+    }
+    if (send) send.addEventListener('click', function () { if (ri) { saveName(ri.value); if (nameInput) nameInput.value = ri.value; } });
+    var copy = document.getElementById('copyResult');
+    if (copy) copy.addEventListener('click', function () {
+      var txt = message(ri ? ri.value : readName());
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = txt; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        copy.textContent = 'اتنسخت ✓';
+        setTimeout(function () { copy.textContent = 'انسخ النتيجة'; }, 2500);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () {
+          copy.textContent = 'اتنسخت ✓';
+          setTimeout(function () { copy.textContent = 'انسخ النتيجة'; }, 2500);
+        }, fallback);
+      } else fallback();
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.opt')) setTimeout(paint, 0);
+    if (e.target.id === 'resetQ') setTimeout(function () { out.classList.remove('on'); out.innerHTML = ''; }, 0);
+  });
+})();
+
+</script></script>
 </body>
 </html>

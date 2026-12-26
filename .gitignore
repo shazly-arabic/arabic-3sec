@@ -9,3 +9,5 @@ _drills.html
 lessons/
 *.png
 __pycache__/
+_olddesign/
+prep_*.html

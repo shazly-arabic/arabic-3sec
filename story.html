@@ -3,230 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحداث الأيام مختصرة | shazly</title>
+<title>قصة الأيام — عربي · ثالثة ثانوي | shazly</title>
+<meta name="description" content="قصة «الأيام» لطه حسين — الكتاب المقرر المستقل للصف الثالث الثانوي: مداخل ضرورية في فن السيرة الذاتية، ثم اثنان وعشرون فصلًا في جزأين، بتحليل كل فصل وأسئلته.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Sora:wght@500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/prep.css">
-<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/ui.css">
+<link rel="stylesheet" href="assets/sections.css">
 </head>
 <body id="top">
-
 <header class="appbar">
-  <div class="appbar-inner">
-    <a class="brandmark" href="index.html" aria-label="shazly">
-      <span class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="shz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1f4f"/><stop offset=".52" stop-color="#8e2350"/><stop offset="1" stop-color="#b4430f"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#shz)"/><path d="M27 14.4c-1.6-1.5-3.8-2.3-6.1-2.3-3.1 0-5.4 1.6-5.4 3.9 0 5.4 11.9 3.1 11.9 9.2 0 3-2.8 5.1-6.6 5.1-2.9 0-5.6-1.1-7.4-3" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span class="wordmark">shazly<span class="dot">.</span></span>
-    </a>
-    <div class="appbar-meta"><span class="pillx">القصة</span><span class="pillx ghost">الأيام</span></div>
-    <button class="icon-btn" id="themeBtn" type="button" aria-label="الوضع الليلي">☾</button>
-  </div>
-</header>
-
-<main class="wrapx">
-  <div class="lhead">
-    <div class="crumb"><a href="index.html">الرئيسية</a> / القصة / الأيام</div>
-    <h1>أحداث «الأيام» مختصرة</h1>
-    <div class="meta"><span class="chipx">خط الحياة</span><span class="chipx">٤ أقسام</span><span class="chipx">٢٤ تدريبًا</span><span class="chipx">بالعامية المصرية</span></div>
-  </div>
-
-  <div class="tocrow">
-    <a href="#line">خط الحياة</a><a href="#s1">الكتاب والشخصيات</a><a href="#s2">الأحداث</a><a href="#s3">الموضوعات والقيم</a><a href="#s4">أسئلة بتتكرر</a><a href="#drills">التدريبات</a>
-  </div>
-
-  <div class="lesson">
-
-    <section class="card2">
-      <h2>قبل ما نبدأ — إيه «الأيام»؟</h2>
-      <p>«الأيام» سيرة ذاتية للأديب <b>طه حسين</b>، كتبها على شكل قصة، ونشرها في ثلاثة أجزاء. والكتاب مش تاريخ لحياة شخص وبس، لكنه صورة لمصر في مرحلة تحوّل: القرية والأزهر ثم الجامعة والبعثة إلى فرنسا.</p>
-      <div class="say">القاعدة اللي ماشية على الصفحة كلها: <b>الطفل اللي في القصة هو الكاتب</b>. الكتاب مكتوب بضمير الغائب («الطفل»، «الفتى») عشان يبقى فنًّا لا مذكرات شخصية مباشرة.</div>
-    </section>
-
-    <section class="card2" id="line">
-      <div class="sec-head">
-        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12h16"/><circle cx="7" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="17" cy="12" r="2"/></svg></span>
-        <h2>خط الحياة — دوس على المحطة</h2>
-      </div>
-      <p class="subt">خمس محطات في حياة طه حسين زي ما جت في الكتاب. دوس على أي محطة.</p>
-      <div class="tl" id="tlBox">
-        <div class="tl-btns">
-          <button type="button" data-s="0" class="on">الطفولة في القرية</button>
-          <button type="button" data-s="1">العمى</button>
-          <button type="button" data-s="2">الكتّاب والقرآن</button>
-          <button type="button" data-s="3">الأزهر</button>
-          <button type="button" data-s="4">الجامعة وفرنسا</button>
-        </div>
-        <div class="tl-out" id="tlOut"></div>
-      </div>
-    </section>
-
-    <section class="card2" id="s1">
-      <div class="sec-head">
-        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-3.6 4-5.2 7-5.2S17.4 16.4 19 20"/></svg></span>
-        <h2>١ — الكتاب والشخصيات</h2>
-      </div>
-      <div class="viz" data-v="radial" data-t="شخصيات الأيام" data-i="الطفل::طه حسين نفسه|الأب::موظف في القرية|الأم::حانية صابرة|الأخ الأكبر::يرعى أخاه|الشيخ::معلّم الكتّاب|الرفيق::صديق الدراسة"></div>
-      <p><b>الكتاب:</b> سيرة ذاتية في ثلاثة أجزاء، بضمير الغائب، وفيها تصوير دقيق للقرية المصرية والأزهر والحياة الجامعية في مصر وفرنسا.</p>
-      <p><b>الشخصيات:</b> الطفل (طه)، وأبوه الموظف، وأمه، وأخوه الأكبر الذي رافقه، وشيخ الكتّاب، وأساتذة الأزهر، ورفاق الدراسة، ثم أعلام الفكر في الجامعة والبعثة.</p>
-      <div class="say">ملاحظة مهمة: الشخصيات في «الأيام» مش خيالية — هي أشخاص حقيقيون عاشوا، لكن الكاتب يعرضهم بحس فني.</div>
-    </section>
-
-    <section class="card2" id="s2">
-      <div class="sec-head">
-        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
-        <h2>٢ — الأحداث في الأجزاء الثلاثة</h2>
-      </div>
-      <div class="viz" data-v="flow" data-t="البناء العام للكتاب" data-i="الجزء الأول::الطفولة والقرية والكتّاب|الجزء الثاني::الأزهر وطلب العلم|الجزء الثالث::الجامعة والبعثة والعودة"></div>
-      <p><b>الجزء الأول:</b> طفولة الطفل في القرية، ولعبه مع أقرانه، ثم إصابته بالمرض الذي أفقده بصره، وحفظه القرآن في الكتّاب، وتطلّعه إلى العلم.</p>
-      <p><b>الجزء الثاني:</b> رحلته إلى القاهرة للدراسة في الأزهر، وحياته بين الدروس، وشغفه بالعلم، ونقده لمناهج التعليم وطرق التدريس.</p>
-      <p><b>الجزء الثالث:</b> التحاقه بالجامعة المصرية، ثم سفره في بعثة إلى فرنسا، ودراسته هناك، وعودته أستاذًا، ثم تولّيه مناصب علمية وإدارية.</p>
-    </section>
-
-    <section class="card2" id="s3">
-      <div class="sec-head">
-        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l2.6 6.2L21 10l-4.8 4.4L17.5 21 12 17.6 6.5 21l1.3-6.6L3 10l6.4-.8z"/></svg></span>
-        <h2>٣ — الموضوعات والقيم</h2>
-      </div>
-      <div class="viz" data-v="chips" data-t="أهم الموضوعات" data-i="التحدي::مواجهة العمى بالعلم|العلم::طريق التحرر|القرية المصرية::حياة بسيطة وقاسية|نقد التعليم::مناهج تحتاج إصلاحًا|الإرادة::الصبر حتى الوصول|الهوية::بين الشرق والغرب"></div>
-      <p>الكتاب بيحمل قيمًا واضحة: <b>الإرادة والتحدي</b> في مواجهة الإعاقة، و<b>قيمة العلم</b> كطريق للتحرر والارتقاء، و<b>النقد الجريء</b> لمناهج التعليم، و<b>الوفاء للأم</b> والحنين إلى الطفولة.</p>
-      <div class="say">تركاية: سؤال «ما القيمة المستفادة؟» بيتطلب ربط القيمة <b>بموقف</b> من القصة، مش ذكر القيمة لوحدها.</div>
-    </section>
-
-    <section class="card2" id="s4">
-      <div class="sec-head">
-        <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.3M12 17h.01"/></svg></span>
-        <h2>٤ — أسئلة بتتكرر</h2>
-      </div>
-      <div class="wz">
-        <div class="wz-r"><span class="wz-w">ليه ضمير الغائب؟</span><span class="wz-m">لتحويل السيرة إلى عمل فني</span><span class="wz-e">لو كتب بضمير المتكلم كانت بقت مذكرات، والغائب بيدي مسافة فنية للتصوير.</span></div>
-        <div class="wz-r"><span class="wz-w">إيه أثر العمى؟</span><span class="wz-m">زاد إحساسه بالسمع واللمس والتأمل</span><span class="wz-e">الكتاب يصور كيف عوّض الحواس الأخرى حاسة البصر.</span></div>
-        <div class="wz-r"><span class="wz-w">ليه نقد الأزهر؟</span><span class="wz-m">لأن طرق التدريس كانت قائمة على الحفظ</span><span class="wz-e">الكاتب يدعو إلى الفهم والمناقشة بدل التلقين.</span></div>
-        <div class="wz-r"><span class="wz-w">إيه دلالة العنوان؟</span><span class="wz-m">«الأيام» هي التي تصنع الإنسان</span><span class="wz-e">الأيام مدرسة: تعطي وتأخذ، وتربي بالنصب والحرمان.</span></div>
-      </div>
-    </section>
-
-    <h2 id="drills" style="font-family:var(--font-display);font-size:24px;margin:30px 0 6px">تدريبات القصة — ٢٤ سؤالًا</h2>
-    <p style="font-size:14px;color:var(--muted);margin:0 0 14px">كل سؤال بيتصحح أول ما تدوس، وبيظهرلك سبب الإجابة.</p>
-    <div class="qnote">الأسئلة دي من <b>إعداد المعلم</b> على نمط أسئلة النماذج الاسترشادية — والملخص مبني على الطبعة المدرسية للكتاب.</div>
-
-    <div class="qgroup" id="gA">المجموعة أ — الكتاب والشخصيات</div>
-    <div class="qz" data-a="1"><div class="qt">١) «الأيام» لطه حسين نوعها الأدبي:</div>
-      <div class="opts"><button class="opt">رواية خيالية</button><button class="opt">سيرة ذاتية في ثلاثة أجزاء</button><button class="opt">مسرحية</button><button class="opt">مقال أدبي</button></div>
-      <div class="why">الكتاب سيرة ذاتية، لكنه مكتوب بأسلوب فني وبضمير الغائب.</div></div>
-    <div class="qz" data-a="3"><div class="qt">٢) كُتبت «الأيام» بضمير:</div>
-      <div class="opts"><button class="opt">المتكلم</button><button class="opt">المخاطب</button><button class="opt">الجمع</button><button class="opt">الغائب</button></div>
-      <div class="why">استخدم الكاتب «الطفل» و«الفتى» بدل «أنا» لتحقيق مسافة فنية.</div></div>
-    <div class="qz" data-a="0"><div class="qt">٣) الشخصية الرئيسية في الكتاب:</div>
-      <div class="opts"><button class="opt">الطفل (طه حسين)</button><button class="opt">شيخ الكتّاب</button><button class="opt">الأخ الأكبر</button><button class="opt">أستاذ الأزهر</button></div>
-      <div class="why">الكتاب كله يدور حول الطفل الذي هو الكاتب نفسه.</div></div>
-    <div class="qz" data-a="2"><div class="qt">٤) أثر العمى على الطفل في الكتاب:</div>
-      <div class="opts"><button class="opt">أفقده الرغبة في العلم</button><button class="opt">منعه من الحياة</button><button class="opt">زاد إحساسه بالسمع واللمس والتأمل</button><button class="opt">أبعده عن أسرته</button></div>
-      <div class="why">الكتاب يصوّر تعويض الحواس الأخرى لبصر فقدَه.</div></div>
-
-    <div class="qgroup" id="gB">المجموعة ب — الأحداث</div>
-    <div class="qz" data-a="1"><div class="qt">٥) الجزء الأول من الكتاب يصور:</div>
-      <div class="opts"><button class="opt">الأزهر</button><button class="opt">الطفولة والقرية والكتّاب</button><button class="opt">البعثة</button><button class="opt">الجامعة</button></div>
-      <div class="why">الجزء الأول للطفولة في القرية وحفظ القرآن.</div></div>
-    <div class="qz" data-a="2"><div class="qt">٦) الجزء الثاني يصور:</div>
-      <div class="opts"><button class="opt">الطفولة</button><button class="opt">فرنسا</button><button class="opt">الأزهر وطلب العلم</button><button class="opt">العودة</button></div>
-      <div class="why">الجزء الثاني لحياة الأزهر والدراسة ونقد المناهج.</div></div>
-    <div class="qz" data-a="0"><div class="qt">٧) الجزء الثالث يصور:</div>
-      <div class="opts"><button class="opt">الجامعة والبعثة إلى فرنسا والعودة</button><button class="opt">القرية</button><button class="opt">الكتّاب</button><button class="opt">الطفولة</button></div>
-      <div class="why">الجزء الثالث للجامعة والسفر والعودة أستاذًا.</div></div>
-    <div class="qz" data-a="3"><div class="qt">٨) أول ما تعلّمه الطفل في الكتّاب:</div>
-      <div class="opts"><button class="opt">النحو</button><button class="opt">الشعر</button><button class="opt">الحساب</button><button class="opt">القرآن الكريم</button></div>
-      <div class="why">حفظ القرآن كان أول ما تلقاه في الكتّاب.</div></div>
-
-    <div class="qgroup" id="gC">المجموعة ج — الموضوعات والقيم</div>
-    <div class="qz" data-a="2"><div class="qt">٩) القيمة الكبرى في الكتاب:</div>
-      <div class="opts"><button class="opt">المال</button><button class="opt">الراحة</button><button class="opt">الإرادة والتحدي في مواجهة الإعاقة</button><button class="opt">السفر</button></div>
-      <div class="why">الكتاب يبرز الإرادة التي حوّلت الإعاقة إلى دافع للعلم.</div></div>
-    <div class="qz" data-a="1"><div class="qt">١٠) نقد الكاتب لمناهج التعليم كان بسبب:</div>
-      <div class="opts"><button class="opt">طول المناهج</button><button class="opt">اعتمادها على الحفظ والتلقين</button><button class="opt">كثرة الكتب</button><button class="opt">قلة المدارس</button></div>
-      <div class="why">دعا إلى الفهم والمناقشة بدل الحفظ.</div></div>
-    <div class="qz" data-a="0"><div class="qt">١١) دلالة عنوان «الأيام»:</div>
-      <div class="opts"><button class="opt">الأيام هي التي تصنع الإنسان وتعلّمه</button><button class="opt">الأيام طويلة</button><button class="opt">الأيام حزينة</button><button class="opt">الأيام ماضٍ فقط</button></div>
-      <div class="why">العنوان يرمز إلى الزمن بوصفه مربّيًا: يعطي ويأخذ.</div></div>
-    <div class="qz" data-a="3"><div class="qt">١٢) الكتاب يصوّر مصر في مرحلة:</div>
-      <div class="opts"><button class="opt">الحرب</button><button class="opt">الاحتلال القديم فقط</button><button class="opt">الانفتاح الاقتصادي</button><button class="opt">تحوّل ثقافي وتعليمي</button></div>
-      <div class="why">الكتاب يعرض تحوّل التعليم من الكتّاب والأزهر إلى الجامعة والبعثة.</div></div>
-    <div class="qz" data-a="1"><div class="qt">١٣) كتابة السيرة بضمير الغائب أفادت:</div>
-      <div class="opts"><button class="opt">إخفاء الشخصية</button><button class="opt">تحويل السيرة إلى عمل فني له مسافة تصويرية</button><button class="opt">طول الكتاب</button><button class="opt">تكرار الأحداث</button></div>
-      <div class="why">الغائب أعطى بُعدًا فنيًّا يجعل النص قصة لا مذكرات.</div></div>
-    <div class="qz" data-a="2"><div class="qt">١٤) شخصيات «الأيام»:</div>
-      <div class="opts"><button class="opt">خيالية بالكامل</button><button class="opt">رمزية لا وجود لها</button><button class="opt">حقيقية عاشها الكاتب</button><button class="opt">أسطورية</button></div>
-      <div class="why">السيرة الذاتية تصور أشخاصًا حقيقيين، لكن بعرض فني.</div></div>
-    <div class="qz" data-a="0"><div class="qt">١٥) المعاناة التي واجهها الطفل في بداية حياته:</div>
-      <div class="opts"><button class="opt">فقدان البصر والمرض</button><button class="opt">الفقر الشديد فقط</button><button class="opt">الغربة</button><button class="opt">الحرب</button></div>
-      <div class="why">المرض الذي أصابه في طفولته أفقد بصره، وهي المعاناة الكبرى في الكتاب.</div></div>
-    <div class="qz" data-a="3"><div class="qt">١٦) الأزهر في الكتاب يمثل:</div>
-      <div class="opts"><button class="opt">نهاية الرحلة</button><button class="opt">مرحلة الطفولة</button><button class="opt">فرنسا</button><button class="opt">مرحلة طلب العلم في القاهرة</button></div>
-      <div class="why">الأزهر كان محطة الانتقال من القرية إلى القاهرة وطلب العلم.</div></div>
-    <div class="qz" data-a="2"><div class="qt">١٧) قيمة الوفاء في الكتاب تظهر في:</div>
-      <div class="opts"><button class="opt">علاقته بأستاذه</button><button class="opt">علاقته بأقرانه</button><button class="opt">صلته بأمه وأسرته وحنينه إليهم</button><button class="opt">رحلاته</button></div>
-      <div class="why">الحنين إلى الأم والأسرة من أعمق المشاعر في الكتاب.</div></div>
-    <div class="qz" data-a="0"><div class="qt">١٨) كتابة «الأيام» بثلاثة أجزاء يدل على:</div>
-      <div class="opts"><button class="opt">امتداد مراحل حياته من الطفولة إلى النضج</button><button class="opt">تعدد المؤلفين</button><button class="opt">تكرار الأحداث</button><button class="opt">قلة المحتوى</button></div>
-      <div class="why">كل جزء يغطي مرحلة: القرية، الأزهر، الجامعة والبعثة.</div></div>
-    <div class="qz" data-a="1"><div class="qt">١٩) أهم ما يميز أسلوب «الأيام»:</div>
-      <div class="opts"><button class="opt">السجع</button><button class="opt">التصوير الدقيق والحس الفني في وصف المشاعر</button><button class="opt">الرمز المبهم</button><button class="opt">المبالغة</button></div>
-      <div class="why">الكتاب مشهور بدقة التصوير والصدق في وصف الأحاسيس.</div></div>
-    <div class="qz" data-a="3"><div class="qt">٢٠) الرحيل إلى القاهرة في الكتاب كان بغرض:</div>
-      <div class="opts"><button class="opt">التجارة</button><button class="opt">السياحة</button><button class="opt">العلاج</button><button class="opt">طلب العلم في الأزهر</button></div>
-      <div class="why">انتقل للدراسة في الأزهر مع أخيه.</div></div>
-    <div class="qz" data-a="0"><div class="qt">٢١) موقف الكاتب من الإعاقة:</div>
-      <div class="opts"><button class="opt">تحدٍّ لا استسلام</button><button class="opt">استسلام</button><button class="opt">ندم على الدراسة</button><button class="opt">انعزال</button></div>
-      <div class="why">الكتاب كله شاهد على أن الإعاقة لم توقفه.</div></div>
-    <div class="qz" data-a="2"><div class="qt">٢٢) «الأيام» تعد من مصادر دراسة:</div>
-      <div class="opts"><button class="opt">التاريخ السياسي</button><button class="opt">الجغرافيا</button><button class="opt">الحياة الاجتماعية والثقافية في مصر</button><button class="opt">الاقتصاد</button></div>
-      <div class="why">فيها صورة دقيقة للقرية والأزهر والجامعة في تلك المرحلة.</div></div>
-    <div class="qz" data-a="1"><div class="qt">٢٣) العلاقة بين العنوان والمضمون:</div>
-      <div class="opts"><button class="opt">لا علاقة</button><button class="opt">العنوان يلخص فكرة أن الزمن يصنع الإنسان</button><button class="opt">العنوان عنوان فرعي</button><button class="opt">العنوان يشير إلى التاريخ الميلادي</button></div>
-      <div class="why">«الأيام» هي الزمن الذي صاغ تجربة الكاتب.</div></div>
-    <div class="qz" data-a="0"><div class="qt">٢٤) أنسب وصف لـ«الأيام»:</div>
-      <div class="opts"><button class="opt">سيرة ذاتية بأسلوب فني</button><button class="opt">رواية بوليسية</button><button class="opt">مسرحية اجتماعية</button><button class="opt">مقال سياسي</button></div>
-      <div class="why">سيرة ذاتية لكنها مكتوبة بتقنيات القصة.</div></div>
-
-    <div class="scorebar"><div class="in">
-      <span id="score">0 / 24</span>
-      <button class="btn2 ghost" id="resetQ" type="button" style="margin-inline-start:auto">إعادة</button>
-      <a class="btn2" href="index.html">رجوع للوحدات</a>
-    </div></div>
-
-  </div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="appbar-inner">
+<a class="brandmark" href="index.html" aria-label="shazly — عربي · ثالثة ثانوي">
+<span class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><defs>
+<linearGradient id="shz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1f4f"/>
+<stop offset=".52" stop-color="#8e2350"/><stop offset="1" stop-color="#b4430f"/></linearGradient></defs>
+<rect width="40" height="40" rx="12" fill="url(#shz)"/>
+<path d="M27 14.4c-1.6-1.5-3.8-2.3-6.1-2.3-3.1 0-5.4 1.6-5.4 3.9 0 5.4 11.9 3.1 11.9 9.2 0 3-2.8 5.1-6.6 5.1-2.9 0-5.6-1.1-7.4-3"
+ fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="mark-sheen"></span></span>
+<span class="wordmark wordmark--en">shazly<span class="dot">.</span></span></a>
+<div class="appbar-meta"><span class="pill">الصف الثالث الثانوي</span><span class="pill pill--ghost">القصة · ١٣ دروس</span></div>
+<div class="appbar-tools"><button class="icon-btn" id="btnUnits" type="button" title="كل الأقسام" aria-label="كل الأقسام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button><button class="icon-btn" id="themeBtn" type="button" title="الوضع الليلي" aria-label="تبديل الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+</div></header>
+<div class="page-shell">
+<main id="app">
+<section class="welcome screen">
+<div class="hero">
+<div class="hero-copy">
+<div class="eyebrow"><span class="eyebrow-rule"></span>قصة الأيام · الصف الثالث الثانوي</div>
+<h1 class="hero-title">قصة<br><em>الأيام</em></h1>
+<p class="hero-lead">قصة «الأيام» لطه حسين — الكتاب المقرر المستقل للصف الثالث الثانوي: مداخل ضرورية في فن السيرة الذاتية، ثم اثنان وعشرون فصلًا في جزأين، بتحليل كل فصل وأسئلته.</p>
+<div class="welcome-note"><h2>القسم فيه إيه؟</h2><p>القسم فيه ١٣ دروس مرتبة، و٧٠ سؤالًا بإجاباته، و٢٧ محورًا. كل درس صفحة مستقلة: شرحه ومفرداته وأسئلة الكتاب وتدريب سريع، وتقدر تطبعه أو تحوّله PDF من المتصفح. ابدأ من الدرس الأول وانزل بالترتيب.</p></div>
+</div>
+<aside class="hero-card"><h3>القصة</h3>
+<div class="stat-row"><div class="stat"><b>١٣</b><span>دروس</span></div><div class="stat"><b>٧٠</b><span>سؤالًا</span></div><div class="stat"><b>٢٧</b><span>محورًا</span></div></div>
+<ul class="hero-list"><li><i>١</i><a href="story-madakhil.html">مداخل ضرورية: فن السيرة الذاتية</a></li><li><i>٢</i><a href="story-p1-1.html">خيالات الطفولة · ذاكرة صبي</a></li><li><i>٣</i><a href="story-p1-2.html">أسرتي · مرارة الفشل</a></li><li><i>٤</i><a href="story-p1-3.html">الشيخ الصغير · سعادة لا تدوم</a></li><li><i>٥</i><a href="story-p1-4.html">الاستعداد للأزهر · العلم بين مكانتين</a></li><li><i>٦</i><a href="story-p1-5.html">سهام القدر · بشرى صادقة</a></li><li><i>٧</i><a href="story-p1-6.html">بين أب وابنته</a></li><li><i>٨</i><a href="story-p2-1.html">من البيت إلى الأزهر · حب الصبي للأزهر</a></li><li><i>٩</i><a href="story-p2-2.html">وحدة الصبي في غرفته · الحاج علي وشباب الأزهر</a></li><li><i>١٠</i><a href="story-p2-3.html">الإمام محمد عبده والأزهر · انتساب الصبي للأزهر</a></li><li><i>١١</i><a href="story-p2-4.html">قسوة الوحدة · فرحة الصبي</a></li><li><i>١٢</i><a href="story-p2-5.html">تغير حياة الصبي · تمرد الصبي</a></li><li><i>١٣</i><a href="story-p2-6.html">إقبال الصبي على الأدب</a></li></ul>
+<div class="aside-steps"><h4>إزاي تدرس القسم</h4><ol><li><b>اقرأ الشرح</b><span>المحور بالترتيب من أوله</span></li><li><b>راجع المفردات</b><span>معاني الكلمات في الدرس</span></li><li><b>حل الأسئلة</b><span>أسئلة الكتاب ثم التدريب السريع</span></li></ol></div></aside></div>
+<div class="feature-row"><div class="feature"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"/></svg></i><div><b>شرح من الكتاب</b><span>كل محور بشرحه وأمثلته زي ما هو في المادة</span></div></div><div class="feature"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1z"/><path d="M8 6H6.5A1.5 1.5 0 0 0 5 7.5v12A1.5 1.5 0 0 0 6.5 21h11A1.5 1.5 0 0 0 19 19.5v-12A1.5 1.5 0 0 0 17.5 6H16"/><path d="M9 13.5l2 2 4-4.5"/></svg></i><div><b>أسئلة الكتاب</b><span>أسئلة التدريبات بإجاباتها، والسؤال بيتفتح على إجابته</span></div></div><div class="feature"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1z"/><path d="M8 6H6.5A1.5 1.5 0 0 0 5 7.5v12A1.5 1.5 0 0 0 6.5 21h11A1.5 1.5 0 0 0 19 19.5v-12A1.5 1.5 0 0 0 17.5 6H16"/><path d="M9 13.5l2 2 4-4.5"/></svg></i><div><b>تدريب سريع</b><span>أسئلة إضافية بتصحيح فوري وسبب لكل إجابة</span></div></div><div class="feature"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="8" rx="2.5"/><path d="M7 17h10v4H7z"/></svg></i><div><b>طباعة</b><span>كل درس يتطبع أو يتحوّل PDF من المتصفح</span></div></div></div>
+<a class="sharh-cta" href="story-madakhil.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"/></svg></i>
+<div><b>ابدأ الدرس الأول</b><span>مداخل ضرورية: فن السيرة الذاتية</span></div>
+<span class="sharh-go">افتح الدرس <span aria-hidden="true">←</span></span></a>
+<a class="taq-cta" href="#" onclick="window.print();return false;"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="8" rx="2.5"/><path d="M7 17h10v4H7z"/></svg></i>
+<div><b>اطبع القسم</b><span>كل صفحات القسم ورا بعضها للطباعة</span></div>
+<span class="taq-go">اطبع <span aria-hidden="true">←</span></span></a>
+<div class="subject-grid"><div class="subject-card rv" style="--i:0">
+<span class="subject-badge">الدرس الأول</span>
+<h3>مداخل ضرورية: فن السيرة الذاتية</h3>
+<p>١٠ سؤالًا · ٥ محاور</p>
+<span class="subject-lead">القصة · مدخل · صفحة الكتاب ص 1</span>
+<span class="card-actions"><a class="subject-cta" href="story-madakhil.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:1">
+<span class="subject-badge">الدرس الثاني</span>
+<h3>خيالات الطفولة · ذاكرة صبي</h3>
+<p>٦ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (١–٢) · صفحة الكتاب ص 15</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-1.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:2">
+<span class="subject-badge">الدرس الثالث</span>
+<h3>أسرتي · مرارة الفشل</h3>
+<p>٧ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (٣–٤) · صفحة الكتاب ص 22</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-2.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:3">
+<span class="subject-badge">الدرس الرابع</span>
+<h3>الشيخ الصغير · سعادة لا تدوم</h3>
+<p>٦ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (٥–٦) · صفحة الكتاب ص 25</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-3.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:4">
+<span class="subject-badge">الدرس الخامس</span>
+<h3>الاستعداد للأزهر · العلم بين مكانتين</h3>
+<p>٦ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (٧–٨) · صفحة الكتاب ص 30</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-4.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:5">
+<span class="subject-badge">الدرس السادس</span>
+<h3>سهام القدر · بشرى صادقة</h3>
+<p>٦ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (٩–١٠) · صفحة الكتاب ص 37</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-5.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:6">
+<span class="subject-badge">الدرس السابع</span>
+<h3>بين أب وابنته</h3>
+<p>٤ سؤالًا · ١ محاور</p>
+<span class="subject-lead">القصة · الجزء الأول (١١) · صفحة الكتاب ص 51</span>
+<span class="card-actions"><a class="subject-cta" href="story-p1-6.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:7">
+<span class="subject-badge">الدرس الثامن</span>
+<h3>من البيت إلى الأزهر · حب الصبي للأزهر</h3>
+<p>٤ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (١–٢) · صفحة الكتاب ص 57</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-1.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:8">
+<span class="subject-badge">الدرس التاسع</span>
+<h3>وحدة الصبي في غرفته · الحاج علي وشباب الأزهر</h3>
+<p>٥ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (٣–٤) · صفحة الكتاب ص 70</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-2.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:9">
+<span class="subject-badge">الدرس العاشر</span>
+<h3>الإمام محمد عبده والأزهر · انتساب الصبي للأزهر</h3>
+<p>٤ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (٥–٦) · صفحة الكتاب ص 87</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-3.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:10">
+<span class="subject-badge">الدرس الحادي عشر</span>
+<h3>قسوة الوحدة · فرحة الصبي</h3>
+<p>٤ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (٧–٨) · صفحة الكتاب ص 98</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-4.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:11">
+<span class="subject-badge">الدرس الثاني عشر</span>
+<h3>تغير حياة الصبي · تمرد الصبي</h3>
+<p>٤ سؤالًا · ٢ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (٩–١٠) · صفحة الكتاب ص 102</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-5.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div><div class="subject-card rv" style="--i:12">
+<span class="subject-badge">الدرس الثالث عشر</span>
+<h3>إقبال الصبي على الأدب</h3>
+<p>٤ سؤالًا · ١ محاور</p>
+<span class="subject-lead">القصة · الجزء الثاني (١١) · صفحة الكتاب ص 116</span>
+<span class="card-actions"><a class="subject-cta" href="story-p2-6.html">افتح الدرس <span aria-hidden="true">←</span></a></span></div></div>
+<section class="teacher rv" aria-label="بطاقة المعلّم">
+<div class="tc-frame"><span class="tc-pin">دفعة ٢٠٢٧</span>
+<div class="tc-card"><img src="assets/teacher-card.jpg" width="880" height="880" loading="lazy" decoding="async"
+ alt="بطاقة مستر محمد الشاذلي — اللغة العربية، برايفت وأونلاين، دفعة ٢٠٢٧"></div></div>
+<div class="tc-copy">
+<div class="eyebrow"><span class="eyebrow-rule"></span>اللي ورا الشرح ده</div>
+<h2>مستر محمد الشاذلي</h2>
+<p>اللغة العربية — برايفت وأونلاين، دفعة ٢٠٢٧. الموقع ده مراجعة اللغة العربية للصف الثالث الثانوي: النحو في ٧ وحدات، ومعاه القراءة والأدب والنصوص والنثر والبلاغة وقصة الأيام والنماذج والامتحانات — كل درس بشرحه وأسئلته.</p>
+<div class="tc-actions">
+<a class="tc-btn tc-btn--wa" href="https://wa.me/201118930186" target="_blank" rel="noopener">واتساب</a>
+<a class="tc-btn" href="tel:+201118930186">٠١١١٨٩٣٠١٨٦</a>
+<a class="tc-btn" href="tel:+201016404569">٠١٠١٦٤٠٤٥٦٩</a>
+</div>
+<div class="tc-meta"><span>عربي · ثالثة ثانوي</span><span>المنهج كامل</span><span>٩ أقسام</span></div>
+</div></section>
+</section>
 </main>
-
-<footer class="footx">
-  <div class="wrapx">
-    <span>shazly<span class="dot">.</span> — عربي · تالتة ثانوي</span>
-    <span>القصة — أحداث «الأيام» مختصرة</span>
-  </div>
-</footer>
-
-<script src="assets/app.js"></script>
-<script src="assets/viz.js"></script>
-<script>
-(function(){
-  var S = {
-    '0':{t:'الطفولة في القرية',y:'الجزء الأول',d:'حياة بسيطة في القرية، لعب مع الأقران، وبيت فيه أب موظف وأم حانية وأخ أكبر يرعاه.',r:'أبرز ما فيه: دفء الأسرة وقسوة البيئة.'},
-    '1':{t:'العمى',y:'الجزء الأول',d:'أصاب الطفل مرض في عينيه أفقده بصره، فزاد إحساسه بالسمع واللمس، واتجه إلى التأمل والاستماع.',r:'المعاناة التي صنعت الإرادة.'},
-    '2':{t:'الكتّاب والقرآن',y:'الجزء الأول',d:'حفظ القرآن في الكتّاب على يد الشيخ، وكان أول ما تلقاه من العلم.',r:'بداية العلاقة بالعلم.'},
-    '3':{t:'الأزهر',y:'الجزء الثاني',d:'الانتقال إلى القاهرة للدراسة في الأزهر، وحياة الدروس، ونقد الكاتب لمناهج الحفظ والتلقين.',r:'محطة التحول إلى طالب علم.'},
-    '4':{t:'الجامعة وفرنسا',y:'الجزء الثالث',d:'الالتحاق بالجامعة المصرية ثم البعثة إلى فرنسا، والعودة أستاذًا وتولّي المناصب العلمية.',r:'اكتمال الرحلة العلمية.'}
-  };
-  var out=document.getElementById('tlOut');
-  function paint(k){
-    var d=S[k]; if(!d) return;
-    out.innerHTML='<div class="st">'+d.t+' <span class="sy">'+d.y+'</span></div><p>'+d.d+'</p><div class="sf">'+d.r+'</div>';
-  }
-  document.querySelectorAll('#tlBox .tl-btns button').forEach(function(b){
-    b.addEventListener('click', function(){
-      document.querySelectorAll('#tlBox .tl-btns button').forEach(function(x){x.classList.toggle('on',x===b);});
-      paint(b.dataset.s);
-    });
-  });
-  paint('0');
-})();
-</script>
+<footer class="footer-card"><strong>shazly — قصة الأيام · ثالثة ثانوي</strong>
+<p>اقرأ الشرح أولًا، وحلّ السؤال بنفسك، ثم قارن إجابتك بالإجابة. إجاباتك محفوظة على جهازك.</p></footer>
+</div>
+<div class="sheet-backdrop" id="sheetBack"></div>
+<aside class="sheet" id="sheet" aria-label="كل الأقسام">
+<div class="sheet-head"><div><h3>كل الأقسام</h3><span class="sheet-sub">النحو · ٧ وحدات + ٨ أقسام</span></div>
+<button class="sheet-close" id="sheetClose" type="button" aria-label="إغلاق">✕</button></div>
+<div class="sheet-body"><ul class="hero-list"><li><i>١</i><a href="u1.html">النطق والإملاء</a><span class="sheet-n">٧ دروس</span></li><li><i>٢</i><a href="u2.html">الأبنية</a><span class="sheet-n">٨ دروس</span></li><li><i>٣</i><a href="u3.html">النواسخ</a><span class="sheet-n">٦ دروس</span></li><li><i>٤</i><a href="u4.html">إعراب الاسم</a><span class="sheet-n">٤ دروس</span></li><li><i>٥</i><a href="u5.html">إعراب الفعل</a><span class="sheet-n">٦ دروس</span></li><li><i>٦</i><a href="u6.html">الأدوات</a><span class="sheet-n">٦ دروس</span></li><li><i>٧</i><a href="u7.html">الممنوع من الصرف</a><span class="sheet-n">٦ دروس</span></li><li><i>٨</i><a href="reading.html">القراءة العربية</a><span class="sheet-n">قسم</span></li><li><i>٩</i><a href="adab.html">الأدب وفنونه</a><span class="sheet-n">قسم</span></li><li><i>١٠</i><a href="texts.html">النصوص</a><span class="sheet-n">قسم</span></li><li><i>١١</i><a href="prose.html">النثر وفنونه</a><span class="sheet-n">قسم</span></li><li><i>١٢</i><a href="balagha.html">البلاغة: مفاهيم نقدية</a><span class="sheet-n">قسم</span></li><li><i>١٣</i><a href="story.html">قصة الأيام</a><span class="sheet-n">قسم</span></li><li><i>١٤</i><a href="models.html">النماذج الاسترشادية</a><span class="sheet-n">قسم</span></li><li><i>١٥</i><a href="exams.html">امتحانات مجمعة</a><span class="sheet-n">قسم</span></li></ul></div></aside>
+<script src="assets/ui.js"></script>
 </body>
 </html>

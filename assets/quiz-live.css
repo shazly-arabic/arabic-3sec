@@ -1,0 +1,16 @@
+/* shazly — امتحان حصة: اسم الطالب + إرسال النتيجة */
+.kap .qname-card{background:#fff;border:1.5px solid #e8dcd2;border-radius:16px;padding:14px 16px;margin:14px 0 4px;display:grid;gap:8px}
+.kap .qname-card label{font-size:13.5px;font-weight:700;color:#4b1f4f}
+.kap .qname-input{width:100%;box-sizing:border-box;border:1.5px solid #e2d5cb;border-radius:11px;padding:10px 12px;font-family:inherit;font-size:14.5px;color:#33203a;background:#fffdfa}
+.kap .qname-input:focus{outline:none;border-color:#8e2350;box-shadow:0 0 0 3px rgba(142,35,80,.12)}
+.kap .qname-hint{margin:0;font-size:12.5px;line-height:1.8;color:#8a7484}
+.kap .qshare{margin-top:14px;padding-top:14px;border-top:1px dashed #e2d5cb;display:grid;gap:10px}
+.kap .qshare-name{display:grid;gap:6px}
+.kap .qshare-name label{font-size:13px;font-weight:700;color:#4b1f4f}
+.kap .qshare-actions{display:flex;gap:10px;flex-wrap:wrap}
+.kap .qwa-btn{display:inline-flex;align-items:center;gap:8px;background:#1f8a4c;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:999px;padding:11px 20px;box-shadow:0 10px 22px -14px rgba(31,138,76,.9)}
+.kap .qwa-btn:hover{background:#19713f;color:#fff}
+.kap .qwa-btn::before{content:"✆";font-size:16px;line-height:1}
+.kap .qcopy-btn{background:#f4ece7;color:#5b3a55;border:0;border-radius:999px;padding:11px 18px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+html[data-theme="dark"] .kap .qname-card{background:#2a1e2d;border-color:#3d2c40}
+html[data-theme="dark"] .kap .qname-input{background:#221826;border-color:#3d2c40;color:#efe4ef}

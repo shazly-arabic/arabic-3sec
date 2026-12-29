@@ -74,3 +74,52 @@
     document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('rv-in'); });
   }
 })();
+
+/* --- PDF + print helpers -------------------------------------------------
+   Two silent failures on phones: an in-app browser (WhatsApp, Instagram,
+   Facebook) cannot show a PDF and ignores the download attribute, and it
+   ignores window.print(). Both used to look like a dead button, so say what
+   happened instead. */
+(function () {
+  if (window.printPage) return;
+  var ua = navigator.userAgent || '';
+  var inApp = /WhatsApp|FBAN|FBAV|FB_IAB|Instagram|Line\/|Snapchat|MicroMessenger|Twitter/i.test(ua);
+
+  function hint(msg) {
+    var d = document.getElementById('pdfHint');
+    if (!d) {
+      d = document.createElement('div');
+      d.id = 'pdfHint';
+      d.style.cssText = 'position:fixed;inset-inline:12px;bottom:16px;z-index:9999;background:#241f2b;color:#fff;' +
+        'padding:12px 16px;border-radius:14px;font:500 14px/1.7 Alexandria,system-ui,sans-serif;' +
+        'box-shadow:0 12px 30px rgba(0,0,0,.35);direction:rtl;text-align:right;max-width:520px;margin:auto';
+      document.body.appendChild(d);
+    }
+    d.textContent = msg;
+    d.style.display = 'block';
+    clearTimeout(d._t);
+    d._t = setTimeout(function () { d.style.display = 'none'; }, 11000);
+  }
+
+  window.pdfHint = hint;
+  window.printPage = function () {
+    if (inApp) {
+      hint('مربع الطباعة مش بيفتح جوه واتساب/انستجرام. اضغط ⋯ فوق واختار «فتح في المتصفح» ثم اطبع أو احفظ PDF.');
+      return false;
+    }
+    try {
+      window.print();
+    } catch (e) {
+      hint('مربع الطباعة مش متاح هنا. افتح الصفحة في المتصفح واطبع من هناك.');
+    }
+    return false;
+  };
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var a = t && t.closest ? t.closest('a[href$=".pdf"]') : null;
+    if (a && inApp && !a.hasAttribute('download')) {
+      hint('لو الـPDF مفتحش: اضغط ⋯ فوق واختار «فتح في المتصفح»، أو نزّل الملف من زرار «تحميل PDF».');
+    }
+  }, true);
+})();
